@@ -50,7 +50,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 34 | 2026-11-26 | no pick (no NBA games today) | - | - | - | pass | 1.00 |
 | 35 | 2026-11-27 | Karl-Anthony Towns 3pm UNDER (proxy) | 2.5 | -110 | 69% | win (1 3pm) | 1.91 (1.00 x 1.909) |
 | 36 | 2026-11-28 | Anthony Black reb UNDER (proxy) | 5.5 | -110 | 68% | void (did not play, no box score and no plays) | 1.91 (stake returned, restart #13 holds) |
-| 37 | 2026-11-29 | Victor Wembanyama ast UNDER (proxy) | 3.5 | -110 | 68% | pending | 1.91 (restart #13) |
+| 37 | 2026-11-29 | Victor Wembanyama ast UNDER (proxy) | 3.5 | -110 | 68% | win (3 ast) | 3.64 (1.91 x 1.909) |
+| 38 | 2026-11-30 | Caleb Martin reb UNDER (proxy) | 4.5 | -110 | 68% | pending | 3.64 (restart #13) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -167,6 +168,10 @@ Day 36 note (proxy): 5 game slate (ORL-WSH 5 PM, BKN-CHA 6 PM, IND-CHI 8 PM, OKC
 Day 36 result: Black did not play in ORL-WSH (116 to 91 ORL, he is absent from the ESPN box score and has no plays in the play-by-play), so the pick is a void: stake returned, nothing counts. Restart #13 balance stays 1.91 (19.09 dollars at a 10 dollar start). Picks won / picks made = 18 / 31 after day 36 (day 6, day 22 and day 36 void, day 11 and day 34 pass). Best balance reached: 25.33.
 
 Day 37 note (proxy): 10 game slate, all unstarted at the 3:15 PM ET check (first tip MIA-CLE 3:30 PM ET). Wembanyama ast u3.5 (LADDER-d37): SA -3.5 at home vs BOS, total 214.5, no flux flag, only Harris and Quaintance out (usage x0.992), last-10 ast mean 3.2 (2 3 1 3 4 6 6 1 3 3, 30.6 min), model 67.8%, normal 68.0% and hit-rate 71.1% agree tightly. Risk: two 6 assist games in the last 10. Skipped: Harper ast u4.5 (68.8%, normal 65.6% vs hit-rate 76.5% split), Grimes 3pm u2.5 (68.8%, normal 63.6% vs hit-rate 79.0% split), Allen pts o10.5 (68.8%, Mobley out, one 0 pt game in the last 10), LaRavia reb u5.5 and White 3pm u2.5 (70.5%, over the cap), POR-NO (POR -10.5 blowout line), MIN-SAC (MIN -9.5), other games heavy flux. Picks won / picks made stays 18 / 31 until graded.
+
+Day 37 result: Wembanyama had 3 assists vs an under 3.5 line, win. Restart #13 is 2 for 2 (days 35 and 37), balance 3.64 (36.4 dollars at a 10 dollar start). Picks won / picks made = 19 / 32 after day 37 (day 6, day 22 and day 36 void, day 11 and day 34 pass). Best balance reached: 25.33.
+
+Day 38 note (proxy): 7 game slate (WSH-CHA, DEN-DET, OKC-BKN, LAL-HOU, BOS-DAL, SA-MIL, NO-SAC, first tip 7 PM ET), all unstarted at check time. Martin reb u4.5 (LADDER-d38): BOS -1.5 at DAL, total 218.5, no flux flag, Lively, Lawal, de Larrea, Biberovic out (usage x0.966), last-10 reb mean 4.2 (3 4 6 4 5 5 8 2 3 2, 23.9 min), model 68.1%, normal 71.0% and hit-rate 67.9% agree. Risk: Martin is day-to-day (a DNP would void). Skipped: Gafford ast u2.5 (70.0%, at the cap, also day-to-day), Grimes pts u14.5 (normal 65.7% vs hit-rate 78.6% split), George reb u4.5 (WSH usage x0.815 with two out), Thompson, Kuzma and Ware picks (flux flags).
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
