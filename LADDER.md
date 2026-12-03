@@ -51,7 +51,10 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 35 | 2026-11-27 | Karl-Anthony Towns 3pm UNDER (proxy) | 2.5 | -110 | 69% | win (1 3pm) | 1.91 (1.00 x 1.909) |
 | 36 | 2026-11-28 | Anthony Black reb UNDER (proxy) | 5.5 | -110 | 68% | void (did not play, no box score and no plays) | 1.91 (stake returned, restart #13 holds) |
 | 37 | 2026-11-29 | Victor Wembanyama ast UNDER (proxy) | 3.5 | -110 | 68% | win (3 ast) | 3.64 (1.91 x 1.909) |
-| 38 | 2026-11-30 | Caleb Martin reb UNDER (proxy) | 4.5 | -110 | 68% | pending | 3.64 (restart #13) |
+| 38 | 2026-11-30 | Caleb Martin reb UNDER (proxy) | 4.5 | -110 | 68% | void (did not play) | 3.64 (stake returned, restart #13 holds) |
+| 39 | 2026-12-01 | Karl-Anthony Towns reb UNDER (proxy) | 13.5 | -110 | 68% | win (13 reb) | 6.95 (3.64 x 1.909) |
+| 40 | 2026-12-02 | Karl-Anthony Towns 3pm UNDER (proxy) | 2.5 | -110 | 69% | void (did not play) | 6.95 (stake returned, restart #13 holds) |
+| 41 | 2026-12-03 | Tre Jones pts OVER (proxy) | 12.5 | -110 | 67% | pending | 6.95 (restart #13) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -180,6 +183,10 @@ Day 39 note (proxy): 8 game slate (first tip IND-CLE 7 PM ET), all unstarted at 
 Day 39 result: Towns had 13 reb vs an under 13.5 line, win. Restart #13 is 3 for 3 (days 35, 37 and 39, with days 36 and 38 void), balance 6.95 (69.5 dollars at a 10 dollar start). Picks won / picks made = 20 / 33 after day 39 (day 6, day 22, day 36 and day 38 void, day 11 and day 34 pass). Best balance reached: 25.33.
 
 Day 40 note (proxy): 11 game slate (first tip MEM-DET 7 PM ET), all unstarted at the 3:15 PM ET check. Towns 3pm u2.5 (LADDER-d40): NY +7.5 at MIL (under the 10 point blowout line), total 220.5, no NY flux flag (Clarkson, Drummond out, usage x1.007), last-10 3pm mean 1.9 (2 2 1 1 4 2 1 3 3 2, 34.1 min), model 69.1%, normal 68.7% and hit-rate 73.4% agree. Risk: Hart is day-to-day, Towns is not on the injury list. He won this line on day 35. Skipped: Grimes pts u14.5 (69.5%, normal 63.8% vs hit-rate 80.4% split, 47 pt game in the last 10), Caleb Martin ast u3.5 (69.3%, normal 74.9% vs hit-rate 66.2% split, day-to-day void risk), Martin reb u4.5 (68.5%, void on day 38), Thybulle reb u3.5 (68.2%, 8 reb game in the last 10), P.J. Washington 3pm u2.5 (67.5%, normal 62.9% vs hit-rate 76.7%), BKN-OKC picks (blowout line), Nembhard pts (model favors the over). Picks won / picks made stays 20 / 33 until graded.
+
+Day 40 result: Towns did not play in NY-MIL (absent from the ESPN box score and no plays in the play-by-play, he was listed day-to-day), so the pick is a void: stake returned, nothing counts. Restart #13 balance stays 6.95 (69.5 dollars at a 10 dollar start). Picks won / picks made = 20 / 33 after day 40 (day 6, day 22, day 36, day 38 and day 40 void, day 11 and day 34 pass). Best balance reached: 25.33.
+
+Day 41 note (proxy): 3 game slate (WSH-MIA 7:30 PM, CLE-CHI 8 PM, UTAH-POR 10 PM ET), all unstarted at the 3:15 PM ET check. Tre Jones pts o12.5 (LADDER-d41): CHI home vs CLE, CLE -4.5, total 237.5, Powell and Caleb Wilson out (usage x1.118), model 66.9%, normal 69.1% and hit-rate 67.5% agree. Risk: Claxton flux flag, minutes have ranged 12 to 36 over recent games, and he went over 12.5 in only 5 of the last 10 (the model's number leans on the usage boost). Skipped: WSH-MIA and UTAH-POR (spreads 10.5, blowout line), Mitchell 3pm o1.5 (70.7%, over the cap), Buzelis reb o5.5 and Okoro reb u4.5 (over the cap), Okoro ast u2.5 (67.5%, normal 65.0% vs hit-rate 74.1% split), Allen reb u9.5 (64.5%, under 65%). Picks won / picks made stays 20 / 33 until graded.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
