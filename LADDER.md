@@ -55,7 +55,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 39 | 2026-12-01 | Karl-Anthony Towns reb UNDER (proxy) | 13.5 | -110 | 68% | win (13 reb) | 6.95 (3.64 x 1.909) |
 | 40 | 2026-12-02 | Karl-Anthony Towns 3pm UNDER (proxy) | 2.5 | -110 | 69% | void (did not play) | 6.95 (stake returned, restart #13 holds) |
 | 41 | 2026-12-03 | Tre Jones pts OVER (proxy) | 12.5 | -110 | 67% | win (13 pts) | 13.27 (6.95 x 1.909) |
-| 42 | 2026-12-04 | Daniel Gafford ast UNDER (proxy) | 2.5 | -110 | 68% | pending | 13.27 (restart #13) |
+| 42 | 2026-12-04 | Daniel Gafford ast UNDER (proxy) | 2.5 | -110 | 68% | loss (5 ast) | 1.00 (ladder dead from 13.27, restart #14 at day 43) |
+| 43 | 2026-12-05 | Cedric Coward pts UNDER (proxy) | 18.5 | -110 | 67% | pending | 1.00 (restart #14) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -192,6 +193,10 @@ Day 41 note (proxy): 3 game slate (WSH-MIA 7:30 PM, CLE-CHI 8 PM, UTAH-POR 10 PM
 Day 41 result: Tre Jones scored 13 pts vs an over 12.5 line, win. Restart #13 is 4 for 4 (days 35, 37, 39 and 41, with days 36, 38 and 40 void), balance 13.27 (132.7 dollars at a 10 dollar start). Picks won / picks made = 21 / 34 after day 41 (day 6, day 22, day 36, day 38 and day 40 void, day 11 and day 34 pass). Best balance reached: 25.33.
 
 Day 42 note (proxy): 2 game slate (PHI-ATL 7 PM, SA-DAL 9:30 PM ET), both unstarted at the 3:15 PM ET check. Gafford ast u2.5 (LADDER-d42): DAL home vs SA, SA -8.5 (under the 10 point blowout line), total 223.5, no DAL flux flag, Lively, Lawal, Biberovic, de Larrea out (usage x1.008), last-10 ast mean 2.0 (0 3 1 3 4 3 2 2 1 1, 23.4 min), model 67.7%, normal 69.6% and hit-rate 68.8% agree tightly. Risk: he had 3 or more in 4 of the last 10. Skipped: Castle ast u8.5 (68.7%, over 8.5 in 6 of last 10), Castle pts u22.5 and 3pm u3.5 and Risacher 3pm u1.5 (over the 70% cap), Caleb Martin ast u3.5 (69.5%, day-to-day, normal 75.3% vs hit-rate 66.2%), Alexander-Walker ast u3.5 (68.2%, ATL flux). Picks won / picks made stays 21 / 34 until graded.
+
+Day 42 result: Gafford had 5 assists vs an under 2.5 line, loss. Restart #13 dies at 13.27 (132.7 dollars at a 10 dollar start) and the balance resets to 1.00 (10 dollars), restart #14 at day 43. Picks won / picks made = 21 / 35 after day 42 (day 6, day 22, day 36, day 38 and day 40 void, day 11 and day 34 pass). Best balance reached: 25.33.
+
+Day 43 note (proxy): 2 game slate (BOS-DET 7:30 PM, MEM-POR 10 PM ET), both unstarted at the 3:15 PM ET check. Coward pts u18.5 (LADDER-d43): MEM at POR, POR -4.5, total 223.5, no MEM flux flag, Pippen, Boozer, Grant, GG Jackson, Saunders out (usage x0.994), model 66.6%, normal 68.7% and hit-rate 67.2% agree, not on the ESPN injury list. Risk: over 18.5 in 5 of the last 10 (12 24 16 22 14 16 23 19 20 18), the edge leans on the longer 40 game sample. Skipped: Spencer reb u3.5 (73.0%) and Coward reb u6.5 (71.0%), over the cap; Mashack reb u3.5 (64.1%, under 65%); White 3pm u2.5 (69.8%, BOS flux), Reed ast u2.5 (69.6%, DET flux, normal 74.7% vs hit-rate 67.1%), Camara reb u5.5 (66.0%, POR flux). Picks won / picks made stays 21 / 35 until graded.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
