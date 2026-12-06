@@ -35644,3 +35644,27 @@ player_id,player,pnorm,team,game_id,game_date,season,season_type,matchup,home,op
 5061568,Carter Bryant,carter bryant,SA,401909451,2026-12-04,2026-27,Regular Season,SA @ DAL,0,DAL,W,14,0,0,0,0,2,0,2,0,0,1,0,0,1,-2,0
 5104157,Victor Wembanyama,victor wembanyama,SA,401909451,2026-12-04,2026-27,Regular Season,SA @ DAL,0,DAL,W,36,40,6,2,3,7,13,21,11,13,1,2,2,4,17,1
 5211175,Zaccharie Risacher,zaccharie risacher,DAL,401909451,2026-12-04,2026-27,Regular Season,DAL vs. SA,1,SA,L,23,6,4,2,0,3,2,5,2,2,1,0,2,1,-7,1
+4251,Paul George,paul george,BOS,401909452,2026-12-05,2026-27,Regular Season,BOS @ DET,0,DET,W,34,16,10,3,0,5,5,12,6,7,0,0,3,0,10,1
+2596112,Javonte Green,javonte green,DET,401909452,2026-12-05,2026-27,Regular Season,DET vs. BOS,1,BOS,L,3,0,1,0,0,0,0,1,0,0,0,0,0,0,2,0
+3078576,Derrick White,derrick white,BOS,401909452,2026-12-05,2026-27,Regular Season,BOS @ DET,0,DET,W,34,12,6,8,2,2,4,6,2,2,2,1,0,1,19,1
+3157465,Duncan Robinson,duncan robinson,DET,401909452,2026-12-05,2026-27,Regular Season,DET vs. BOS,1,BOS,L,30,10,1,3,1,5,4,9,1,1,2,0,1,2,-7,1
+3908845,John Collins,john collins,DET,401909452,2026-12-05,2026-27,Regular Season,DET vs. BOS,1,BOS,L,28,14,3,0,2,7,5,13,2,4,0,1,1,6,-18,1
+4065648,Jayson Tatum,jayson tatum,BOS,401909452,2026-12-05,2026-27,Regular Season,BOS @ DET,0,DET,W,37,27,6,6,4,6,10,20,3,4,0,3,3,0,10,1
+4065804,Sam Hauser,sam hauser,BOS,401909452,2026-12-05,2026-27,Regular Season,BOS @ DET,0,DET,W,15,2,2,0,0,2,1,3,0,0,0,0,0,0,2,0
+4066354,Payton Pritchard,payton pritchard,BOS,401909452,2026-12-05,2026-27,Regular Season,BOS @ DET,0,DET,W,33,23,1,5,1,6,11,18,0,0,1,0,2,2,6,0
+4066372,Kevin Huerter,kevin huerter,DET,401909452,2026-12-05,2026-27,Regular Season,DET vs. BOS,1,BOS,L,31,9,4,3,1,2,4,10,0,0,1,0,0,2,-4,0
+4277951,Luka Garza,luka garza,BOS,401909452,2026-12-05,2026-27,Regular Season,BOS @ DET,0,DET,W,4,2,0,0,0,2,1,3,0,0,0,0,0,0,-5,0
+4278562,Paul Reed,paul reed,DET,401909452,2026-12-05,2026-27,Regular Season,DET vs. BOS,1,BOS,L,12,2,1,2,0,0,1,3,0,0,1,0,0,1,11,0
+4351852,Mitchell Robinson,mitchell robinson,BOS,401909452,2026-12-05,2026-27,Regular Season,BOS @ DET,0,DET,W,22,4,5,0,0,0,2,2,0,3,0,0,1,1,1,0
+4395702,Isaiah Joe,isaiah joe,DET,401909452,2026-12-05,2026-27,Regular Season,DET vs. BOS,1,BOS,L,32,21,1,0,5,9,8,16,0,0,3,0,1,4,-20,1
+4397251,Ron Harper Jr.,ron harper jr,BOS,401909452,2026-12-05,2026-27,Regular Season,BOS @ DET,0,DET,W,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+4397424,Neemias Queta,neemias queta,BOS,401909452,2026-12-05,2026-27,Regular Season,BOS @ DET,0,DET,W,19,10,6,2,1,1,4,7,1,1,1,0,3,6,12,1
+4397449,Elijah Harkless,elijah harkless,DET,401909452,2026-12-05,2026-27,Regular Season,DET vs. BOS,1,BOS,L,13,0,1,2,0,2,0,5,0,0,2,1,2,3,-2,0
+4397882,Tolu Smith,tolu smith,DET,401909452,2026-12-05,2026-27,Regular Season,DET vs. BOS,1,BOS,L,4,1,1,0,0,0,0,0,1,2,0,0,1,1,-10,0
+4593841,Baylor Scheierman,baylor scheierman,BOS,401909452,2026-12-05,2026-27,Regular Season,BOS @ DET,0,DET,W,16,4,5,3,0,2,0,3,4,4,0,0,1,1,16,0
+4683689,Jordan Walsh,jordan walsh,BOS,401909452,2026-12-05,2026-27,Regular Season,BOS @ DET,0,DET,W,19,17,5,0,3,3,7,9,0,0,1,2,0,3,2,1
+4683771,Ronald Holland II,ronald holland ii,DET,401909452,2026-12-05,2026-27,Regular Season,DET vs. BOS,1,BOS,L,14,6,3,1,0,0,3,4,0,0,0,0,0,2,1,0
+4684742,Ausar Thompson,ausar thompson,DET,401909452,2026-12-05,2026-27,Regular Season,DET vs. BOS,1,BOS,L,35,18,13,10,0,0,7,13,4,5,1,2,2,1,-16,1
+4700852,Chaz Lanier,chaz lanier,DET,401909452,2026-12-05,2026-27,Regular Season,DET vs. BOS,1,BOS,L,2,0,0,0,0,1,0,1,0,0,0,0,0,0,-4,0
+5107199,Daniss Jenkins,daniss jenkins,DET,401909452,2026-12-05,2026-27,Regular Season,DET vs. BOS,1,BOS,L,37,22,2,3,4,7,8,12,2,2,2,1,1,2,-3,1
+5175647,Hugo Gonzalez,hugo gonzalez,BOS,401909452,2026-12-05,2026-27,Regular Season,BOS @ DET,0,DET,W,7,0,0,0,0,0,0,1,0,0,1,0,1,0,-3,0
