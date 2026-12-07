@@ -214,5 +214,5 @@ AD asked for the highest hit rate and left the call to Claude. Based on lab expe
 - Model v2 is live (calibrated probabilities, see LAB.md). Day 45 was already priced with it (Randle 69.9%).
 - Band is now 65% to 80% model confidence (was 65% to 70%), and the pick is the highest-confidence candidate inside it. Backtest of this exact rule over 347 days: about 80% hit rate, versus about 70% for the old 65-70% rule.
 - Dropped: "normal and hit-rate outputs must agree" (it lowered the hit rate in the backtest).
-- Kept: no flux teams, no 10+ point spreads, check injuries, and skip players listed day-to-day when a similar pick exists (five of the six voids were day-to-day players).
+- Kept: no flux teams, no 10+ point spreads, check injuries, and skip players listed day-to-day when a similar pick exists (four of the five voids, days 22, 36, 38 and 40, were players listed day-to-day).
 - Honest caveat: a real book would price an 80% prop far shorter than -110, so the paper balance now grows faster than real betting could. The hit rate (picks won / picks made) stays the number that matters.
