@@ -208,3 +208,11 @@ Day 45 note (proxy): 4 game slate (MIA-IND 7 PM, CHA-TOR 7:30 PM, BKN-CHI 8 PM, 
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
+
+## Rule change (Dec 7, 2026, from day 46)
+AD asked for the highest hit rate and left the call to Claude. Based on lab experiment 7 (LAB.md), from day 46 on:
+- Model v2 is live (calibrated probabilities, see LAB.md). Day 45 was already priced with it (Randle 69.9%).
+- Band is now 65% to 80% model confidence (was 65% to 70%), and the pick is the highest-confidence candidate inside it. Backtest of this exact rule over 347 days: about 80% hit rate, versus about 70% for the old 65-70% rule.
+- Dropped: "normal and hit-rate outputs must agree" (it lowered the hit rate in the backtest).
+- Kept: no flux teams, no 10+ point spreads, check injuries, and skip players listed day-to-day when a similar pick exists (five of the six voids were day-to-day players).
+- Honest caveat: a real book would price an 80% prop far shorter than -110, so the paper balance now grows faster than real betting could. The hit rate (picks won / picks made) stays the number that matters.
