@@ -70,6 +70,18 @@ OPP_SHRINK = 150.0  # opponent adjustment is pulled hard toward 1.0
 EARLY_ON = False
 EARLY_STEPS = [(7, -0.05), (21, -0.01)]
 EARLY_START = None
+# Model v2 (lab experiment 7 in LAB.md, Dec 2026). Tested at the ladder's proxy lines on 2024-25, 2025-26 and
+# 2026-27 to date, each priced from earlier games only: log loss 0.668 -> 0.664 and 0.662 -> 0.657, and the 65-70%
+# band hits what it says (67.2% predicted, 67.8% and 68.2% actual). Three parts:
+#  1. per-minute rate times a minutes projection with a short memory (roles change faster than skill)
+#  2. the smooth part of the blend is a negative binomial (counts are skewed), not a bell curve
+#  3. a logistic calibration on P(over), fitted on all three seasons: the model was overconfident (slope 0.78),
+#     regressed too little to the 40-game mean (gap), overrated rebound/assist/three overs, bench players' overs
+#     and players coming off 3+ days without a game (often a return from injury).
+V2 = {"on": True, "min_halflife": 5.0, "prior": 40.0,
+      "cal": {"stats": ["pts", "reb", "ast", "3pm"], "a": 0.0723, "b": 0.783,
+              "stat": {"reb": -0.1426, "ast": -0.0826, "3pm": -0.0886},
+              "bench": -0.0962, "gap": 0.5053, "gap_clip": 0.5, "rest3": -0.094}}
 USAGE_STRENGTH = 0.5  # share of the measured with/without effect that is applied (0.5 tested best out of sample)
 BOOST_SHRINK = 20.0  # games-out pseudo-count: teammate splits are noisy, so pull them toward 1.0
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
@@ -190,8 +202,34 @@ def phi(z):
     return 0.5 * (1 + math.erf(z / math.sqrt(2)))
 
 
-def price_dist(xs, line, side, halflife=HALFLIFE, scale=1.0, prior=PRIOR, shrink=None):
-    """xs newest first. Blend of recency-weighted normal and recency-weighted hit rate."""
+def nb_cdf(k, mu, var):
+    """P(X <= k) for a negative binomial with this mean and variance (Poisson when var <= mu)."""
+    if k < 0:
+        return 0.0
+    mu = max(mu, 1e-3)
+    if var <= mu * 1.0001:
+        p = s = math.exp(-mu)
+        for i in range(1, k + 1):
+            p *= mu / i
+            s += p
+        return min(s, 1.0)
+    r = mu * mu / (var - mu)
+    q = mu / (r + mu)
+    p = s = math.exp(r * math.log(1 - q))
+    for i in range(1, k + 1):
+        p *= (r + i - 1) / i * q
+        s += p
+    return min(s, 1.0)
+
+
+def logit(p):
+    p = min(max(p, 1e-6), 1 - 1e-6)
+    return math.log(p / (1 - p))
+
+
+def price_dist(xs, line, side, halflife=HALFLIFE, scale=1.0, prior=PRIOR, shrink=None, nb=False):
+    """xs newest first. Blend of recency-weighted smooth curve (normal, or negative binomial when nb) and
+    recency-weighted hit rate."""
     xs = [x * scale for x in xs]
     w = [0.5 ** (i / halflife) for i in range(len(xs))]
     sw = sum(w)
@@ -204,8 +242,13 @@ def price_dist(xs, line, side, halflife=HALFLIFE, scale=1.0, prior=PRIOR, shrink
         hi, lo = int(line) + 1, int(line) - 1
     else:
         hi, lo = math.floor(line) + 1, math.floor(line)
-    n_over = 1 - phi((hi - 0.5 - mu) / sd)
-    n_under = phi((lo + 0.5 - mu) / sd)
+    if nb:
+        v_nb = var * (1 + 1.0 / neff)
+        n_over = 1 - nb_cdf(hi - 1, mu, v_nb)
+        n_under = nb_cdf(lo, mu, v_nb)
+    else:
+        n_over = 1 - phi((hi - 0.5 - mu) / sd)
+        n_under = phi((lo + 0.5 - mu) / sd)
     n_push = max(0.0, 1 - n_over - n_under)
     e_over = sum(a for a, x in zip(w, xs) if x > line + 1e-9) / sw
     e_under = sum(a for a, x in zip(w, xs) if x < line - 1e-9) / sw
@@ -220,7 +263,27 @@ def price_dist(xs, line, side, halflife=HALFLIFE, scale=1.0, prior=PRIOR, shrink
     p_win = 0.5 + (SHRINK if shrink is None else shrink) * (p_win - 0.5)
     p_win = min(max(p_win, 0.02), 0.98)
     return dict(p_win=p_win, p_push=p_push, p_norm=n_over if over else n_under,
-                p_emp=e_over if over else e_under, mu=mu, sd=sd, neff=neff)
+                p_emp=e_over if over else e_under, mu=mu, sd=sd, neff=neff,
+                p_over_s=0.5 + (SHRINK if shrink is None else shrink) * (p_over - 0.5),
+                p_under_s=0.5 + (SHRINK if shrink is None else shrink) * (p_under - 0.5))
+
+
+def calibrate_v2(res, side, stat, line, raw_mean, starter, rest_days):
+    """Model v2 step 3: logistic calibration of P(over) (see V2). Returns the calibrated P(win) for `side`."""
+    c = V2["cal"]
+    po, pu = res["p_over_s"], res["p_under_s"]
+    q = po / (po + pu) if po + pu > 0 else 0.5
+    gap = (raw_mean - line) / line if line > 0 else 0.0
+    gap = min(max(gap, -c["gap_clip"]), c["gap_clip"])
+    z = c["a"] + c["b"] * logit(q) + c["stat"].get(stat, 0.0) + c["gap"] * gap
+    if not starter:
+        z += c["bench"]
+    if rest_days is not None and rest_days >= 3:
+        z += c["rest3"]
+    q2 = 1 / (1 + math.exp(-z))
+    live = 1 - res["p_push"]
+    p = q2 * live if side == "over" else (1 - q2) * live
+    return min(max(p, 0.02), 0.98)
 
 
 def history(con, pid, stat, before=None, limit=40):
@@ -472,15 +535,23 @@ def predict(con, pid, stat, line, side, before=None, opp=None, exp_min=None, hal
     ms = [r["mins"] for r in h]
     avg_min = sum(ms[:10]) / len(ms[:10])
     scale, notes = 1.0, []
+    v2 = V2["on"] and stat != "min"
+    raw_xs, raw_mean = xs, sum(xs) / len(xs)
+    base_min = avg_min
+    if v2:
+        wm = [0.5 ** (i / V2["min_halflife"]) for i in range(len(ms))]
+        base_min = sum(a * b for a, b in zip(wm, ms)) / sum(wm)
+        xs = [x / m * base_min for x, m in zip(xs, ms)]
+        notes.append("per-minute rate x projected %.1f minutes (recent minutes weighted)" % base_min)
     if opp and stat in CTX_STATS:  # same stats the dashboard has factors for
         f, n = opp_factor(con, opp, stat)
         scale *= f
         notes.append("opponent factor x%.3f (from %d player-games, shrunk)" % (f, n))
     starter = sum(1 for r in h[:5] if r["starter"]) >= 3
     fm, ft = ctx_factors(ctx, stat, starter, spread, total)
-    if exp_min and avg_min > 0 and stat != "min":
-        scale *= exp_min / avg_min
-        notes.append("minutes scaled %.1f -> %.1f (your number)" % (avg_min, exp_min))
+    if exp_min and base_min > 0 and stat != "min":
+        scale *= exp_min / base_min
+        notes.append("minutes scaled %.1f -> %.1f (your number)" % (base_min, exp_min))
     elif fm != 1.0:
         scale *= fm
         notes.append("spread %+g: %s minutes x%.3f" % (spread, "starter" if starter else "bench", fm))
@@ -505,12 +576,21 @@ def predict(con, pid, stat, line, side, before=None, opp=None, exp_min=None, hal
             scale *= um
             notes.append("teammates: %d out tonight, usage x%.3f (past absences removed from his average)" %
                          (sum(1 for e in entries if e[1]), um))
-    res = price_dist(xs, line, side, halflife, scale, prior, shrink)
-    sh = early_shift(con, on_date or before or et_today().isoformat())
+    day = on_date or before or et_today().isoformat()
+    if v2:
+        res = price_dist(xs, line, side, halflife, scale, V2["prior"] if prior == PRIOR else prior, shrink, nb=True)
+        if stat in V2["cal"]["stats"]:
+            rest = (date.fromisoformat(day) - date.fromisoformat(h[0]["game_date"])).days
+            res["p_win"] = calibrate_v2(res, side, stat, line, raw_mean, starter, rest)
+            notes.append("calibrated (v2): line %+.0f%% vs 40-game mean, %s, %d day(s) since last game" %
+                         (100 * (line - raw_mean) / raw_mean if raw_mean else 0, "starter" if starter else "bench", rest))
+    else:
+        res = price_dist(xs, line, side, halflife, scale, prior, shrink)
+    sh = early_shift(con, day)
     if sh:
         res["p_win"] = min(max(res["p_win"] + (sh if side == "over" else -sh), 0.02), 0.98)
         notes.append("early season: overs %+.0f points, unders %+.0f points (lab experiment 3)" % (sh * 100, -sh * 100))
-    res.update(avg_min=avg_min, n=len(h), last=xs[:10], notes=notes)
+    res.update(avg_min=avg_min, n=len(h), last=raw_xs[:10], notes=notes)
     return res
 
 
@@ -847,7 +927,7 @@ def cmd_export(args):
     n_games = con.execute("SELECT COUNT(DISTINCT game_id) FROM game_log").fetchone()[0]
     last = con.execute("SELECT MAX(game_date) FROM game_log").fetchone()[0]
     meta = {"season": season, "rows": n_rows, "games": n_games, "players": len(players), "last_game_date": last,
-            "fields": LOG_FIELDS, "model": {"halflife": HALFLIFE, "prior": PRIOR, "shrink": SHRINK, "usage": USAGE_STRENGTH},
+            "fields": LOG_FIELDS, "model": {"halflife": HALFLIFE, "prior": PRIOR, "shrink": SHRINK, "usage": USAGE_STRENGTH, "v2": V2},
             "early": {"on": EARLY_ON, "steps": EARLY_STEPS, "start": EARLY_START or (con.execute(
                 "SELECT MIN(game_date) FROM game_log WHERE season_type LIKE '%Regular%' AND season=?", (season,)).fetchone()[0])}}
 

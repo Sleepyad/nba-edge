@@ -83,15 +83,43 @@ class Parity(unittest.TestCase):
             day = lambda n: (date.fromisoformat(first) + timedelta(days=n)).isoformat()
             off = ne.predict(con, pid, "pts", 12.5, "over", on_date=day(1))["p_win"]
             offu = ne.predict(con, pid, "pts", 12.5, "under", on_date=day(1))["p_win"]
+            rest3 = ne.V2["cal"]["rest3"]
             try:
                 ne.EARLY_ON, ne.EARLY_START = True, first
+                ne.V2["cal"]["rest3"] = 0.0  # days since the last game change v2's calibration; hold that part still here
                 self.assertAlmostEqual(ne.predict(con, pid, "pts", 12.5, "over", on_date=day(1))["p_win"], off - 0.05, places=6)
                 self.assertAlmostEqual(ne.predict(con, pid, "pts", 12.5, "under", on_date=day(1))["p_win"], offu + 0.05, places=6)
                 self.assertAlmostEqual(ne.predict(con, pid, "pts", 12.5, "over", on_date=day(10))["p_win"],
                                        ne.predict(con, pid, "pts", 12.5, "over", on_date=day(60))["p_win"] - 0.01, places=6)
             finally:
                 ne.EARLY_ON, ne.EARLY_START = False, None
+                ne.V2["cal"]["rest3"] = rest3
             self.assertAlmostEqual(ne.predict(con, pid, "pts", 12.5, "over", on_date=day(1))["p_win"], off, places=9)
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+
+
+    def test_model_v2(self):
+        """v2 is on, sums to one across sides, and its calibration terms move P(over) the way the lab measured."""
+        tmp = tempfile.mkdtemp()
+        try:
+            db = os.path.join(tmp, "demo.db")
+            ne.cmd_demo(type("A", (), {"db": db})())
+            con = ne.conn(db)
+            pid = con.execute("SELECT player_id FROM game_log LIMIT 1").fetchone()[0]
+            last = con.execute("SELECT MAX(game_date) FROM game_log WHERE player_id=? AND mins>=5", (pid,)).fetchone()[0]
+            nxt = lambda n: (date.fromisoformat(last) + timedelta(days=n)).isoformat()
+            self.assertTrue(ne.V2["on"])
+            o = ne.predict(con, pid, "pts", 12.5, "over", on_date=nxt(1))
+            u = ne.predict(con, pid, "pts", 12.5, "under", on_date=nxt(1))
+            self.assertAlmostEqual(o["p_win"] + u["p_win"], 1.0, places=9)
+            self.assertLess(ne.predict(con, pid, "pts", 12.5, "over", on_date=nxt(4))["p_win"], o["p_win"])
+            self.assertLess(ne.predict(con, pid, "pts", 14.5, "over", on_date=nxt(1))["p_win"], o["p_win"])
+            ne.V2["on"] = False
+            try:
+                self.assertNotAlmostEqual(ne.predict(con, pid, "pts", 12.5, "over", on_date=nxt(1))["p_win"], o["p_win"], places=4)
+            finally:
+                ne.V2["on"] = True
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
 

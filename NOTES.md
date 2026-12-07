@@ -33,6 +33,7 @@ Cloud, no action needed: GitHub sync every 30 min, paper-bet grading, daily news
 HALFLIFE 12 games, PRIOR 20 (bell curve counts as 20 games vs the raw hit rate), SHRINK 0.92 toward 50%, OPP_SHRINK 150, USAGE_STRENGTH 0.5, BOOST_SHRINK 20.
 1. Last 40 games with minutes >= 5, recency weighted. 2. Blend weighted hit rate with a bell curve. 3. Opponent factor. 4. Teammate-out usage: with/without ratios (pts, reb, ast, 3pm) per rotation teammate, half strength, and the share of his recent games that teammate missed is divided out so long injuries are not double counted (games for a previous team are ignored). 5. Optional spread (starter/bench minutes by |spread| bucket) and total (pace slope). 6. Shrink.
 Out-of-sample result (fit before 2026-01-31, 100,000 predictions after): log loss 0.5970 own history only, 0.5968 plus spread/total, 0.5953 plus teammates out. First version scored about 0.603, so retuning gave the biggest gain. Spread and total barely help, so they stay optional. This tests against outcomes, NOT against a sportsbook: no free player prop lines exist.
+Model v2 (Dec 7, 2026, LIVE, lab experiment 7): per-minute rate x minutes projection, negative binomial, logistic calibration (see `V2` in nba_edge.py). Switch off with `V2["on"] = False`. Backtest at the ladder's proxy lines: `python lab/ladder_backtest.py --start 2026-10-27 --end <yesterday>`.
 Python (`predict`) and JavaScript (`predict` in docs/index.html) must stay identical. Change one, change the other, run `python -m unittest discover tests`.
 
 ## Facts and limits

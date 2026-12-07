@@ -49,3 +49,35 @@ Same script, same method, current data (through Nov 6). No model change, `EARLY_
 
 - Week 1 is now -6.3 with a bigger sample (it was -10.5 on the first 4 days), in line with 2024 (-6.3) and 2025 (-4.3). Weeks 2 to 3 are -2.3, versus -1.6 in 2024 and -0.3 in 2025.
 - Does it fade like prior years? Yes, mostly: the gap shrinks by about 4 points, but it stays a bit wider than in 2024 and 2025 (points still -5.9, threes and rebounds back near zero), so the proposed -1 point for days 8 to 21 looks about right, maybe slightly light for points.
+
+## 7. Model v2: backtest of the ladder's exact situation (Dec 7, 2026), LIVE
+Asked by AD after 23 of 37 ladder picks hit (62%) against a stated 65-70%. Script: `lab/ladder_backtest.py --start A --end B`.
+It rebuilds every past player-game the ladder could have picked (last-10 minutes 20+, 15+ games with the team, proxy line = last-10 mean rounded to x.5, pts/reb/ast/3pm at the usual minimum lines), priced only from earlier games, with opponent factors refit weekly from earlier games. 2023-24 and 2024-25 come from the lab database (rebuild command in experiment 3). Splits: A = 2024-25, B = 2025-26, C = 2026-27 through Dec 6 (Nov 1 or Oct 27 onward, about 42,000 / 43,000 / 9,400 cases).
+
+What the old model (v1) got wrong, the same way in every season:
+- It was a bit overconfident overall and regressed too little toward the 40-game mean when the proxy line sat far from it.
+- In the 65-70% band, overs hit only 60-65% while unders hit about 70% (assist and three overs worst).
+- Rebound overs, bench players' overs and players coming off 3+ days without a game (often back from injury) went over less often than priced.
+- Tried and dropped: back-to-back, home/away, minutes trend (coefficients flipped sign between seasons).
+
+v2 (live, `V2` at the top of nba_edge.py, mirrored in docs/index.html through meta.json):
+1. per-minute rate times a minutes projection with a 5-game half-life; 2. negative binomial instead of the bell curve for the smooth part, prior 40; 3. logistic calibration of P(over): slope on logit, offsets for reb/ast/3pm, bench, 3+ days rest, and the gap between the line and the 40-game mean. Coefficients fitted on A+B+C; held-out checks below were fitted on earlier seasons only.
+
+| Test | v1 log loss | v2 log loss | v1 65-70% band (pred / actual) | v2 65-70% band (pred / actual) |
+|---|---|---|---|---|
+| B (cal fitted on A) | 0.6676 | 0.6641 | 67.2 / 69.0, month sd 3.0 | 67.2 / 67.8, month sd 2.6 |
+| C (cal fitted on A+B) | 0.6617 | 0.6569 | 67.2 / 68.5, month sd 4.2 | 67.2 / 68.2, month sd 0.4 |
+
+The ladder's choice (each day, the single highest pick in the band), 347 test days pooled over A, B, C:
+
+| Band | v1 | v2 |
+|---|---|---|
+| 65-70% | 70.6% | 69.5% |
+| 65-75% | 77.2% | 76.7% |
+| 65-80% | 78.7% | 80.1% |
+| 70-80% | 78.7% | 80.1% |
+
+- For the one daily pick, v1 and v2 are about equal (+/- 2.3 points). v2's gain is honest probabilities everywhere (overs and unders, every stat, month to month), not a better top pick.
+- The 70% cap costs about 8 to 10 points of hit rate. Above 70% the model is NOT fooled in this test: 70-75% picks hit 72-75%, 75-80% hit 77-80%. But on a real book a 78% prop is priced near -350, so at the ladder's flat -110 a higher cap flatters the paper balance. AD decides.
+- The "normal and hit-rate agree" filter did not help (65-75% band: 76.7% without it, 74.6% with it). Skipping 10+ point spreads: +0.8 (noise).
+- The ladder's real 62% sits inside the noise of the backtest's 70.6% for the same rule (37 picks, +/- 8 points).

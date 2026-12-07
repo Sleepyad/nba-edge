@@ -187,7 +187,17 @@ function erf(x) { // Abramowitz-Stegun 7.1.26, error < 1.5e-7
   return s * y;
 }
 const phi = z => 0.5 * (1 + erf(z / Math.SQRT2));
-function priceDist(xsIn, line, side, scale = 1, halflife = META.model.halflife, prior = META.model.prior) {
+function nbCdf(k, mu, v) { // P(X <= k), negative binomial with mean mu and variance v (Poisson when v <= mu)
+  if (k < 0) return 0;
+  mu = Math.max(mu, 1e-3);
+  if (v <= mu * 1.0001) { let p = Math.exp(-mu), s = p; for (let i = 1; i <= k; i++) { p *= mu / i; s += p; } return Math.min(s, 1); }
+  const r = mu * mu / (v - mu), q = mu / (r + mu);
+  let p = Math.exp(r * Math.log(1 - q)), s = p;
+  for (let i = 1; i <= k; i++) { p *= (r + i - 1) / i * q; s += p; }
+  return Math.min(s, 1);
+}
+const logit = p => { p = Math.min(Math.max(p, 1e-6), 1 - 1e-6); return Math.log(p / (1 - p)); };
+function priceDist(xsIn, line, side, scale = 1, halflife = META.model.halflife, prior = META.model.prior, nb = false) {
   const xs = xsIn.map(x => x * scale);
   const w = xs.map((_, i) => Math.pow(0.5, i / halflife));
   const sw = w.reduce((a, b) => a + b, 0);
@@ -198,7 +208,9 @@ function priceDist(xsIn, line, side, scale = 1, halflife = META.model.halflife, 
   const sd = Math.max(Math.sqrt(v * (1 + 1 / neff)), 0.5);
   const hi = Number.isInteger(line) ? line + 1 : Math.floor(line) + 1;
   const lo = Number.isInteger(line) ? line - 1 : Math.floor(line);
-  const nOver = 1 - phi((hi - 0.5 - mu) / sd), nUnder = phi((lo + 0.5 - mu) / sd);
+  const vNb = v * (1 + 1 / neff);
+  const nOver = nb ? 1 - nbCdf(hi - 1, mu, vNb) : 1 - phi((hi - 0.5 - mu) / sd);
+  const nUnder = nb ? nbCdf(lo, mu, vNb) : phi((lo + 0.5 - mu) / sd);
   const nPush = Math.max(0, 1 - nOver - nUnder);
   let eOver = 0, eUnder = 0;
   xs.forEach((x, i) => { if (x > line + 1e-9) eOver += w[i]; else if (x < line - 1e-9) eUnder += w[i]; });
@@ -212,7 +224,20 @@ function priceDist(xsIn, line, side, scale = 1, halflife = META.model.halflife, 
   let pWin = over ? pO : pU;
   pWin = 0.5 + META.model.shrink * (pWin - 0.5);
   pWin = Math.min(Math.max(pWin, 0.02), 0.98);
-  return { pWin, pPush: pP, pNorm: over ? nOver : nUnder, pEmp: over ? eOver : eUnder, mu, sd, neff };
+  const sh = META.model.shrink;
+  return { pWin, pPush: pP, pNorm: over ? nOver : nUnder, pEmp: over ? eOver : eUnder, mu, sd, neff,
+    pOverS: 0.5 + sh * (pO - 0.5), pUnderS: 0.5 + sh * (pU - 0.5) };
+}
+function calibrateV2(res, side, stat, line, rawMean, starter, rest) { // model v2 step 3, see V2 in nba_edge.py
+  const c = META.model.v2.cal, po = res.pOverS, pu = res.pUnderS;
+  const q = po + pu > 0 ? po / (po + pu) : 0.5;
+  let gap = line > 0 ? (rawMean - line) / line : 0;
+  gap = Math.min(Math.max(gap, -c.gap_clip), c.gap_clip);
+  let z = c.a + c.b * logit(q) + (c.stat[stat] || 0) + c.gap * gap;
+  if (!starter) z += c.bench;
+  if (rest !== null && rest >= 3) z += c.rest3;
+  const q2 = 1 / (1 + Math.exp(-z)), live = 1 - res.pPush;
+  return Math.min(Math.max(side === "over" ? q2 * live : (1 - q2) * live, 0.02), 0.98);
 }
 const statVal = (row, stat) => IDX[stat].reduce((a, i) => a + row[i], 0);
 function spreadBucket(sp) { const a = Math.abs(sp); return CTX.edges.filter(e => a >= e).length; }
@@ -254,16 +279,26 @@ function earlyShift(day) {
 function predict(p, stat, line, side, opp, expMin, spread = null, total = null, outs = null, onDate = null) {
   const h = p.logs.filter(r => r[3] >= 5).slice(0, 40);
   if (h.length < 5) return null;
-  const xs = h.map(r => statVal(r, stat));
+  const rawXs = h.map(r => statVal(r, stat));
+  let xs = rawXs;
   const avgMin = h.slice(0, 10).reduce((a, r) => a + r[3], 0) / Math.min(10, h.length);
   let scale = 1; const notes = [];
+  const V2 = META.model.v2, v2 = !!(V2 && V2.on) && stat !== "min";
+  const rawMean = rawXs.reduce((a, b) => a + b, 0) / rawXs.length;
+  let baseMin = avgMin;
+  if (v2) {
+    const wm = h.map((_, i) => Math.pow(0.5, i / V2.min_halflife));
+    baseMin = h.reduce((a, r, i) => a + wm[i] * r[3], 0) / wm.reduce((a, b) => a + b, 0);
+    xs = rawXs.map((x, i) => x / h[i][3] * baseMin);
+    notes.push(`per-minute rate x projected ${baseMin.toFixed(1)} minutes (recent minutes weighted)`);
+  }
   if (opp && OPP[stat] && OPP[stat][opp]) {
     const [f, n] = OPP[stat][opp]; scale *= f;
     notes.push(`opponent factor x${f.toFixed(3)} (${n} player-games, shrunk)`);
   }
   const starter = h.slice(0, 5).filter(r => r[12]).length >= 3;
   const [fm, ft] = ctxFactors(stat, starter, spread, total);
-  if (expMin && avgMin > 0 && stat !== "min") { scale *= expMin / avgMin; notes.push(`minutes scaled ${avgMin.toFixed(1)} to ${expMin} (your number)`); }
+  if (expMin && baseMin > 0 && stat !== "min") { scale *= expMin / baseMin; notes.push(`minutes scaled ${baseMin.toFixed(1)} to ${expMin} (your number)`); }
   else if (fm !== 1) { scale *= fm; notes.push(`spread ${spread > 0 ? "+" : ""}${spread}: ${starter ? "starter" : "bench"} minutes x${fm.toFixed(3)}`); }
   if (ft !== 1) { scale *= ft; notes.push(`game total ${total}: pace x${ft.toFixed(3)}`); }
   const mine = BOOST[String(p.id)];
@@ -279,10 +314,19 @@ function predict(p, stat, line, side, opp, expMin, spread = null, total = null, 
     const um = usageMult(entries, stat, comp);
     if (Math.abs(um - 1) > 1e-9) { scale *= um; notes.push(`teammates: ${entries.filter(e => e[1]).length} out tonight, usage x${um.toFixed(3)} (past absences removed from his average)`); }
   }
-  const res = priceDist(xs, line, side, scale);
-  const sh = earlyShift(onDate || etDate());
+  const day = onDate || etDate();
+  let res;
+  if (v2) {
+    res = priceDist(xs, line, side, scale, META.model.halflife, V2.prior, true);
+    if (V2.cal.stats.includes(stat)) {
+      const rest = Math.round((Date.parse(day + "T00:00:00Z") - Date.parse(h[0][0] + "T00:00:00Z")) / 86400000);
+      res.pWin = calibrateV2(res, side, stat, line, rawMean, starter, rest);
+      notes.push(`calibrated (v2): line ${rawMean ? ((line - rawMean) / rawMean * 100 >= 0 ? "+" : "") + ((line - rawMean) / rawMean * 100).toFixed(0) : 0}% vs 40-game mean, ${starter ? "starter" : "bench"}, ${rest} day(s) since last game`);
+    }
+  } else res = priceDist(xs, line, side, scale);
+  const sh = earlyShift(day);
   if (sh) { res.pWin = Math.min(Math.max(res.pWin + (side === "over" ? sh : -sh), 0.02), 0.98); notes.push(`early season: overs ${(sh * 100).toFixed(0)} points, unders ${(-sh * 100).toFixed(0)} points (lab experiment 3)`); }
-  return Object.assign(res, { avgMin, n: h.length, last: xs.slice(0, 15), notes, dates: h.slice(0, 15).map(r => `${r[0]} ${r[2] ? "vs" : "@"} ${r[1]}`) });
+  return Object.assign(res, { avgMin, n: h.length, last: rawXs.slice(0, 15), notes, dates: h.slice(0, 15).map(r => `${r[0]} ${r[2] ? "vs" : "@"} ${r[1]}`) });
 }
 function ev(p, push, odds) { return p * (dec(odds) - 1) - (1 - p - push); }
 function kelly(p, push, odds) {
