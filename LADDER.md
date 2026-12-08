@@ -56,7 +56,10 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 40 | 2026-12-02 | Karl-Anthony Towns 3pm UNDER (proxy) | 2.5 | -110 | 69% | void (did not play) | 6.95 (stake returned, restart #13 holds) |
 | 41 | 2026-12-03 | Tre Jones pts OVER (proxy) | 12.5 | -110 | 67% | win (13 pts) | 13.27 (6.95 x 1.909) |
 | 42 | 2026-12-04 | Daniel Gafford ast UNDER (proxy) | 2.5 | -110 | 68% | loss (5 ast) | 1.00 (ladder dead from 13.27, restart #14 at day 43) |
-| 43 | 2026-12-05 | Cedric Coward pts UNDER (proxy) | 18.5 | -110 | 67% | pending | 1.00 (restart #14) |
+| 43 | 2026-12-05 | Cedric Coward pts UNDER (proxy) | 18.5 | -110 | 67% | win (9 pts) | 1.91 (1.00 x 1.909) |
+| 44 | 2026-12-06 | Tari Eason ast UNDER (proxy) | 2.5 | -110 | 68% | win (0 ast) | 3.64 (1.91 x 1.909) |
+| 45 | 2026-12-07 | Julius Randle pts UNDER (proxy) | 24.5 | -110 | 69% | win (24 pts) | 6.95 (3.64 x 1.909) |
+| 46 | 2026-12-08 | Stephon Castle ast UNDER (proxy) | 8.5 | -110 | 76% | pending | 6.95 (restart #14) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -205,6 +208,10 @@ Day 44 note (proxy): 7 game slate (PHX-HOU 3:30 PM ET first tip), all unstarted 
 Day 44 result: Eason had 0 assists vs an under 2.5 line, win. Restart #14 is 2 for 2 (days 43 and 44), balance 3.64 (36.4 dollars at a 10 dollar start). Picks won / picks made = 23 / 37 after day 44 (day 6, day 22, day 36, day 38 and day 40 void, day 11 and day 34 pass). Best balance reached: 25.33.
 
 Day 45 note (proxy): 4 game slate (MIA-IND 7 PM, CHA-TOR 7:30 PM, BKN-CHI 8 PM, GS-NO 8 PM ET), all unstarted at the 3:15 PM ET check. Randle pts u24.5 (LADDER-d45): BKN at CHI, CHI -2.5, total 228.5, no BKN flux flag, Wagner and Traore out (usage x0.984), model 69.1%, normal 70.1% and hit-rate 71.7% agree. Risk: last-10 mean 24.3 is above the 21.1 model mean (18 20 28 21 28 29 27 17 33 22), under 24.5 in only 5 of the last 10. Skipped: Saraf ast u3.5 (68.6%, usage x0.772 looks like an artifact, 5 of 10 under), Nembhard pts o12.5 (68.9%, IND flux), Zubac ast u2.5 (69.2%, IND flux), Quickley, Naz Reid and Diabate picks (TOR and CHA flux), Murphy ast o2.5 (65.8%, NO flux). Picks won / picks made stays 23 / 37 until graded.
+
+Day 45 result: Randle scored 24 pts vs an under 24.5 line, win. Restart #14 is 3 for 3 (days 43 to 45), balance 6.95 (69.5 dollars at a 10 dollar start). Picks won / picks made = 24 / 38 after day 45 (day 6, day 22, day 36, day 38 and day 40 void, day 11 and day 34 pass). Best balance reached: 25.33.
+
+Day 46 note (proxy, first day under the Dec 7 rule change): 2 game slate, both NBA Cup semifinals (ATL-BOS and SA at MEM, SA-MEM tips 9:30 PM ET), unstarted at the 3:15 PM ET check. Stephon Castle ast u8.5 (LADDER-d46): SA -8.5 at MEM (under the 10 point blowout line), total 219.5, no SA flux flag, model 75.9% (v2, 17:01 UTC fair_lines snapshot; 75.0% repriced by hand without injury inputs, normal 75.6% and hit-rate 81.8%). Risk: over 8.5 in 6 of the last 10 (9 7 12 6 11 9 9 9 8 4), the edge leans on the 40 game sample and SA minutes in a lopsided game. Skipped: Mashack ast u4.5 (89.8%) and Wells reb u4.5 (85.2%), over the 80% cap; Coward 3pm u2.5 (78.7%, highest in the band but it rests on a MEM usage x0.700 artifact from four teammates out, 67.0% without it, over 2.5 in 4 of the last 10); Alexander-Walker ast u3.5 and every ATL pick (Jalen Wilson flux flag); White and Hauser 3pm (BOS flux, Devin Carter). Run note: ESPN was blocked from this run, so live injuries came from the bot snapshot and news (tip time and spread from SportsBettingDime, Dec 8). Castle is not mentioned on any injury note found. Picks won / picks made stays 24 / 38 until graded.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
