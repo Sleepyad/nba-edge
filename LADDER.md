@@ -59,7 +59,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 43 | 2026-12-05 | Cedric Coward pts UNDER (proxy) | 18.5 | -110 | 67% | win (9 pts) | 1.91 (1.00 x 1.909) |
 | 44 | 2026-12-06 | Tari Eason ast UNDER (proxy) | 2.5 | -110 | 68% | win (0 ast) | 3.64 (1.91 x 1.909) |
 | 45 | 2026-12-07 | Julius Randle pts UNDER (proxy) | 24.5 | -110 | 69% | win (24 pts) | 6.95 (3.64 x 1.909) |
-| 46 | 2026-12-08 | Stephon Castle ast UNDER (proxy) | 8.5 | -110 | 76% | pending | 6.95 (restart #14) |
+| 46 | 2026-12-08 | Stephon Castle ast UNDER (proxy) | 8.5 | -110 | 76% | win (4 ast) | 13.27 (6.95 x 1.909) |
+| 47 | 2026-12-09 | no pick (no NBA games today) | - | - | - | pass | 13.27 |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -212,6 +213,10 @@ Day 45 note (proxy): 4 game slate (MIA-IND 7 PM, CHA-TOR 7:30 PM, BKN-CHI 8 PM, 
 Day 45 result: Randle scored 24 pts vs an under 24.5 line, win. Restart #14 is 3 for 3 (days 43 to 45), balance 6.95 (69.5 dollars at a 10 dollar start). Picks won / picks made = 24 / 38 after day 45 (day 6, day 22, day 36, day 38 and day 40 void, day 11 and day 34 pass). Best balance reached: 25.33.
 
 Day 46 note (proxy, first day under the Dec 7 rule change): 2 game slate, both NBA Cup semifinals (ATL-BOS and SA at MEM, SA-MEM tips 9:30 PM ET), unstarted at the 3:15 PM ET check. Stephon Castle ast u8.5 (LADDER-d46): SA -8.5 at MEM (under the 10 point blowout line), total 219.5, no SA flux flag, model 75.9% (v2, 17:01 UTC fair_lines snapshot; 75.0% repriced by hand without injury inputs, normal 75.6% and hit-rate 81.8%). Risk: over 8.5 in 6 of the last 10 (9 7 12 6 11 9 9 9 8 4), the edge leans on the 40 game sample and SA minutes in a lopsided game. Skipped: Mashack ast u4.5 (89.8%) and Wells reb u4.5 (85.2%), over the 80% cap; Coward 3pm u2.5 (78.7%, highest in the band but it rests on a MEM usage x0.700 artifact from four teammates out, 67.0% without it, over 2.5 in 4 of the last 10); Alexander-Walker ast u3.5 and every ATL pick (Jalen Wilson flux flag); White and Hauser 3pm (BOS flux, Devin Carter). Run note: ESPN was blocked from this run, so live injuries came from the bot snapshot and news (tip time and spread from SportsBettingDime, Dec 8). Castle is not mentioned on any injury note found. Picks won / picks made stays 24 / 38 until graded.
+
+Day 46 result: Castle had 4 assists vs an under 8.5 line, win (SA beat MEM 109 to 91). Restart #14 is 4 for 4 (days 43 to 46), balance 13.27 (132.7 dollars at a 10 dollar start). Picks won / picks made = 25 / 39 after day 46 (day 6, day 22, day 36, day 38 and day 40 void, day 11 and day 34 pass). Best balance reached: 25.33.
+
+Day 47 note: no NBA games on 2026-12-09 (day after the NBA Cup semifinals; the bot's 15:45 UTC run found no slate and the next game lines are for 2026-12-10). Pass day, ladder holds at 13.27. Day 46 had a pick, so the two-in-a-row stop rule is not triggered; if 2026-12-10 also has no good pick the ladder stops for good. Picks won / picks made stays 25 / 39 (pass does not count). Run note: ESPN is still blocked from this routine's cloud setup, the slate check used the bot's data.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
