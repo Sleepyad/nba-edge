@@ -61,6 +61,7 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 45 | 2026-12-07 | Julius Randle pts UNDER (proxy) | 24.5 | -110 | 69% | win (24 pts) | 6.95 (3.64 x 1.909) |
 | 46 | 2026-12-08 | Stephon Castle ast UNDER (proxy) | 8.5 | -110 | 76% | win (4 ast) | 13.27 (6.95 x 1.909) |
 | 47 | 2026-12-09 | no pick (no NBA games today) | - | - | - | pass | 13.27 |
+| 48 | 2026-12-10 | De'Anthony Melton ast UNDER (proxy) | 4.5 | -110 | 75% | pending | 13.27 (restart #14) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -217,6 +218,8 @@ Day 46 note (proxy, first day under the Dec 7 rule change): 2 game slate, both N
 Day 46 result: Castle had 4 assists vs an under 8.5 line, win (SA beat MEM 109 to 91). Restart #14 is 4 for 4 (days 43 to 46), balance 13.27 (132.7 dollars at a 10 dollar start). Picks won / picks made = 25 / 39 after day 46 (day 6, day 22, day 36, day 38 and day 40 void, day 11 and day 34 pass). Best balance reached: 25.33.
 
 Day 47 note: no NBA games on 2026-12-09 (day after the NBA Cup semifinals; the bot's 15:45 UTC run found no slate and the next game lines are for 2026-12-10). Pass day, ladder holds at 13.27. Day 46 had a pick, so the two-in-a-row stop rule is not triggered; if 2026-12-10 also has no good pick the ladder stops for good. Picks won / picks made stays 25 / 39 (pass does not count). Run note: ESPN is still blocked from this routine's cloud setup, the slate check used the bot's data.
+
+Day 48 note (proxy): 13 game slate, all unstarted at the 3:15 PM ET check (evening tips). Day 47 was a no-game pass, so this pick also keeps the ladder alive. Melton ast u4.5 (LADDER-d48): GS vs DEN, spread 1.5, total 231.5, no GS flux flag, Porzingis, Moody and Butler out, Melton not on the ESPN injury list, last-10 ast 3 1 2 5 7 7 3 9 3 3 (24.0 min), model 75.3% (v2, 06:30 UTC fair_lines snapshot). Risk: over 4.5 in 4 of the last 10. Skipped: Caleb Martin ast u3.5 (78.4%, highest in the band but no game since Nov 27 and he voided day 38, DNP risk), Hunter ast u3.5 (78.3%, SAC-MIN spread 9.5 at the blowout edge), Thybulle reb u3.5 (75.6%, within 0.3 of Melton but was a game-time decision on Dec 3), Sharpe ast u4.5 (75.5%, over 4.5 in 6 of the last 10), 14 flux flagged teams (CHA, CHI, DEN, DET, IND, LAC, MIA, MIL, NO, ORL, PHI, PHX, POR, TOR). Run note: ESPN still blocked from this routine, injuries from the ESPN team pages via web fetch. Picks won / picks made stays 25 / 39 until graded.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
