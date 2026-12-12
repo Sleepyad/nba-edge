@@ -62,7 +62,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 46 | 2026-12-08 | Stephon Castle ast UNDER (proxy) | 8.5 | -110 | 76% | win (4 ast) | 13.27 (6.95 x 1.909) |
 | 47 | 2026-12-09 | no pick (no NBA games today) | - | - | - | pass | 13.27 |
 | 48 | 2026-12-10 | De'Anthony Melton ast UNDER (proxy) | 4.5 | -110 | 75% | void (did not play) | 13.27 (stake returned, restart #14 holds) |
-| 49 | 2026-12-11 | Stephon Castle 3pm UNDER (proxy) | 3.5 | -110 | 76% | pending | 13.27 (restart #14) |
+| 49 | 2026-12-11 | Stephon Castle 3pm UNDER (proxy) | 3.5 | -110 | 76% | win (3 3pm) | 25.33 (13.27 x 1.909) |
+| 50 | 2026-12-12 | Kyshawn George reb UNDER (proxy) | 5.5 | -110 | 78% | pending | 25.33 (restart #14) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -225,6 +226,10 @@ Day 48 note (proxy): 13 game slate, all unstarted at the 3:15 PM ET check (eveni
 Day 48 result: Melton did not play in GS-DEN (142 to 117 GS, he is absent from the box score while 12 Warriors played), so the pick is a void: stake returned, nothing counts. He was not on the ESPN injury list we could see, so this void was not a day-to-day miss. Restart #14 balance stays 13.27 (132.7 dollars at a 10 dollar start). Picks won / picks made = 25 / 39 after day 48 (day 6, day 22, day 36, day 38, day 40 and day 48 void, day 11, day 34 and day 47 pass). Best balance reached: 25.33.
 
 Day 49 note (proxy): 1 game slate (SA vs BOS), unstarted at the 3:15 PM ET check. Castle 3pm u3.5 (LADDER-d49): spread 2.5, total 211.5, no SA flux flag (BOS carries one, Devin Carter), Castle played 32 min on Dec 8 and is not on the ESPN injury list, last-10 3pm 2 2 5 4 2 4 3 5 3 2, model 76.0% (v2, 08:17 UTC fair_lines snapshot). Risk: over 3.5 in 4 of the last 10. Skipped: Harper ast u4.5 (75.1%, played only 8 min on Dec 8, possible knock), Champagnie ast u2.5 (72.4%, lower), every BOS pick (flux). Run note: ESPN still blocked from this routine. Picks won / picks made stays 25 / 39 until graded.
+
+Day 49 result: Castle made 3 threes vs an under 3.5 line, win (BOS beat SA 94 to 84). Restart #14 is 5 for 5 (days 43 to 46 and 49, with day 48 void and day 47 pass), balance 25.33 (253.3 dollars at a 10 dollar start), which ties the best balance ever reached (25.33 on days 9 and 17). Picks won / picks made = 26 / 40 after day 49 (day 6, day 22, day 36, day 38, day 40 and day 48 void, day 11, day 34 and day 47 pass). Under the Dec 7 rule (days 46 to 49): 2 / 2 graded, plus one void.
+
+Day 50 note (proxy): 8 game slate, all unstarted at the 3:15 PM ET check. Kyshawn George reb u5.5 (LADDER-d50): WSH vs CHA, spread 1.5, total 217.5, no WSH flux flag (CHA is flagged), Ayton, Vukcevic, Champagnie, Watkins out, George played 36 min on Dec 10 and is not on the ESPN injury list, last-10 reb 6 2 7 3 9 5 4 6 3 8, model 77.5% (v2, 08:30 UTC fair_lines snapshot). Risk: over 5.5 in 5 of the last 10, the edge leans on the longer sample. Skipped: Meleek Thomas ast u2.5 (76.8%, no game since Dec 3), McDaniels 3pm u2.5 (76.1%, lower), Melton ast u4.5 (75.9%, voided day 48), Coward reb u7.5 (75.8%, MEM-MIL spread 9.5 at the blowout edge), 9 flux flagged teams (ATL, CHA, DEN, MIA, MIL, ORL, PHI, PHX, POR). Run note: ESPN still blocked from this routine. Picks won / picks made stays 26 / 40 until graded.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
