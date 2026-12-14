@@ -81,3 +81,32 @@ The ladder's choice (each day, the single highest pick in the band), 347 test da
 - The 70% cap costs about 8 to 10 points of hit rate. Above 70% the model is NOT fooled in this test: 70-75% picks hit 72-75%, 75-80% hit 77-80%. But on a real book a 78% prop is priced near -350, so at the ladder's flat -110 a higher cap flatters the paper balance. AD decides.
 - The "normal and hit-rate agree" filter did not help (65-75% band: 76.7% without it, 74.6% with it). Skipping 10+ point spreads: +0.8 (noise).
 - The ladder's real 62% sits inside the noise of the backtest's 70.6% for the same rule (37 picks, +/- 8 points).
+
+## 8. A fixed-rule "line reviewer" for the daily ladder pick (Dec 14, 2026), NOT live
+Asked by AD after day 50 (Kyshawn George reb u5.5 lost at 25.33 while the next three candidates all won): would a reviewer that looks over the day's candidates and picks the best one cut misses? Script: `lab/reviewer_backtest.py --start A --end B`, built on experiment 7's case builder and the live v2 model, ladder rules applied (65-80% band, no 10+ point spreads, no flux newcomers). Each rule either vetoes candidates or re-ranks the top few; the day's pick is the first survivor.
+
+First, the judgment reviewer we already have: on the 36 days where both exist, Claude's ladder pick (judgment) went 24-12 (67%) and the bot's raw top rule pick went 25-11 (69%). Judgment has not beaten the raw model.
+
+Fixed rules, daily pick hit rate (2025-26 from Nov 1 / 2026-27 from Oct 27, through Dec 13):
+
+| Rule | 2025-26 | 2026-27 | Pooled |
+|---|---|---|---|
+| baseline (highest pick) | 74.5% (137 days) | 82.2% (45) | 76.4% (182) |
+| skip 3+ days without a game | 77.5% (129) | 87.5% (40) | 79.9% (169) |
+| skip 5+ days without a game | 73.7% | 80.0% | 75.3% |
+| skip if 6+ of last 10 went against the pick | 75.9% | 80.0% | 76.9% |
+| skip if 5+ of last 10 went against | 77.4% | 77.8% | 77.5% |
+| skip if 4+ of last 10 went against | 79.6% | 75.6% | 78.6% |
+| top 2, steadier minutes | 78.8% | 82.2% | 79.7% |
+| top 3, fewest against in last 10 | 80.3% | 80.0% | 80.2% |
+| starters only | 78.7% | 80.0% | 79.0% |
+| skip 5+ days and 6+ against | 75.2% | 80.0% | 76.4% |
+
+Read honestly:
+- Every difference is inside the noise (+/- 3.7 points a season in 2025-26, +/- 6 in 2026-27), and ten rules were tried, so the best looking one is flattered by the choice.
+- Only "skip 3+ days without a game" beat the baseline in both seasons (+3.0 and +5.3). It also gives up some days (8 and 5 days had no candidate left), which become pass days on the ladder. v2 already shades these players down (the rest3 calibration term), so the rule goes one step further.
+- The "last 10 went against" rules flip sign between seasons (help in 2025-26, hurt in 2026-27): noise, not signal.
+- "Top 2, steadier minutes" helps in 2025-26 only (+4.3, 0.0 in 2026-27).
+- Voids cannot be measured here (players who did not play are not in the game log), so the layoff rules may also cut voids, which this test cannot see.
+
+Next step (agreed with AD Dec 14): shadow test, no change to the live ladder. Each daily run also records what two reviewers would have picked: R1 "skip 3+ days without a game" and R2 "top 2, steadier minutes", graded next day in LADDER.md (lines starting "Reviewer shadow"). Review with AD on Jan 4, 2027 (about 3 weeks, 20 or so picks), then AD decides whether R1 goes live.
