@@ -64,7 +64,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 48 | 2026-12-10 | De'Anthony Melton ast UNDER (proxy) | 4.5 | -110 | 75% | void (did not play) | 13.27 (stake returned, restart #14 holds) |
 | 49 | 2026-12-11 | Stephon Castle 3pm UNDER (proxy) | 3.5 | -110 | 76% | win (3 3pm) | 25.33 (13.27 x 1.909) |
 | 50 | 2026-12-12 | Kyshawn George reb UNDER (proxy) | 5.5 | -110 | 78% | loss (7 reb) | 1.00 (ladder dead from 25.33, restart #15 at day 51) |
-| 51 | 2026-12-13 | Kenrich Williams 3pm UNDER (proxy) | 2.5 | -110 | 74% | pending | 1.00 (restart #15) |
+| 51 | 2026-12-13 | Kenrich Williams 3pm UNDER (proxy) | 2.5 | -110 | 74% | win (1 3pm) | 1.91 (1.00 x 1.909) |
+| 52 | 2026-12-14 | Landry Shamet reb UNDER (proxy) | 3.5 | -110 | 79% | pending | 1.91 (restart #15) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -235,6 +236,12 @@ Day 50 note (proxy): 8 game slate, all unstarted at the 3:15 PM ET check. Kyshaw
 Day 50 result: Kyshawn George had 7 reb vs an under 5.5 line, loss (CHA beat WSH 96 to 90). Restart #14 dies at 25.33 (253.3 dollars at a 10 dollar start) after five straight wins, the third time the ladder has died at 25.33. Balance back to 1.00 (10 dollars), restart #15 begins with day 51. Picks won / picks made = 26 / 41 after day 50 (day 6, day 22, day 36, day 38, day 40 and day 48 void, day 11, day 34 and day 47 pass). Under the Dec 7 rule (days 46 to 50): 2 / 3 graded, plus one void. Best balance reached: 25.33.
 
 Day 51 note (proxy): 6 game slate, all unstarted at the 3:15 PM ET check. Kenrich Williams 3pm u2.5 (LADDER-d51): OKC -4.5 at home vs TOR, total 223.5, no OKC flux flag (TOR is flagged), Jalen Williams, Sorber, Wallace, Holmgren out, Williams played 24 min on Dec 10 and is not on the ESPN injury list, last-10 3pm 0 1 2 4 3 2 1 3 3 2, model 73.7% (v2, 06:40 UTC fair_lines snapshot). Risk: over 2.5 in 4 of the last 10. Skipped: Eason ast u2.5 (77.1%, HOU-CHI spread 10.5, blowout line), Raynaud ast u2.5 (76.5%, only 3 games this season at 11 to 19 min, the sample is mostly last season), LaVine reb u4.5 (76.2%, out, knee), Mara ast u2.5 (73.0%, close but lower), Castle 3pm u3.5 (72.4%), 8 flux flagged teams (BKN, BOS, CHI, DET, IND, LAC, NO, TOR). Run note: ESPN still blocked from this routine. Picks won / picks made stays 26 / 41 until graded.
+
+Day 51 result: Kenrich Williams made 1 three vs an under 2.5 line, win (OKC beat TOR 116 to 110). Restart #15 balance 1.91 (19.09 dollars at a 10 dollar start). Picks won / picks made = 27 / 42 after day 51 (day 6, day 22, day 36, day 38, day 40 and day 48 void, day 11, day 34 and day 47 pass). Under the Dec 7 rule (days 46 to 51): 3 / 4 graded, plus one void. Best balance reached: 25.33.
+
+Day 52 note (proxy): 11 game slate, all unstarted at the 3:15 PM ET check. Landry Shamet reb u3.5 (LADDER-d52): NY at HOU, HOU -4.5, total 212.5, no NY flux flag, Shamet played 26 min on Dec 12 and is not on the ESPN injury list, last-10 reb 1 2 2 7 0 5 3 2 7 2, model 79.3% (v2, 06:52 UTC fair_lines snapshot), the highest pick in the band. Risk: two 7 reb games in the last 10. Next in line: Caleb Martin ast u3.5 (76.7%), Grimes 3pm u2.5 (76.6%), Markkanen 3pm u3.5 (76.6%), Melton ast u4.5 (76.4%). Skipped: BOS-WSH (spread 10.5), 13 flux flagged teams. Run note: ESPN still blocked from this routine. Picks won / picks made stays 27 / 42 until graded.
+
+Reviewer shadow d52 (lab experiment 8, not live): R1 (skip 3+ days since last game) picks Shamet reb u3.5, same as the ladder (Martin and Grimes, rest 4, would be skipped anyway). R2 (of the top 2, steadier last-10 minutes) picks Shamet (minutes sd 3.9 vs Martin 6.9). All three agree today.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
