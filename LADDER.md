@@ -65,7 +65,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 49 | 2026-12-11 | Stephon Castle 3pm UNDER (proxy) | 3.5 | -110 | 76% | win (3 3pm) | 25.33 (13.27 x 1.909) |
 | 50 | 2026-12-12 | Kyshawn George reb UNDER (proxy) | 5.5 | -110 | 78% | loss (7 reb) | 1.00 (ladder dead from 25.33, restart #15 at day 51) |
 | 51 | 2026-12-13 | Kenrich Williams 3pm UNDER (proxy) | 2.5 | -110 | 74% | win (1 3pm) | 1.91 (1.00 x 1.909) |
-| 52 | 2026-12-14 | Landry Shamet reb UNDER (proxy) | 3.5 | -110 | 79% | pending | 1.91 (restart #15) |
+| 52 | 2026-12-14 | Landry Shamet reb UNDER (proxy) | 3.5 | -110 | 79% | loss (5 reb) | 1.00 (ladder dead from 1.91, restart #16 at day 53) |
+| 53 | 2026-12-15 | Jarrett Allen ast UNDER (proxy) | 2.5 | -110 | 76% | pending | 1.00 (restart #16) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -242,6 +243,14 @@ Day 51 result: Kenrich Williams made 1 three vs an under 2.5 line, win (OKC beat
 Day 52 note (proxy): 11 game slate, all unstarted at the 3:15 PM ET check. Landry Shamet reb u3.5 (LADDER-d52): NY at HOU, HOU -4.5, total 212.5, no NY flux flag, Shamet played 26 min on Dec 12 and is not on the ESPN injury list, last-10 reb 1 2 2 7 0 5 3 2 7 2, model 79.3% (v2, 06:52 UTC fair_lines snapshot), the highest pick in the band. Risk: two 7 reb games in the last 10. Next in line: Caleb Martin ast u3.5 (76.7%), Grimes 3pm u2.5 (76.6%), Markkanen 3pm u3.5 (76.6%), Melton ast u4.5 (76.4%). Skipped: BOS-WSH (spread 10.5), 13 flux flagged teams. Run note: ESPN still blocked from this routine. Picks won / picks made stays 27 / 42 until graded.
 
 Reviewer shadow d52 (lab experiment 8, not live): R1 (skip 3+ days since last game) picks Shamet reb u3.5, same as the ladder (Martin and Grimes, rest 4, would be skipped anyway). R2 (of the top 2, steadier last-10 minutes) picks Shamet (minutes sd 3.9 vs Martin 6.9). All three agree today.
+
+Day 52 result: Shamet had 5 reb vs an under 3.5 line, loss (NY beat HOU 113 to 107). Restart #15 dies at 1.91 after one win. Balance back to 1.00 (10 dollars), restart #16 begins with day 53. Picks won / picks made = 27 / 43 after day 52 (day 6, day 22, day 36, day 38, day 40 and day 48 void, day 11, day 34 and day 47 pass). Under the Dec 7 rule (days 46 to 52): 3 / 5 graded, plus one void. Best balance reached: 25.33.
+
+Reviewer shadow d52 graded: ladder, R1 and R2 all had Shamet, all loss. Shadow totals since Dec 14: ladder 0 / 1, R1 0 / 1, R2 0 / 1.
+
+Day 53 note (proxy): 2 game slate (CLE-SA, POR-DEN), unstarted at the 3:15 PM ET check. SA, POR and DEN all carry flux flags, so only CLE players qualify. Jarrett Allen ast u2.5 (LADDER-d53): CLE vs SA, spread 4.5, total 224.5, Tomlin out, Allen not on the ESPN injury list, last-10 ast 4 4 0 1 2 3 1 4 1 0, model 75.8% (v2, 13:06 UTC fair_lines snapshot), the highest pick in the band. Risk: 3 or more assists in 4 of the last 10. Others in the band: Harden 3pm u3.5 (72.4%), Merrill ast u2.5 (71.3%), Harden ast u7.5 (70.1%), Mitchell reb o3.5 (66.6%). Run note: ESPN still blocked from this routine. Picks won / picks made stays 27 / 43 until graded.
+
+Reviewer shadow d53 (not live): R1 (skip 3+ days since last game) has NO pick today: every candidate is a Cavalier and CLE last played Dec 12 (3 days), so R1 would pass the day. R2 (of the top 2, steadier minutes) picks Allen (minutes sd 3.1 vs Harden 3.6), same as the ladder.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
