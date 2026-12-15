@@ -12748,3 +12748,83 @@ captured,game_date,player_id,player,team,opp,stat,line,p_over,flux
 2026-12-14,2026-12-14,4869780,Derik Queen,NO,LAL,reb,8.5,0.2705,"Jalen Green,Michael Porter Jr.,Julian Reese"
 2026-12-14,2026-12-14,4869780,Derik Queen,NO,LAL,ast,2.5,0.3757,"Jalen Green,Michael Porter Jr.,Julian Reese"
 2026-12-14,2026-12-14,5061589,Yves Missi,NO,LAL,reb,7.5,0.3575,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-15,2026-12-15,3992,James Harden,CLE,SA,pts,20.5,0.3686,
+2026-12-15,2026-12-15,3992,James Harden,CLE,SA,reb,4.5,0.4649,
+2026-12-15,2026-12-15,3992,James Harden,CLE,SA,ast,7.5,0.2987,
+2026-12-15,2026-12-15,3992,James Harden,CLE,SA,3pm,3.5,0.2764,
+2026-12-15,2026-12-15,3908809,Donovan Mitchell,CLE,SA,pts,27.5,0.4232,
+2026-12-15,2026-12-15,3908809,Donovan Mitchell,CLE,SA,reb,3.5,0.6661,
+2026-12-15,2026-12-15,3908809,Donovan Mitchell,CLE,SA,ast,4.5,0.4571,
+2026-12-15,2026-12-15,3908809,Donovan Mitchell,CLE,SA,3pm,2.5,0.5092,
+2026-12-15,2026-12-15,4432158,Evan Mobley,CLE,SA,pts,14.5,0.534,
+2026-12-15,2026-12-15,4432158,Evan Mobley,CLE,SA,reb,6.5,0.6123,
+2026-12-15,2026-12-15,4432158,Evan Mobley,CLE,SA,ast,3.5,0.4916,
+2026-12-15,2026-12-15,4432158,Evan Mobley,CLE,SA,3pm,1.5,0.3752,
+2026-12-15,2026-12-15,4066328,Jarrett Allen,CLE,SA,pts,12.5,0.3942,
+2026-12-15,2026-12-15,4066328,Jarrett Allen,CLE,SA,reb,7.5,0.4403,
+2026-12-15,2026-12-15,4066328,Jarrett Allen,CLE,SA,ast,2.5,0.2424,
+2026-12-15,2026-12-15,4576087,Peyton Watson,CLE,SA,pts,11.5,0.5021,
+2026-12-15,2026-12-15,4576087,Peyton Watson,CLE,SA,reb,4.5,0.4534,
+2026-12-15,2026-12-15,4576087,Peyton Watson,CLE,SA,3pm,1.5,0.3778,
+2026-12-15,2026-12-15,4683747,Jaylon Tyson,CLE,SA,reb,3.5,0.5251,
+2026-12-15,2026-12-15,4683747,Jaylon Tyson,CLE,SA,ast,2.5,0.3962,
+2026-12-15,2026-12-15,4683747,Jaylon Tyson,CLE,SA,3pm,1.5,0.3793,
+2026-12-15,2026-12-15,4066757,Sam Merrill,CLE,SA,ast,2.5,0.2868,
+2026-12-15,2026-12-15,4066757,Sam Merrill,CLE,SA,3pm,1.5,0.4477,
+2026-12-15,2026-12-15,5104157,Victor Wembanyama,SA,CLE,pts,37.5,0.3932,Tobias Harris
+2026-12-15,2026-12-15,5104157,Victor Wembanyama,SA,CLE,reb,13.5,0.434,Tobias Harris
+2026-12-15,2026-12-15,5104157,Victor Wembanyama,SA,CLE,ast,2.5,0.6082,Tobias Harris
+2026-12-15,2026-12-15,5104157,Victor Wembanyama,SA,CLE,3pm,2.5,0.4028,Tobias Harris
+2026-12-15,2026-12-15,4845367,Stephon Castle,SA,CLE,pts,20.5,0.4391,Tobias Harris
+2026-12-15,2026-12-15,4845367,Stephon Castle,SA,CLE,reb,6.5,0.3466,Tobias Harris
+2026-12-15,2026-12-15,4845367,Stephon Castle,SA,CLE,ast,7.5,0.4079,Tobias Harris
+2026-12-15,2026-12-15,4845367,Stephon Castle,SA,CLE,3pm,3.5,0.2679,Tobias Harris
+2026-12-15,2026-12-15,4395630,Devin Vassell,SA,CLE,pts,12.5,0.5192,Tobias Harris
+2026-12-15,2026-12-15,4395630,Devin Vassell,SA,CLE,reb,3.5,0.5889,Tobias Harris
+2026-12-15,2026-12-15,4395630,Devin Vassell,SA,CLE,ast,3.5,0.3649,Tobias Harris
+2026-12-15,2026-12-15,4395630,Devin Vassell,SA,CLE,3pm,2.5,0.4257,Tobias Harris
+2026-12-15,2026-12-15,4592479,Julian Champagnie,SA,CLE,pts,10.5,0.4064,Tobias Harris
+2026-12-15,2026-12-15,4592479,Julian Champagnie,SA,CLE,reb,5.5,0.369,Tobias Harris
+2026-12-15,2026-12-15,4592479,Julian Champagnie,SA,CLE,ast,2.5,0.2942,Tobias Harris
+2026-12-15,2026-12-15,4592479,Julian Champagnie,SA,CLE,3pm,2.5,0.415,Tobias Harris
+2026-12-15,2026-12-15,5037871,Dylan Harper,SA,CLE,pts,19.5,0.3557,Tobias Harris
+2026-12-15,2026-12-15,5037871,Dylan Harper,SA,CLE,reb,4.5,0.5253,Tobias Harris
+2026-12-15,2026-12-15,5037871,Dylan Harper,SA,CLE,ast,4.5,0.3583,Tobias Harris
+2026-12-15,2026-12-15,4431736,Toumani Camara,POR,DEN,pts,13.5,0.5109,Ja Morant
+2026-12-15,2026-12-15,4431736,Toumani Camara,POR,DEN,reb,5.5,0.349,Ja Morant
+2026-12-15,2026-12-15,4431736,Toumani Camara,POR,DEN,3pm,2.5,0.5292,Ja Morant
+2026-12-15,2026-12-15,4683021,Deni Avdija,POR,DEN,pts,23.5,0.5194,Ja Morant
+2026-12-15,2026-12-15,4683021,Deni Avdija,POR,DEN,reb,8.5,0.3916,Ja Morant
+2026-12-15,2026-12-15,4683021,Deni Avdija,POR,DEN,ast,6.5,0.4748,Ja Morant
+2026-12-15,2026-12-15,4683021,Deni Avdija,POR,DEN,3pm,2.5,0.3868,Ja Morant
+2026-12-15,2026-12-15,5105565,Donovan Clingan,POR,DEN,pts,12.5,0.3835,Ja Morant
+2026-12-15,2026-12-15,5105565,Donovan Clingan,POR,DEN,reb,11.5,0.4392,Ja Morant
+2026-12-15,2026-12-15,5105565,Donovan Clingan,POR,DEN,ast,2.5,0.4308,Ja Morant
+2026-12-15,2026-12-15,4683678,Scoot Henderson,POR,DEN,pts,14.5,0.4015,Ja Morant
+2026-12-15,2026-12-15,4683678,Scoot Henderson,POR,DEN,reb,3.5,0.2832,Ja Morant
+2026-12-15,2026-12-15,4683678,Scoot Henderson,POR,DEN,ast,2.5,0.4102,Ja Morant
+2026-12-15,2026-12-15,4683678,Scoot Henderson,POR,DEN,3pm,2.5,0.3134,Ja Morant
+2026-12-15,2026-12-15,5081727,Sidy Cissoko,POR,DEN,reb,3.5,0.5053,Ja Morant
+2026-12-15,2026-12-15,5081727,Sidy Cissoko,POR,DEN,3pm,1.5,0.3203,Ja Morant
+2026-12-15,2026-12-15,3936299,Jamal Murray,DEN,POR,pts,25.5,0.4456,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,3936299,Jamal Murray,DEN,POR,reb,3.5,0.5919,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,3936299,Jamal Murray,DEN,POR,ast,4.5,0.5791,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,3936299,Jamal Murray,DEN,POR,3pm,2.5,0.5184,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,3112335,Nikola Jokic,DEN,POR,pts,23.5,0.4864,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,3112335,Nikola Jokic,DEN,POR,reb,10.5,0.5156,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,3112335,Nikola Jokic,DEN,POR,ast,8.5,0.5078,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,3112335,Nikola Jokic,DEN,POR,3pm,1.5,0.3579,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,4431767,Christian Braun,DEN,POR,pts,14.5,0.3837,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,4431767,Christian Braun,DEN,POR,reb,4.5,0.4033,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,4431767,Christian Braun,DEN,POR,ast,2.5,0.4427,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,4431767,Christian Braun,DEN,POR,3pm,1.5,0.3855,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,3138196,Cameron Johnson,DEN,POR,pts,13.5,0.3398,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,3138196,Cameron Johnson,DEN,POR,ast,3.5,0.2603,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,3138196,Cameron Johnson,DEN,POR,3pm,2.5,0.3015,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,3064290,Aaron Gordon,DEN,POR,reb,4.5,0.4574,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,3064290,Aaron Gordon,DEN,POR,ast,2.5,0.4755,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,4432181,Julian Strawther,DEN,POR,pts,13.5,0.1815,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,4432181,Julian Strawther,DEN,POR,reb,3.5,0.3042,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,4432181,Julian Strawther,DEN,POR,ast,2.5,0.1451,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,4432181,Julian Strawther,DEN,POR,3pm,2.5,0.175,"Bryce Hopkins,Ryan Nembhard"
+2026-12-15,2026-12-15,3978,DeMar DeRozan,DEN,POR,pts,11.5,0.4198,"Bryce Hopkins,Ryan Nembhard"
