@@ -12828,3 +12828,518 @@ captured,game_date,player_id,player,team,opp,stat,line,p_over,flux
 2026-12-15,2026-12-15,4432181,Julian Strawther,DEN,POR,ast,2.5,0.1451,"Bryce Hopkins,Ryan Nembhard"
 2026-12-15,2026-12-15,4432181,Julian Strawther,DEN,POR,3pm,2.5,0.175,"Bryce Hopkins,Ryan Nembhard"
 2026-12-15,2026-12-15,3978,DeMar DeRozan,DEN,POR,pts,11.5,0.4198,"Bryce Hopkins,Ryan Nembhard"
+2026-12-16,2026-12-16,4065648,Jayson Tatum,BOS,WSH,pts,26.5,0.4876,Devin Carter
+2026-12-16,2026-12-16,4065648,Jayson Tatum,BOS,WSH,reb,8.5,0.4852,Devin Carter
+2026-12-16,2026-12-16,4065648,Jayson Tatum,BOS,WSH,ast,6.5,0.5393,Devin Carter
+2026-12-16,2026-12-16,4065648,Jayson Tatum,BOS,WSH,3pm,2.5,0.5301,Devin Carter
+2026-12-16,2026-12-16,3078576,Derrick White,BOS,WSH,pts,15.5,0.4354,Devin Carter
+2026-12-16,2026-12-16,3078576,Derrick White,BOS,WSH,reb,3.5,0.4351,Devin Carter
+2026-12-16,2026-12-16,3078576,Derrick White,BOS,WSH,ast,4.5,0.5488,Devin Carter
+2026-12-16,2026-12-16,3078576,Derrick White,BOS,WSH,3pm,2.5,0.4063,Devin Carter
+2026-12-16,2026-12-16,4251,Paul George,BOS,WSH,pts,15.5,0.5712,Devin Carter
+2026-12-16,2026-12-16,4251,Paul George,BOS,WSH,reb,4.5,0.5418,Devin Carter
+2026-12-16,2026-12-16,4251,Paul George,BOS,WSH,ast,4.5,0.3839,Devin Carter
+2026-12-16,2026-12-16,4251,Paul George,BOS,WSH,3pm,2.5,0.5396,Devin Carter
+2026-12-16,2026-12-16,4066354,Payton Pritchard,BOS,WSH,pts,12.5,0.5463,Devin Carter
+2026-12-16,2026-12-16,4066354,Payton Pritchard,BOS,WSH,ast,4.5,0.4408,Devin Carter
+2026-12-16,2026-12-16,4066354,Payton Pritchard,BOS,WSH,3pm,2.5,0.3779,Devin Carter
+2026-12-16,2026-12-16,4397424,Neemias Queta,BOS,WSH,pts,11.5,0.512,Devin Carter
+2026-12-16,2026-12-16,4397424,Neemias Queta,BOS,WSH,reb,7.5,0.4697,Devin Carter
+2026-12-16,2026-12-16,4397424,Neemias Queta,BOS,WSH,ast,2.5,0.3959,Devin Carter
+2026-12-16,2026-12-16,4593841,Baylor Scheierman,BOS,WSH,pts,9.5,0.308,Devin Carter
+2026-12-16,2026-12-16,4593841,Baylor Scheierman,BOS,WSH,reb,5.5,0.3123,Devin Carter
+2026-12-16,2026-12-16,4593841,Baylor Scheierman,BOS,WSH,ast,2.5,0.2472,Devin Carter
+2026-12-16,2026-12-16,4593841,Baylor Scheierman,BOS,WSH,3pm,2.5,0.2322,Devin Carter
+2026-12-16,2026-12-16,4065804,Sam Hauser,BOS,WSH,3pm,1.5,0.6325,Devin Carter
+2026-12-16,2026-12-16,5142718,AJ Dybantsa,WSH,BOS,pts,17.5,0.4396,
+2026-12-16,2026-12-16,5142718,AJ Dybantsa,WSH,BOS,reb,8.5,0.3727,
+2026-12-16,2026-12-16,5142718,AJ Dybantsa,WSH,BOS,ast,3.5,0.3515,
+2026-12-16,2026-12-16,5142718,AJ Dybantsa,WSH,BOS,3pm,1.5,0.3643,
+2026-12-16,2026-12-16,6583,Anthony Davis,WSH,BOS,pts,24.5,0.4007,
+2026-12-16,2026-12-16,6583,Anthony Davis,WSH,BOS,reb,12.5,0.3714,
+2026-12-16,2026-12-16,6583,Anthony Davis,WSH,BOS,ast,3.5,0.296,
+2026-12-16,2026-12-16,5174563,Kyshawn George,WSH,BOS,pts,16.5,0.2895,
+2026-12-16,2026-12-16,5174563,Kyshawn George,WSH,BOS,reb,6.5,0.1598,
+2026-12-16,2026-12-16,5174563,Kyshawn George,WSH,BOS,ast,4.5,0.2557,
+2026-12-16,2026-12-16,5174563,Kyshawn George,WSH,BOS,3pm,2.5,0.3073,
+2026-12-16,2026-12-16,4277905,Trae Young,WSH,BOS,pts,17.5,0.3388,
+2026-12-16,2026-12-16,4277905,Trae Young,WSH,BOS,ast,8.5,0.3809,
+2026-12-16,2026-12-16,4277905,Trae Young,WSH,BOS,3pm,3.5,0.2006,
+2026-12-16,2026-12-16,2581184,Anthony Gill,WSH,BOS,pts,10.5,0.1605,
+2026-12-16,2026-12-16,2581184,Anthony Gill,WSH,BOS,reb,3.5,0.2847,
+2026-12-16,2026-12-16,5160992,Alex Sarr,WSH,BOS,reb,4.5,0.6117,
+2026-12-16,2026-12-16,5160992,Alex Sarr,WSH,BOS,3pm,1.5,0.3776,
+2026-12-16,2026-12-16,5104155,Bilal Coulibaly,WSH,BOS,3pm,1.5,0.2395,
+2026-12-16,2026-12-16,4396971,Naz Reid,CHA,LAC,pts,16.5,0.5173,Dennis Schroder
+2026-12-16,2026-12-16,4396971,Naz Reid,CHA,LAC,reb,8.5,0.4918,Dennis Schroder
+2026-12-16,2026-12-16,4396971,Naz Reid,CHA,LAC,ast,2.5,0.4128,Dennis Schroder
+2026-12-16,2026-12-16,4396971,Naz Reid,CHA,LAC,3pm,2.5,0.4054,Dennis Schroder
+2026-12-16,2026-12-16,4433287,Brandon Miller,CHA,LAC,pts,19.5,0.4852,Dennis Schroder
+2026-12-16,2026-12-16,4433287,Brandon Miller,CHA,LAC,reb,4.5,0.4552,Dennis Schroder
+2026-12-16,2026-12-16,4433287,Brandon Miller,CHA,LAC,ast,3.5,0.3714,Dennis Schroder
+2026-12-16,2026-12-16,4433287,Brandon Miller,CHA,LAC,3pm,2.5,0.5412,Dennis Schroder
+2026-12-16,2026-12-16,4433249,Moussa Diabate,CHA,LAC,pts,12.5,0.3166,Dennis Schroder
+2026-12-16,2026-12-16,4433249,Moussa Diabate,CHA,LAC,reb,11.5,0.3948,Dennis Schroder
+2026-12-16,2026-12-16,4433249,Moussa Diabate,CHA,LAC,ast,2.5,0.4732,Dennis Schroder
+2026-12-16,2026-12-16,4395651,Coby White,CHA,LAC,pts,21.5,0.4269,Dennis Schroder
+2026-12-16,2026-12-16,4395651,Coby White,CHA,LAC,reb,3.5,0.3864,Dennis Schroder
+2026-12-16,2026-12-16,4395651,Coby White,CHA,LAC,ast,5.5,0.3732,Dennis Schroder
+2026-12-16,2026-12-16,4395651,Coby White,CHA,LAC,3pm,3.5,0.3199,Dennis Schroder
+2026-12-16,2026-12-16,3135045,Grayson Allen,CHA,LAC,pts,14.5,0.4923,Dennis Schroder
+2026-12-16,2026-12-16,3135045,Grayson Allen,CHA,LAC,reb,3.5,0.3988,Dennis Schroder
+2026-12-16,2026-12-16,3135045,Grayson Allen,CHA,LAC,ast,3.5,0.3836,Dennis Schroder
+2026-12-16,2026-12-16,3135045,Grayson Allen,CHA,LAC,3pm,2.5,0.5369,Dennis Schroder
+2026-12-16,2026-12-16,4066218,Grant Williams,CHA,LAC,3pm,1.5,0.4708,Dennis Schroder
+2026-12-16,2026-12-16,2583632,Royce O'Neale,CHA,LAC,reb,3.5,0.4136,Dennis Schroder
+2026-12-16,2026-12-16,2583632,Royce O'Neale,CHA,LAC,3pm,1.5,0.4122,Dennis Schroder
+2026-12-16,2026-12-16,4396907,Darius Garland,LAC,CHA,pts,18.5,0.5267,Brandon Ingram
+2026-12-16,2026-12-16,4396907,Darius Garland,LAC,CHA,ast,6.5,0.479,Brandon Ingram
+2026-12-16,2026-12-16,4396907,Darius Garland,LAC,CHA,3pm,2.5,0.4517,Brandon Ingram
+2026-12-16,2026-12-16,4066648,Rui Hachimura,LAC,CHA,pts,15.5,0.4289,Brandon Ingram
+2026-12-16,2026-12-16,4066648,Rui Hachimura,LAC,CHA,reb,6.5,0.302,Brandon Ingram
+2026-12-16,2026-12-16,4066648,Rui Hachimura,LAC,CHA,3pm,2.5,0.4128,Brandon Ingram
+2026-12-16,2026-12-16,3936099,Derrick Jones Jr.,LAC,CHA,pts,11.5,0.3572,Brandon Ingram
+2026-12-16,2026-12-16,3936099,Derrick Jones Jr.,LAC,CHA,reb,4.5,0.4037,Brandon Ingram
+2026-12-16,2026-12-16,3936099,Derrick Jones Jr.,LAC,CHA,3pm,1.5,0.3445,Brandon Ingram
+2026-12-16,2026-12-16,4065778,Max Strus,LAC,CHA,reb,4.5,0.3532,Brandon Ingram
+2026-12-16,2026-12-16,4065778,Max Strus,LAC,CHA,ast,2.5,0.4185,Brandon Ingram
+2026-12-16,2026-12-16,4065778,Max Strus,LAC,CHA,3pm,1.5,0.4631,Brandon Ingram
+2026-12-16,2026-12-16,3448,Brook Lopez,LAC,CHA,pts,10.5,0.5027,Brandon Ingram
+2026-12-16,2026-12-16,3448,Brook Lopez,LAC,CHA,reb,5.5,0.3434,Brandon Ingram
+2026-12-16,2026-12-16,3448,Brook Lopez,LAC,CHA,3pm,1.5,0.4117,Brandon Ingram
+2026-12-16,2026-12-16,2991139,Kris Dunn,LAC,CHA,reb,4.5,0.2186,Brandon Ingram
+2026-12-16,2026-12-16,2991139,Kris Dunn,LAC,CHA,ast,3.5,0.3459,Brandon Ingram
+2026-12-16,2026-12-16,5107199,Daniss Jenkins,DET,PHX,pts,16.5,0.5101,"Elijah Harkless,Isaiah Joe"
+2026-12-16,2026-12-16,5107199,Daniss Jenkins,DET,PHX,ast,4.5,0.5166,"Elijah Harkless,Isaiah Joe"
+2026-12-16,2026-12-16,5107199,Daniss Jenkins,DET,PHX,3pm,2.5,0.4536,"Elijah Harkless,Isaiah Joe"
+2026-12-16,2026-12-16,4684742,Ausar Thompson,DET,PHX,pts,11.5,0.477,"Elijah Harkless,Isaiah Joe"
+2026-12-16,2026-12-16,4684742,Ausar Thompson,DET,PHX,reb,8.5,0.4404,"Elijah Harkless,Isaiah Joe"
+2026-12-16,2026-12-16,4684742,Ausar Thompson,DET,PHX,ast,6.5,0.3672,"Elijah Harkless,Isaiah Joe"
+2026-12-16,2026-12-16,3157465,Duncan Robinson,DET,PHX,pts,12.5,0.6423,"Elijah Harkless,Isaiah Joe"
+2026-12-16,2026-12-16,3157465,Duncan Robinson,DET,PHX,3pm,2.5,0.607,"Elijah Harkless,Isaiah Joe"
+2026-12-16,2026-12-16,4066372,Kevin Huerter,DET,PHX,pts,9.5,0.5152,"Elijah Harkless,Isaiah Joe"
+2026-12-16,2026-12-16,4066372,Kevin Huerter,DET,PHX,reb,3.5,0.3704,"Elijah Harkless,Isaiah Joe"
+2026-12-16,2026-12-16,4066372,Kevin Huerter,DET,PHX,ast,3.5,0.4107,"Elijah Harkless,Isaiah Joe"
+2026-12-16,2026-12-16,4066372,Kevin Huerter,DET,PHX,3pm,1.5,0.3601,"Elijah Harkless,Isaiah Joe"
+2026-12-16,2026-12-16,3908845,John Collins,DET,PHX,pts,14.5,0.4071,"Elijah Harkless,Isaiah Joe"
+2026-12-16,2026-12-16,3908845,John Collins,DET,PHX,reb,4.5,0.5045,"Elijah Harkless,Isaiah Joe"
+2026-12-16,2026-12-16,3908845,John Collins,DET,PHX,3pm,2.5,0.255,"Elijah Harkless,Isaiah Joe"
+2026-12-16,2026-12-16,3136193,Devin Booker,PHX,DET,pts,24.5,0.5014,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,3136193,Devin Booker,PHX,DET,ast,4.5,0.5525,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,3136193,Devin Booker,PHX,DET,3pm,2.5,0.3256,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,3155526,Dillon Brooks,PHX,DET,pts,20.5,0.4181,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,3155526,Dillon Brooks,PHX,DET,reb,3.5,0.4926,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,3155526,Dillon Brooks,PHX,DET,ast,2.5,0.3818,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,3155526,Dillon Brooks,PHX,DET,3pm,2.5,0.3715,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,4066383,Miles Bridges,PHX,DET,pts,14.5,0.4843,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,4066383,Miles Bridges,PHX,DET,reb,6.5,0.4844,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,4066383,Miles Bridges,PHX,DET,ast,2.5,0.4956,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,4066383,Miles Bridges,PHX,DET,3pm,1.5,0.4783,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,4601023,Oso Ighodaro,PHX,DET,reb,4.5,0.5169,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,4601023,Oso Ighodaro,PHX,DET,ast,2.5,0.4611,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,5203685,Khaman Maluach,PHX,DET,reb,7.5,0.3865,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,4278402,Jordan Goodwin,PHX,DET,reb,4.5,0.4389,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,4278402,Jordan Goodwin,PHX,DET,ast,2.5,0.3626,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,4278402,Jordan Goodwin,PHX,DET,3pm,1.5,0.4218,"Dejounte Murray,Pat Spencer"
+2026-12-16,2026-12-16,4395712,Andrew Nembhard,IND,GS,pts,10.5,0.6534,Tyrese Haliburton
+2026-12-16,2026-12-16,4395712,Andrew Nembhard,IND,GS,ast,7.5,0.3882,Tyrese Haliburton
+2026-12-16,2026-12-16,4395712,Andrew Nembhard,IND,GS,3pm,1.5,0.5753,Tyrese Haliburton
+2026-12-16,2026-12-16,4396909,Aaron Nesmith,IND,GS,pts,11.5,0.5526,Tyrese Haliburton
+2026-12-16,2026-12-16,4396909,Aaron Nesmith,IND,GS,reb,4.5,0.2143,Tyrese Haliburton
+2026-12-16,2026-12-16,4396909,Aaron Nesmith,IND,GS,ast,3.5,0.1849,Tyrese Haliburton
+2026-12-16,2026-12-16,4396909,Aaron Nesmith,IND,GS,3pm,1.5,0.5335,Tyrese Haliburton
+2026-12-16,2026-12-16,3149673,Pascal Siakam,IND,GS,pts,21.5,0.5191,Tyrese Haliburton
+2026-12-16,2026-12-16,3149673,Pascal Siakam,IND,GS,reb,4.5,0.5676,Tyrese Haliburton
+2026-12-16,2026-12-16,3149673,Pascal Siakam,IND,GS,ast,2.5,0.6251,Tyrese Haliburton
+2026-12-16,2026-12-16,3149673,Pascal Siakam,IND,GS,3pm,2.5,0.1921,Tyrese Haliburton
+2026-12-16,2026-12-16,4017837,Ivica Zubac,IND,GS,pts,13.5,0.3715,Tyrese Haliburton
+2026-12-16,2026-12-16,4017837,Ivica Zubac,IND,GS,reb,12.5,0.246,Tyrese Haliburton
+2026-12-16,2026-12-16,4017837,Ivica Zubac,IND,GS,ast,2.5,0.3747,Tyrese Haliburton
+2026-12-16,2026-12-16,3133603,Kelly Oubre Jr.,IND,GS,pts,14.5,0.354,Tyrese Haliburton
+2026-12-16,2026-12-16,3133603,Kelly Oubre Jr.,IND,GS,reb,4.5,0.3552,Tyrese Haliburton
+2026-12-16,2026-12-16,3133603,Kelly Oubre Jr.,IND,GS,3pm,2.5,0.1903,Tyrese Haliburton
+2026-12-16,2026-12-16,4431752,Kobe Brown,IND,GS,reb,4.5,0.2354,Tyrese Haliburton
+2026-12-16,2026-12-16,4431752,Kobe Brown,IND,GS,ast,2.5,0.2276,Tyrese Haliburton
+2026-12-16,2026-12-16,4431752,Kobe Brown,IND,GS,3pm,1.5,0.2568,Tyrese Haliburton
+2026-12-16,2026-12-16,4278355,Obi Toppin,IND,GS,pts,10.5,0.5172,Tyrese Haliburton
+2026-12-16,2026-12-16,4278355,Obi Toppin,IND,GS,reb,3.5,0.5311,Tyrese Haliburton
+2026-12-16,2026-12-16,4278355,Obi Toppin,IND,GS,3pm,1.5,0.4043,Tyrese Haliburton
+2026-12-16,2026-12-16,4709138,Brandin Podziemski,GS,IND,pts,16.5,0.4914,
+2026-12-16,2026-12-16,4709138,Brandin Podziemski,GS,IND,reb,4.5,0.5179,
+2026-12-16,2026-12-16,4709138,Brandin Podziemski,GS,IND,ast,4.5,0.3863,
+2026-12-16,2026-12-16,4709138,Brandin Podziemski,GS,IND,3pm,2.5,0.5499,
+2026-12-16,2026-12-16,5175737,Yaxel Lendeborg,GS,IND,pts,17.5,0.5506,
+2026-12-16,2026-12-16,5175737,Yaxel Lendeborg,GS,IND,reb,8.5,0.3943,
+2026-12-16,2026-12-16,5175737,Yaxel Lendeborg,GS,IND,ast,4.5,0.4109,
+2026-12-16,2026-12-16,5175737,Yaxel Lendeborg,GS,IND,3pm,1.5,0.4956,
+2026-12-16,2026-12-16,3975,Stephen Curry,GS,IND,pts,29.5,0.3714,
+2026-12-16,2026-12-16,3975,Stephen Curry,GS,IND,reb,3.5,0.391,
+2026-12-16,2026-12-16,3975,Stephen Curry,GS,IND,ast,3.5,0.5433,
+2026-12-16,2026-12-16,3975,Stephen Curry,GS,IND,3pm,5.5,0.3376,
+2026-12-16,2026-12-16,6589,Draymond Green,GS,IND,reb,4.5,0.5325,
+2026-12-16,2026-12-16,6589,Draymond Green,GS,IND,ast,4.5,0.6476,
+2026-12-16,2026-12-16,4066436,De'Anthony Melton,GS,IND,pts,10.5,0.4167,
+2026-12-16,2026-12-16,4066436,De'Anthony Melton,GS,IND,reb,3.5,0.4845,
+2026-12-16,2026-12-16,4066436,De'Anthony Melton,GS,IND,ast,4.5,0.221,
+2026-12-16,2026-12-16,4066436,De'Anthony Melton,GS,IND,3pm,2.5,0.3278,
+2026-12-16,2026-12-16,4397886,Charles Bassey,GS,IND,pts,12.5,0.3607,
+2026-12-16,2026-12-16,4397886,Charles Bassey,GS,IND,reb,8.5,0.3385,
+2026-12-16,2026-12-16,4997536,Gui Santos,GS,IND,pts,10.5,0.3402,
+2026-12-16,2026-12-16,4997536,Gui Santos,GS,IND,ast,2.5,0.381,
+2026-12-16,2026-12-16,4997536,Gui Santos,GS,IND,3pm,1.5,0.2873,
+2026-12-16,2026-12-16,4066320,Desmond Bane,ORL,CLE,pts,19.5,0.5355,Kevin Porter Jr.
+2026-12-16,2026-12-16,4066320,Desmond Bane,ORL,CLE,ast,3.5,0.4047,Kevin Porter Jr.
+2026-12-16,2026-12-16,4066320,Desmond Bane,ORL,CLE,3pm,4.5,0.3567,Kevin Porter Jr.
+2026-12-16,2026-12-16,4277847,Wendell Carter Jr.,ORL,CLE,pts,10.5,0.5281,Kevin Porter Jr.
+2026-12-16,2026-12-16,4277847,Wendell Carter Jr.,ORL,CLE,reb,8.5,0.372,Kevin Porter Jr.
+2026-12-16,2026-12-16,4712849,Anthony Black,ORL,CLE,pts,11.5,0.5378,Kevin Porter Jr.
+2026-12-16,2026-12-16,4712849,Anthony Black,ORL,CLE,reb,5.5,0.2966,Kevin Porter Jr.
+2026-12-16,2026-12-16,4712849,Anthony Black,ORL,CLE,ast,5.5,0.35,Kevin Porter Jr.
+2026-12-16,2026-12-16,4712849,Anthony Black,ORL,CLE,3pm,1.5,0.4359,Kevin Porter Jr.
+2026-12-16,2026-12-16,4702382,Tristan da Silva,ORL,CLE,pts,14.5,0.3694,Kevin Porter Jr.
+2026-12-16,2026-12-16,4702382,Tristan da Silva,ORL,CLE,reb,3.5,0.4534,Kevin Porter Jr.
+2026-12-16,2026-12-16,4702382,Tristan da Silva,ORL,CLE,3pm,3.5,0.3473,Kevin Porter Jr.
+2026-12-16,2026-12-16,4432165,Jalen Suggs,ORL,CLE,pts,11.5,0.4792,Kevin Porter Jr.
+2026-12-16,2026-12-16,4432165,Jalen Suggs,ORL,CLE,reb,5.5,0.3833,Kevin Porter Jr.
+2026-12-16,2026-12-16,4432165,Jalen Suggs,ORL,CLE,ast,4.5,0.4971,Kevin Porter Jr.
+2026-12-16,2026-12-16,4432165,Jalen Suggs,ORL,CLE,3pm,1.5,0.5628,Kevin Porter Jr.
+2026-12-16,2026-12-16,4348700,Goga Bitadze,ORL,CLE,reb,7.5,0.3486,Kevin Porter Jr.
+2026-12-16,2026-12-16,5239561,Jase Richardson,ORL,CLE,ast,2.5,0.2298,Kevin Porter Jr.
+2026-12-16,2026-12-16,3992,James Harden,CLE,ORL,pts,22.5,0.3225,
+2026-12-16,2026-12-16,3992,James Harden,CLE,ORL,reb,4.5,0.4471,
+2026-12-16,2026-12-16,3992,James Harden,CLE,ORL,ast,6.5,0.441,
+2026-12-16,2026-12-16,3992,James Harden,CLE,ORL,3pm,3.5,0.3034,
+2026-12-16,2026-12-16,3908809,Donovan Mitchell,CLE,ORL,pts,26.5,0.4793,
+2026-12-16,2026-12-16,3908809,Donovan Mitchell,CLE,ORL,reb,4.5,0.4483,
+2026-12-16,2026-12-16,3908809,Donovan Mitchell,CLE,ORL,ast,4.5,0.4985,
+2026-12-16,2026-12-16,3908809,Donovan Mitchell,CLE,ORL,3pm,2.5,0.5432,
+2026-12-16,2026-12-16,4432158,Evan Mobley,CLE,ORL,pts,15.5,0.4752,
+2026-12-16,2026-12-16,4432158,Evan Mobley,CLE,ORL,reb,6.5,0.5805,
+2026-12-16,2026-12-16,4432158,Evan Mobley,CLE,ORL,ast,3.5,0.5191,
+2026-12-16,2026-12-16,4432158,Evan Mobley,CLE,ORL,3pm,1.5,0.4277,
+2026-12-16,2026-12-16,4066328,Jarrett Allen,CLE,ORL,pts,12.5,0.4353,
+2026-12-16,2026-12-16,4066328,Jarrett Allen,CLE,ORL,reb,8.5,0.3494,
+2026-12-16,2026-12-16,4576087,Peyton Watson,CLE,ORL,pts,11.5,0.5144,
+2026-12-16,2026-12-16,4576087,Peyton Watson,CLE,ORL,reb,4.5,0.3942,
+2026-12-16,2026-12-16,4576087,Peyton Watson,CLE,ORL,3pm,1.5,0.3744,
+2026-12-16,2026-12-16,4683747,Jaylon Tyson,CLE,ORL,reb,3.5,0.4661,
+2026-12-16,2026-12-16,4683747,Jaylon Tyson,CLE,ORL,3pm,1.5,0.3751,
+2026-12-16,2026-12-16,4066757,Sam Merrill,CLE,ORL,ast,2.5,0.2996,
+2026-12-16,2026-12-16,4066757,Sam Merrill,CLE,ORL,3pm,1.5,0.5124,
+2026-12-16,2026-12-16,3064514,Julius Randle,BKN,DAL,pts,25.5,0.3331,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,3064514,Julius Randle,BKN,DAL,reb,6.5,0.4508,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,3064514,Julius Randle,BKN,DAL,ast,3.5,0.5841,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,3064514,Julius Randle,BKN,DAL,3pm,1.5,0.5103,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,5101761,Mikel Brown Jr.,BKN,DAL,pts,16.5,0.4722,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,5101761,Mikel Brown Jr.,BKN,DAL,ast,4.5,0.4171,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,5101761,Mikel Brown Jr.,BKN,DAL,3pm,2.5,0.5249,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,4432194,Day'Ron Sharpe,BKN,DAL,reb,8.5,0.3258,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,4432194,Day'Ron Sharpe,BKN,DAL,ast,4.5,0.2366,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,4712896,Noah Clowney,BKN,DAL,pts,11.5,0.4336,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,4712896,Noah Clowney,BKN,DAL,reb,3.5,0.5231,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,4712896,Noah Clowney,BKN,DAL,3pm,2.5,0.2803,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,5242502,Ben Saraf,BKN,DAL,pts,11.5,0.1665,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,5242502,Ben Saraf,BKN,DAL,reb,3.5,0.1632,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,5242502,Ben Saraf,BKN,DAL,ast,3.5,0.4094,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,5107173,Danny Wolf,BKN,DAL,reb,5.5,0.4983,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,5107173,Danny Wolf,BKN,DAL,ast,2.5,0.4482,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,5107173,Danny Wolf,BKN,DAL,3pm,2.5,0.3098,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,5175643,Egor Demin,BKN,DAL,pts,10.5,0.3968,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,5175643,Egor Demin,BKN,DAL,ast,3.5,0.345,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,5175643,Egor Demin,BKN,DAL,3pm,1.5,0.5077,"Trey Murphy III,Jordan Poole"
+2026-12-16,2026-12-16,5041939,Cooper Flagg,DAL,BKN,pts,28.5,0.4313,
+2026-12-16,2026-12-16,5041939,Cooper Flagg,DAL,BKN,reb,6.5,0.4799,
+2026-12-16,2026-12-16,5041939,Cooper Flagg,DAL,BKN,ast,8.5,0.374,
+2026-12-16,2026-12-16,5041939,Cooper Flagg,DAL,BKN,3pm,1.5,0.4513,
+2026-12-16,2026-12-16,6442,Kyrie Irving,DAL,BKN,pts,17.5,0.5716,
+2026-12-16,2026-12-16,6442,Kyrie Irving,DAL,BKN,reb,4.5,0.2852,
+2026-12-16,2026-12-16,6442,Kyrie Irving,DAL,BKN,ast,5.5,0.4287,
+2026-12-16,2026-12-16,6442,Kyrie Irving,DAL,BKN,3pm,2.5,0.4039,
+2026-12-16,2026-12-16,4278078,P.J. Washington,DAL,BKN,pts,13.5,0.5494,
+2026-12-16,2026-12-16,4278078,P.J. Washington,DAL,BKN,reb,6.5,0.4355,
+2026-12-16,2026-12-16,4278078,P.J. Washington,DAL,BKN,3pm,2.5,0.3627,
+2026-12-16,2026-12-16,4278049,Daniel Gafford,DAL,BKN,pts,12.5,0.4496,
+2026-12-16,2026-12-16,4278049,Daniel Gafford,DAL,BKN,reb,7.5,0.3579,
+2026-12-16,2026-12-16,4278049,Daniel Gafford,DAL,BKN,ast,2.5,0.3698,
+2026-12-16,2026-12-16,3138160,Caleb Martin,DAL,BKN,reb,4.5,0.2481,
+2026-12-16,2026-12-16,3138160,Caleb Martin,DAL,BKN,ast,3.5,0.2477,
+2026-12-16,2026-12-16,3138160,Caleb Martin,DAL,BKN,3pm,1.5,0.2932,
+2026-12-16,2026-12-16,5211175,Zaccharie Risacher,DAL,BKN,reb,4.5,0.3818,
+2026-12-16,2026-12-16,4433134,Scottie Barnes,TOR,SA,pts,32.5,0.2969,Malachi Smith
+2026-12-16,2026-12-16,4433134,Scottie Barnes,TOR,SA,reb,6.5,0.4776,Malachi Smith
+2026-12-16,2026-12-16,4433134,Scottie Barnes,TOR,SA,ast,6.5,0.4807,Malachi Smith
+2026-12-16,2026-12-16,4395625,RJ Barrett,TOR,SA,pts,20.5,0.4679,Malachi Smith
+2026-12-16,2026-12-16,4395625,RJ Barrett,TOR,SA,reb,5.5,0.4355,Malachi Smith
+2026-12-16,2026-12-16,4395625,RJ Barrett,TOR,SA,ast,4.5,0.3582,Malachi Smith
+2026-12-16,2026-12-16,4395625,RJ Barrett,TOR,SA,3pm,1.5,0.478,Malachi Smith
+2026-12-16,2026-12-16,4395724,Immanuel Quickley,TOR,SA,pts,16.5,0.4325,Malachi Smith
+2026-12-16,2026-12-16,4395724,Immanuel Quickley,TOR,SA,reb,4.5,0.3782,Malachi Smith
+2026-12-16,2026-12-16,4395724,Immanuel Quickley,TOR,SA,ast,9.5,0.2779,Malachi Smith
+2026-12-16,2026-12-16,4395724,Immanuel Quickley,TOR,SA,3pm,2.5,0.4335,Malachi Smith
+2026-12-16,2026-12-16,4684272,Ja'Kobe Walter,TOR,SA,pts,9.5,0.5276,Malachi Smith
+2026-12-16,2026-12-16,4684272,Ja'Kobe Walter,TOR,SA,reb,3.5,0.485,Malachi Smith
+2026-12-16,2026-12-16,4684272,Ja'Kobe Walter,TOR,SA,3pm,1.5,0.5789,Malachi Smith
+2026-12-16,2026-12-16,3134908,Jakob Poeltl,TOR,SA,pts,12.5,0.3668,Malachi Smith
+2026-12-16,2026-12-16,3134908,Jakob Poeltl,TOR,SA,reb,8.5,0.3788,Malachi Smith
+2026-12-16,2026-12-16,3134908,Jakob Poeltl,TOR,SA,ast,2.5,0.2949,Malachi Smith
+2026-12-16,2026-12-16,5149115,Allen Graves,TOR,SA,reb,5.5,0.2009,Malachi Smith
+2026-12-16,2026-12-16,5149115,Allen Graves,TOR,SA,3pm,1.5,0.2036,Malachi Smith
+2026-12-16,2026-12-16,5093267,Collin Murray-Boyles,TOR,SA,pts,9.5,0.4803,Malachi Smith
+2026-12-16,2026-12-16,5093267,Collin Murray-Boyles,TOR,SA,reb,5.5,0.3752,Malachi Smith
+2026-12-16,2026-12-16,4845367,Stephon Castle,SA,TOR,pts,20.5,0.4629,Tobias Harris
+2026-12-16,2026-12-16,4845367,Stephon Castle,SA,TOR,reb,6.5,0.3537,Tobias Harris
+2026-12-16,2026-12-16,4845367,Stephon Castle,SA,TOR,ast,7.5,0.4917,Tobias Harris
+2026-12-16,2026-12-16,4845367,Stephon Castle,SA,TOR,3pm,2.5,0.4509,Tobias Harris
+2026-12-16,2026-12-16,5104157,Victor Wembanyama,SA,TOR,pts,38.5,0.4246,Tobias Harris
+2026-12-16,2026-12-16,5104157,Victor Wembanyama,SA,TOR,reb,13.5,0.4478,Tobias Harris
+2026-12-16,2026-12-16,5104157,Victor Wembanyama,SA,TOR,ast,2.5,0.5881,Tobias Harris
+2026-12-16,2026-12-16,5104157,Victor Wembanyama,SA,TOR,3pm,2.5,0.3974,Tobias Harris
+2026-12-16,2026-12-16,4395630,Devin Vassell,SA,TOR,pts,12.5,0.5341,Tobias Harris
+2026-12-16,2026-12-16,4395630,Devin Vassell,SA,TOR,reb,3.5,0.5253,Tobias Harris
+2026-12-16,2026-12-16,4395630,Devin Vassell,SA,TOR,ast,2.5,0.4954,Tobias Harris
+2026-12-16,2026-12-16,4395630,Devin Vassell,SA,TOR,3pm,2.5,0.4014,Tobias Harris
+2026-12-16,2026-12-16,4592479,Julian Champagnie,SA,TOR,reb,4.5,0.4318,Tobias Harris
+2026-12-16,2026-12-16,4592479,Julian Champagnie,SA,TOR,3pm,1.5,0.5794,Tobias Harris
+2026-12-16,2026-12-16,5061568,Carter Bryant,SA,TOR,reb,4.5,0.2584,Tobias Harris
+2026-12-16,2026-12-16,5061568,Carter Bryant,SA,TOR,3pm,1.5,0.2895,Tobias Harris
+2026-12-16,2026-12-16,4711294,Matas Buzelis,CHI,UTAH,pts,17.5,0.4439,Jordan Hawkins
+2026-12-16,2026-12-16,4711294,Matas Buzelis,CHI,UTAH,reb,5.5,0.5246,Jordan Hawkins
+2026-12-16,2026-12-16,4711294,Matas Buzelis,CHI,UTAH,3pm,2.5,0.4274,Jordan Hawkins
+2026-12-16,2026-12-16,2595516,Norman Powell,CHI,UTAH,pts,21.5,0.4516,Jordan Hawkins
+2026-12-16,2026-12-16,2595516,Norman Powell,CHI,UTAH,ast,2.5,0.4389,Jordan Hawkins
+2026-12-16,2026-12-16,2595516,Norman Powell,CHI,UTAH,3pm,2.5,0.4171,Jordan Hawkins
+2026-12-16,2026-12-16,4871145,Josh Giddey,CHI,UTAH,pts,11.5,0.5409,Jordan Hawkins
+2026-12-16,2026-12-16,4871145,Josh Giddey,CHI,UTAH,reb,7.5,0.4503,Jordan Hawkins
+2026-12-16,2026-12-16,4871145,Josh Giddey,CHI,UTAH,ast,9.5,0.39,Jordan Hawkins
+2026-12-16,2026-12-16,4871145,Josh Giddey,CHI,UTAH,3pm,1.5,0.4696,Jordan Hawkins
+2026-12-16,2026-12-16,4432822,Isaac Okoro,CHI,UTAH,reb,3.5,0.441,Jordan Hawkins
+2026-12-16,2026-12-16,4432822,Isaac Okoro,CHI,UTAH,3pm,1.5,0.3592,Jordan Hawkins
+2026-12-16,2026-12-16,4397189,Jalen Smith,CHI,UTAH,pts,12.5,0.4109,Jordan Hawkins
+2026-12-16,2026-12-16,4397189,Jalen Smith,CHI,UTAH,reb,6.5,0.4965,Jordan Hawkins
+2026-12-16,2026-12-16,4397189,Jalen Smith,CHI,UTAH,ast,2.5,0.2277,Jordan Hawkins
+2026-12-16,2026-12-16,4397189,Jalen Smith,CHI,UTAH,3pm,2.5,0.27,Jordan Hawkins
+2026-12-16,2026-12-16,2990984,Buddy Hield,CHI,UTAH,pts,14.5,0.342,Jordan Hawkins
+2026-12-16,2026-12-16,2990984,Buddy Hield,CHI,UTAH,reb,4.5,0.2647,Jordan Hawkins
+2026-12-16,2026-12-16,2990984,Buddy Hield,CHI,UTAH,ast,2.5,0.2984,Jordan Hawkins
+2026-12-16,2026-12-16,2990984,Buddy Hield,CHI,UTAH,3pm,3.5,0.3105,Jordan Hawkins
+2026-12-16,2026-12-16,4278067,Nic Claxton,CHI,UTAH,reb,4.5,0.5188,Jordan Hawkins
+2026-12-16,2026-12-16,4433627,Keyonte George,UTAH,CHI,pts,20.5,0.61,Jaren Jackson Jr.
+2026-12-16,2026-12-16,4433627,Keyonte George,UTAH,CHI,reb,3.5,0.4206,Jaren Jackson Jr.
+2026-12-16,2026-12-16,4433627,Keyonte George,UTAH,CHI,ast,6.5,0.4351,Jaren Jackson Jr.
+2026-12-16,2026-12-16,4433627,Keyonte George,UTAH,CHI,3pm,2.5,0.4142,Jaren Jackson Jr.
+2026-12-16,2026-12-16,4873138,Ace Bailey,UTAH,CHI,pts,16.5,0.323,Jaren Jackson Jr.
+2026-12-16,2026-12-16,4873138,Ace Bailey,UTAH,CHI,reb,4.5,0.4968,Jaren Jackson Jr.
+2026-12-16,2026-12-16,4873138,Ace Bailey,UTAH,CHI,3pm,2.5,0.2182,Jaren Jackson Jr.
+2026-12-16,2026-12-16,4066336,Lauri Markkanen,UTAH,CHI,pts,17.5,0.6761,Jaren Jackson Jr.
+2026-12-16,2026-12-16,4066336,Lauri Markkanen,UTAH,CHI,reb,5.5,0.5448,Jaren Jackson Jr.
+2026-12-16,2026-12-16,4066336,Lauri Markkanen,UTAH,CHI,3pm,3.5,0.2451,Jaren Jackson Jr.
+2026-12-16,2026-12-16,5105839,Brice Sensabaugh,UTAH,CHI,pts,14.5,0.3203,Jaren Jackson Jr.
+2026-12-16,2026-12-16,5105839,Brice Sensabaugh,UTAH,CHI,reb,3.5,0.4059,Jaren Jackson Jr.
+2026-12-16,2026-12-16,5105839,Brice Sensabaugh,UTAH,CHI,ast,2.5,0.2382,Jaren Jackson Jr.
+2026-12-16,2026-12-16,5105839,Brice Sensabaugh,UTAH,CHI,3pm,2.5,0.2767,Jaren Jackson Jr.
+2026-12-16,2026-12-16,3133602,Svi Mykhailiuk,UTAH,CHI,pts,11.5,0.2666,Jaren Jackson Jr.
+2026-12-16,2026-12-16,3133602,Svi Mykhailiuk,UTAH,CHI,reb,3.5,0.197,Jaren Jackson Jr.
+2026-12-16,2026-12-16,3133602,Svi Mykhailiuk,UTAH,CHI,ast,2.5,0.2587,Jaren Jackson Jr.
+2026-12-16,2026-12-16,3133602,Svi Mykhailiuk,UTAH,CHI,3pm,2.5,0.2542,Jaren Jackson Jr.
+2026-12-16,2026-12-16,4397077,Jaxson Hayes,UTAH,CHI,pts,11.5,0.4006,Jaren Jackson Jr.
+2026-12-16,2026-12-16,4397077,Jaxson Hayes,UTAH,CHI,reb,7.5,0.2404,Jaren Jackson Jr.
+2026-12-16,2026-12-16,4277919,Mo Bamba,UTAH,CHI,reb,6.5,0.4046,Jaren Jackson Jr.
+2026-12-16,2026-12-16,4903027,Cedric Coward,MEM,MIA,pts,19.5,0.439,
+2026-12-16,2026-12-16,4903027,Cedric Coward,MEM,MIA,reb,8.5,0.1685,
+2026-12-16,2026-12-16,4903027,Cedric Coward,MEM,MIA,ast,3.5,0.4019,
+2026-12-16,2026-12-16,4903027,Cedric Coward,MEM,MIA,3pm,2.5,0.3524,
+2026-12-16,2026-12-16,4594326,Kris Murray,MEM,MIA,reb,4.5,0.3787,
+2026-12-16,2026-12-16,4594326,Kris Murray,MEM,MIA,ast,2.5,0.3502,
+2026-12-16,2026-12-16,4433083,Cam Spencer,MEM,MIA,pts,16.5,0.3922,
+2026-12-16,2026-12-16,4433083,Cam Spencer,MEM,MIA,reb,3.5,0.2751,
+2026-12-16,2026-12-16,4433083,Cam Spencer,MEM,MIA,ast,5.5,0.6166,
+2026-12-16,2026-12-16,4433083,Cam Spencer,MEM,MIA,3pm,2.5,0.4758,
+2026-12-16,2026-12-16,5112087,Jaylen Wells,MEM,MIA,pts,9.5,0.5408,
+2026-12-16,2026-12-16,5112087,Jaylen Wells,MEM,MIA,reb,3.5,0.2595,
+2026-12-16,2026-12-16,5112087,Jaylen Wells,MEM,MIA,3pm,1.5,0.5481,
+2026-12-16,2026-12-16,4684806,Taylor Hendricks,MEM,MIA,reb,3.5,0.5008,
+2026-12-16,2026-12-16,4684806,Taylor Hendricks,MEM,MIA,3pm,1.5,0.3161,
+2026-12-16,2026-12-16,2991070,Jerami Grant,MEM,MIA,pts,11.5,0.4544,
+2026-12-16,2026-12-16,2991070,Jerami Grant,MEM,MIA,3pm,2.5,0.2938,
+2026-12-16,2026-12-16,4600663,Zach Edey,MEM,MIA,reb,6.5,0.5418,
+2026-12-16,2026-12-16,4278053,Davion Mitchell,MIA,MEM,pts,13.5,0.5817,Nick Richards
+2026-12-16,2026-12-16,4278053,Davion Mitchell,MIA,MEM,ast,8.5,0.4389,Nick Richards
+2026-12-16,2026-12-16,4278053,Davion Mitchell,MIA,MEM,3pm,1.5,0.5836,Nick Richards
+2026-12-16,2026-12-16,4066261,Bam Adebayo,MIA,MEM,pts,19.5,0.4806,Nick Richards
+2026-12-16,2026-12-16,4066261,Bam Adebayo,MIA,MEM,reb,9.5,0.3954,Nick Richards
+2026-12-16,2026-12-16,4066261,Bam Adebayo,MIA,MEM,ast,4.5,0.339,Nick Richards
+2026-12-16,2026-12-16,4066261,Bam Adebayo,MIA,MEM,3pm,1.5,0.362,Nick Richards
+2026-12-16,2026-12-16,3032977,Giannis Antetokounmpo,MIA,MEM,pts,26.5,0.5766,Nick Richards
+2026-12-16,2026-12-16,3032977,Giannis Antetokounmpo,MIA,MEM,reb,12.5,0.4019,Nick Richards
+2026-12-16,2026-12-16,3032977,Giannis Antetokounmpo,MIA,MEM,ast,5.5,0.4564,Nick Richards
+2026-12-16,2026-12-16,4601025,Pelle Larsson,MIA,MEM,pts,10.5,0.5337,Nick Richards
+2026-12-16,2026-12-16,4601025,Pelle Larsson,MIA,MEM,ast,2.5,0.5926,Nick Richards
+2026-12-16,2026-12-16,6475,Klay Thompson,MIA,MEM,pts,13.5,0.5187,Nick Richards
+2026-12-16,2026-12-16,6475,Klay Thompson,MIA,MEM,ast,2.5,0.4012,Nick Richards
+2026-12-16,2026-12-16,6475,Klay Thompson,MIA,MEM,3pm,2.5,0.6569,Nick Richards
+2026-12-16,2026-12-16,5107157,Ryan Conwell,MIA,MEM,pts,10.5,0.3862,Nick Richards
+2026-12-16,2026-12-16,5107157,Ryan Conwell,MIA,MEM,3pm,2.5,0.3451,Nick Richards
+2026-12-16,2026-12-16,4395628,Zion Williamson,NO,NY,pts,25.5,0.3426,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,4395628,Zion Williamson,NO,NY,reb,6.5,0.3647,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,4395628,Zion Williamson,NO,NY,ast,3.5,0.3957,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,5144091,Jeremiah Fears,NO,NY,pts,14.5,0.5007,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,5144091,Jeremiah Fears,NO,NY,reb,3.5,0.5673,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,5144091,Jeremiah Fears,NO,NY,ast,5.5,0.384,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,4397136,Saddiq Bey,NO,NY,pts,9.5,0.6666,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,4397136,Saddiq Bey,NO,NY,reb,4.5,0.4348,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,4397136,Saddiq Bey,NO,NY,ast,2.5,0.4372,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,4397136,Saddiq Bey,NO,NY,3pm,1.5,0.5676,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,4277813,Herbert Jones,NO,NY,reb,3.5,0.3657,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,4277813,Herbert Jones,NO,NY,ast,2.5,0.2927,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,4277813,Herbert Jones,NO,NY,3pm,1.5,0.3199,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,4869780,Derik Queen,NO,NY,pts,12.5,0.3517,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,4869780,Derik Queen,NO,NY,reb,8.5,0.2809,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,4869780,Derik Queen,NO,NY,ast,2.5,0.3814,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,5061589,Yves Missi,NO,NY,reb,8.5,0.2816,"Jalen Green,Michael Porter Jr.,Julian Reese"
+2026-12-16,2026-12-16,3934672,Jalen Brunson,NY,NO,pts,22.5,0.6767,
+2026-12-16,2026-12-16,3934672,Jalen Brunson,NY,NO,ast,5.5,0.6055,
+2026-12-16,2026-12-16,3934672,Jalen Brunson,NY,NO,3pm,1.5,0.6627,
+2026-12-16,2026-12-16,3147657,Mikal Bridges,NY,NO,pts,16.5,0.3725,
+2026-12-16,2026-12-16,3147657,Mikal Bridges,NY,NO,reb,4.5,0.3813,
+2026-12-16,2026-12-16,3147657,Mikal Bridges,NY,NO,ast,3.5,0.4275,
+2026-12-16,2026-12-16,3147657,Mikal Bridges,NY,NO,3pm,2.5,0.3137,
+2026-12-16,2026-12-16,3934719,OG Anunoby,NY,NO,pts,16.5,0.5752,
+2026-12-16,2026-12-16,3934719,OG Anunoby,NY,NO,reb,5.5,0.4903,
+2026-12-16,2026-12-16,3934719,OG Anunoby,NY,NO,3pm,2.5,0.4579,
+2026-12-16,2026-12-16,3062679,Josh Hart,NY,NO,pts,9.5,0.4181,
+2026-12-16,2026-12-16,3062679,Josh Hart,NY,NO,reb,6.5,0.5404,
+2026-12-16,2026-12-16,3062679,Josh Hart,NY,NO,ast,5.5,0.404,
+2026-12-16,2026-12-16,3062679,Josh Hart,NY,NO,3pm,1.5,0.3667,
+2026-12-16,2026-12-16,3136195,Karl-Anthony Towns,NY,NO,pts,21.5,0.4736,
+2026-12-16,2026-12-16,3136195,Karl-Anthony Towns,NY,NO,reb,12.5,0.5731,
+2026-12-16,2026-12-16,3136195,Karl-Anthony Towns,NY,NO,ast,4.5,0.3998,
+2026-12-16,2026-12-16,3136195,Karl-Anthony Towns,NY,NO,3pm,1.5,0.495,
+2026-12-16,2026-12-16,3914044,Landry Shamet,NY,NO,pts,12.5,0.4299,
+2026-12-16,2026-12-16,3914044,Landry Shamet,NY,NO,reb,3.5,0.2657,
+2026-12-16,2026-12-16,3914044,Landry Shamet,NY,NO,ast,2.5,0.2819,
+2026-12-16,2026-12-16,3914044,Landry Shamet,NY,NO,3pm,2.5,0.4667,
+2026-12-16,2026-12-16,4278073,Shai Gilgeous-Alexander,OKC,SAC,pts,31.5,0.4856,
+2026-12-16,2026-12-16,4278073,Shai Gilgeous-Alexander,OKC,SAC,reb,4.5,0.3655,
+2026-12-16,2026-12-16,4278073,Shai Gilgeous-Alexander,OKC,SAC,ast,6.5,0.384,
+2026-12-16,2026-12-16,4278073,Shai Gilgeous-Alexander,OKC,SAC,3pm,2.5,0.354,
+2026-12-16,2026-12-16,4900671,Ajay Mitchell,OKC,SAC,pts,17.5,0.4861,
+2026-12-16,2026-12-16,4900671,Ajay Mitchell,OKC,SAC,reb,3.5,0.4702,
+2026-12-16,2026-12-16,4900671,Ajay Mitchell,OKC,SAC,ast,4.5,0.4193,
+2026-12-16,2026-12-16,4900671,Ajay Mitchell,OKC,SAC,3pm,1.5,0.3081,
+2026-12-16,2026-12-16,4683778,Jared McCain,OKC,SAC,pts,15.5,0.5134,
+2026-12-16,2026-12-16,4683778,Jared McCain,OKC,SAC,3pm,2.5,0.4267,
+2026-12-16,2026-12-16,4222252,Isaiah Hartenstein,OKC,SAC,reb,11.5,0.4572,
+2026-12-16,2026-12-16,4222252,Isaiah Hartenstein,OKC,SAC,ast,3.5,0.4562,
+2026-12-16,2026-12-16,5174983,Aday Mara,OKC,SAC,pts,13.5,0.4004,
+2026-12-16,2026-12-16,5174983,Aday Mara,OKC,SAC,reb,10.5,0.3041,
+2026-12-16,2026-12-16,5174983,Aday Mara,OKC,SAC,ast,2.5,0.34,
+2026-12-16,2026-12-16,3133626,Kenrich Williams,OKC,SAC,pts,10.5,0.4054,
+2026-12-16,2026-12-16,3133626,Kenrich Williams,OKC,SAC,reb,4.5,0.4826,
+2026-12-16,2026-12-16,3133626,Kenrich Williams,OKC,SAC,3pm,2.5,0.2958,
+2026-12-16,2026-12-16,2991350,Alex Caruso,OKC,SAC,pts,10.5,0.4489,
+2026-12-16,2026-12-16,2991350,Alex Caruso,OKC,SAC,ast,2.5,0.5363,
+2026-12-16,2026-12-16,2991350,Alex Caruso,OKC,SAC,3pm,1.5,0.4852,
+2026-12-16,2026-12-16,5142620,Darius Acuff Jr.,SAC,OKC,pts,24.5,0.5298,
+2026-12-16,2026-12-16,5142620,Darius Acuff Jr.,SAC,OKC,reb,3.5,0.4621,
+2026-12-16,2026-12-16,5142620,Darius Acuff Jr.,SAC,OKC,ast,6.5,0.4159,
+2026-12-16,2026-12-16,5142620,Darius Acuff Jr.,SAC,OKC,3pm,2.5,0.5655,
+2026-12-16,2026-12-16,4065732,De'Andre Hunter,SAC,OKC,pts,16.5,0.3655,
+2026-12-16,2026-12-16,4065732,De'Andre Hunter,SAC,OKC,reb,4.5,0.4196,
+2026-12-16,2026-12-16,4065732,De'Andre Hunter,SAC,OKC,ast,2.5,0.3218,
+2026-12-16,2026-12-16,4065732,De'Andre Hunter,SAC,OKC,3pm,2.5,0.3593,
+2026-12-16,2026-12-16,4594327,Keegan Murray,SAC,OKC,pts,12.5,0.4599,
+2026-12-16,2026-12-16,4594327,Keegan Murray,SAC,OKC,reb,6.5,0.2953,
+2026-12-16,2026-12-16,4594327,Keegan Murray,SAC,OKC,3pm,1.5,0.3837,
+2026-12-16,2026-12-16,3064440,Zach LaVine,SAC,OKC,pts,18.5,0.504,
+2026-12-16,2026-12-16,3064440,Zach LaVine,SAC,OKC,reb,4.5,0.2705,
+2026-12-16,2026-12-16,3064440,Zach LaVine,SAC,OKC,ast,2.5,0.4276,
+2026-12-16,2026-12-16,3064440,Zach LaVine,SAC,OKC,3pm,2.5,0.4532,
+2026-12-16,2026-12-16,3155942,Domantas Sabonis,SAC,OKC,pts,14.5,0.3986,
+2026-12-16,2026-12-16,3155942,Domantas Sabonis,SAC,OKC,reb,12.5,0.3546,
+2026-12-16,2026-12-16,3155942,Domantas Sabonis,SAC,OKC,ast,3.5,0.5426,
+2026-12-16,2026-12-16,4898371,Maxime Raynaud,SAC,OKC,pts,14.5,0.1853,
+2026-12-16,2026-12-16,4898371,Maxime Raynaud,SAC,OKC,reb,6.5,0.2814,
+2026-12-16,2026-12-16,4898371,Maxime Raynaud,SAC,OKC,ast,2.5,0.3153,
+2026-12-16,2026-12-16,3202,Kevin Durant,HOU,MIL,pts,22.5,0.5765,
+2026-12-16,2026-12-16,3202,Kevin Durant,HOU,MIL,reb,5.5,0.3941,
+2026-12-16,2026-12-16,3202,Kevin Durant,HOU,MIL,ast,4.5,0.4797,
+2026-12-16,2026-12-16,3202,Kevin Durant,HOU,MIL,3pm,1.5,0.6035,
+2026-12-16,2026-12-16,4684740,Amen Thompson,HOU,MIL,pts,20.5,0.4297,
+2026-12-16,2026-12-16,4684740,Amen Thompson,HOU,MIL,reb,7.5,0.4552,
+2026-12-16,2026-12-16,4684740,Amen Thompson,HOU,MIL,ast,2.5,0.6551,
+2026-12-16,2026-12-16,4871144,Alperen Sengun,HOU,MIL,pts,21.5,0.5557,
+2026-12-16,2026-12-16,4871144,Alperen Sengun,HOU,MIL,reb,8.5,0.5674,
+2026-12-16,2026-12-16,4871144,Alperen Sengun,HOU,MIL,ast,7.5,0.485,
+2026-12-16,2026-12-16,4432639,Jabari Smith Jr.,HOU,MIL,pts,15.5,0.5346,
+2026-12-16,2026-12-16,4432639,Jabari Smith Jr.,HOU,MIL,reb,6.5,0.4643,
+2026-12-16,2026-12-16,4432639,Jabari Smith Jr.,HOU,MIL,3pm,2.5,0.443,
+2026-12-16,2026-12-16,2991230,Fred VanVleet,HOU,MIL,pts,10.5,0.5791,
+2026-12-16,2026-12-16,2991230,Fred VanVleet,HOU,MIL,ast,6.5,0.4264,
+2026-12-16,2026-12-16,2991230,Fred VanVleet,HOU,MIL,3pm,2.5,0.4704,
+2026-12-16,2026-12-16,2990992,Marcus Smart,HOU,MIL,ast,3.5,0.4587,
+2026-12-16,2026-12-16,4433192,Tari Eason,HOU,MIL,pts,9.5,0.6428,
+2026-12-16,2026-12-16,4433192,Tari Eason,HOU,MIL,reb,5.5,0.5221,
+2026-12-16,2026-12-16,4433192,Tari Eason,HOU,MIL,3pm,1.5,0.4199,
+2026-12-16,2026-12-16,4395725,Tyler Herro,MIL,HOU,pts,23.5,0.2377,Cormac Ryan
+2026-12-16,2026-12-16,4395725,Tyler Herro,MIL,HOU,reb,4.5,0.2882,Cormac Ryan
+2026-12-16,2026-12-16,4395725,Tyler Herro,MIL,HOU,ast,5.5,0.2614,Cormac Ryan
+2026-12-16,2026-12-16,4395725,Tyler Herro,MIL,HOU,3pm,3.5,0.3107,Cormac Ryan
+2026-12-16,2026-12-16,3134907,Kyle Kuzma,MIL,HOU,pts,14.5,0.3519,Cormac Ryan
+2026-12-16,2026-12-16,3134907,Kyle Kuzma,MIL,HOU,reb,4.5,0.3228,Cormac Ryan
+2026-12-16,2026-12-16,3134907,Kyle Kuzma,MIL,HOU,ast,2.5,0.3712,Cormac Ryan
+2026-12-16,2026-12-16,3134907,Kyle Kuzma,MIL,HOU,3pm,2.5,0.1943,Cormac Ryan
+2026-12-16,2026-12-16,5105623,Kel'el Ware,MIL,HOU,pts,13.5,0.3936,Cormac Ryan
+2026-12-16,2026-12-16,5105623,Kel'el Ware,MIL,HOU,reb,9.5,0.3091,Cormac Ryan
+2026-12-16,2026-12-16,5105623,Kel'el Ware,MIL,HOU,3pm,1.5,0.4188,Cormac Ryan
+2026-12-16,2026-12-16,4591725,Ryan Rollins,MIL,HOU,pts,12.5,0.5586,Cormac Ryan
+2026-12-16,2026-12-16,4591725,Ryan Rollins,MIL,HOU,ast,4.5,0.4681,Cormac Ryan
+2026-12-16,2026-12-16,4591725,Ryan Rollins,MIL,HOU,3pm,2.5,0.3315,Cormac Ryan
+2026-12-16,2026-12-16,5082206,Brayden Burries,MIL,HOU,pts,13.5,0.4047,Cormac Ryan
+2026-12-16,2026-12-16,5082206,Brayden Burries,MIL,HOU,reb,5.5,0.4485,Cormac Ryan
+2026-12-16,2026-12-16,5082206,Brayden Burries,MIL,HOU,ast,3.5,0.4121,Cormac Ryan
+2026-12-16,2026-12-16,5082206,Brayden Burries,MIL,HOU,3pm,1.5,0.3734,Cormac Ryan
+2026-12-16,2026-12-16,4397233,Pete Nance,MIL,HOU,3pm,1.5,0.4192,Cormac Ryan
+2026-12-16,2026-12-16,5164559,Nate Ament,MIL,HOU,reb,3.5,0.4238,Cormac Ryan
+2026-12-16,2026-12-16,4397002,Ayo Dosunmu,MIN,LAL,pts,18.5,0.4817,
+2026-12-16,2026-12-16,4397002,Ayo Dosunmu,MIN,LAL,reb,3.5,0.5219,
+2026-12-16,2026-12-16,4397002,Ayo Dosunmu,MIN,LAL,ast,4.5,0.3384,
+2026-12-16,2026-12-16,4397002,Ayo Dosunmu,MIN,LAL,3pm,2.5,0.3939,
+2026-12-16,2026-12-16,4431671,Jaden McDaniels,MIN,LAL,pts,17.5,0.4761,
+2026-12-16,2026-12-16,4431671,Jaden McDaniels,MIN,LAL,reb,7.5,0.3635,
+2026-12-16,2026-12-16,4431671,Jaden McDaniels,MIN,LAL,ast,4.5,0.3853,
+2026-12-16,2026-12-16,4431671,Jaden McDaniels,MIN,LAL,3pm,1.5,0.4545,
+2026-12-16,2026-12-16,4433247,Jonathan Kuminga,MIN,LAL,pts,15.5,0.4159,
+2026-12-16,2026-12-16,4433247,Jonathan Kuminga,MIN,LAL,reb,5.5,0.3957,
+2026-12-16,2026-12-16,4433247,Jonathan Kuminga,MIN,LAL,ast,2.5,0.4512,
+2026-12-16,2026-12-16,4433247,Jonathan Kuminga,MIN,LAL,3pm,1.5,0.4535,
+2026-12-16,2026-12-16,3032976,Rudy Gobert,MIN,LAL,pts,10.5,0.3393,
+2026-12-16,2026-12-16,3032976,Rudy Gobert,MIN,LAL,reb,9.5,0.514,
+2026-12-16,2026-12-16,3032976,Rudy Gobert,MIN,LAL,ast,2.5,0.3732,
+2026-12-16,2026-12-16,4432816,LaMelo Ball,MIN,LAL,pts,18.5,0.5452,
+2026-12-16,2026-12-16,4432816,LaMelo Ball,MIN,LAL,reb,5.5,0.3666,
+2026-12-16,2026-12-16,4432816,LaMelo Ball,MIN,LAL,ast,5.5,0.5802,
+2026-12-16,2026-12-16,4432816,LaMelo Ball,MIN,LAL,3pm,3.5,0.5536,
+2026-12-16,2026-12-16,4432847,Terrence Shannon Jr.,MIN,LAL,pts,14.5,0.4267,
+2026-12-16,2026-12-16,4432847,Terrence Shannon Jr.,MIN,LAL,ast,3.5,0.3786,
+2026-12-16,2026-12-16,4432847,Terrence Shannon Jr.,MIN,LAL,3pm,1.5,0.4207,
+2026-12-16,2026-12-16,4592492,Bones Hyland,MIN,LAL,pts,18.5,0.2582,
+2026-12-16,2026-12-16,4592492,Bones Hyland,MIN,LAL,reb,3.5,0.2604,
+2026-12-16,2026-12-16,4592492,Bones Hyland,MIN,LAL,ast,4.5,0.345,
+2026-12-16,2026-12-16,4592492,Bones Hyland,MIN,LAL,3pm,4.5,0.211,
+2026-12-16,2026-12-16,3945274,Luka Doncic,LAL,MIN,pts,32.5,0.5394,
+2026-12-16,2026-12-16,3945274,Luka Doncic,LAL,MIN,reb,5.5,0.5905,
+2026-12-16,2026-12-16,3945274,Luka Doncic,LAL,MIN,ast,8.5,0.3052,
+2026-12-16,2026-12-16,3945274,Luka Doncic,LAL,MIN,3pm,3.5,0.576,
+2026-12-16,2026-12-16,4066457,Austin Reaves,LAL,MIN,pts,26.5,0.3412,
+2026-12-16,2026-12-16,4066457,Austin Reaves,LAL,MIN,reb,4.5,0.3586,
+2026-12-16,2026-12-16,4066457,Austin Reaves,LAL,MIN,ast,4.5,0.5309,
+2026-12-16,2026-12-16,4066457,Austin Reaves,LAL,MIN,3pm,2.5,0.3478,
+2026-12-16,2026-12-16,4433136,Walker Kessler,LAL,MIN,pts,10.5,0.6015,
+2026-12-16,2026-12-16,4433136,Walker Kessler,LAL,MIN,reb,11.5,0.4281,
+2026-12-16,2026-12-16,4433136,Walker Kessler,LAL,MIN,ast,2.5,0.3793,
+2026-12-16,2026-12-16,4397014,Quentin Grimes,LAL,MIN,pts,13.5,0.3245,
+2026-12-16,2026-12-16,4397014,Quentin Grimes,LAL,MIN,ast,3.5,0.2851,
+2026-12-16,2026-12-16,4397014,Quentin Grimes,LAL,MIN,3pm,2.5,0.2587,
+2026-12-16,2026-12-16,4592691,Jake LaRavia,LAL,MIN,reb,5.5,0.312,
+2026-12-16,2026-12-16,3907498,Matisse Thybulle,LAL,MIN,3pm,1.5,0.3704,
+2026-12-16,2026-12-16,4433137,Ziaire Williams,LAL,MIN,3pm,1.5,0.373,
