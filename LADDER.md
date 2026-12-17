@@ -67,7 +67,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 51 | 2026-12-13 | Kenrich Williams 3pm UNDER (proxy) | 2.5 | -110 | 74% | win (1 3pm) | 1.91 (1.00 x 1.909) |
 | 52 | 2026-12-14 | Landry Shamet reb UNDER (proxy) | 3.5 | -110 | 79% | loss (5 reb) | 1.00 (ladder dead from 1.91, restart #16 at day 53) |
 | 53 | 2026-12-15 | Jarrett Allen ast UNDER (proxy) | 2.5 | -110 | 76% | win (2 ast) | 1.91 (1.00 x 1.909) |
-| 54 | 2026-12-16 | Bones Hyland 3pm UNDER (proxy) | 4.5 | -110 | 79% | pending | 1.91 (restart #16) |
+| 54 | 2026-12-16 | Bones Hyland 3pm UNDER (proxy) | 4.5 | -110 | 79% | void (did not play) | 1.91 (stake returned, restart #16 holds) |
+| 55 | 2026-12-17 | Kyrie Irving reb UNDER (proxy) | 4.5 | -110 | 70% | pending | 1.91 (restart #16) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -260,6 +261,14 @@ Reviewer shadow d53 graded: ladder (Allen) win, R1 passed (no pick, so it missed
 Day 54 note (proxy): 13 game slate, all unstarted at the 3:15 PM ET check. Bones Hyland 3pm u4.5 (LADDER-d54): MIN vs LAL, spread 2.5, total 225.5, no MIN flux flag, Hyland played Dec 14 and is not on the ESPN injury list, last-10 3pm 4 1 4 3 3 8 3 6 7 4, model 78.9% (v2, 07:49 UTC fair_lines snapshot), the highest pick in the band. Risk: 6 or more in 3 of the last 10. Next in line: Melton ast u4.5 (77.9%), Caleb Martin ast u3.5 and reb u4.5 (75.2%), Grimes 3pm u2.5 (74.1%). Skipped: OKC-SAC and HOU-MIL (spread 14.5), BOS-WSH (11.5), 15 flux flagged teams. Run note: ESPN still blocked from this routine. Picks won / picks made stays 28 / 44 until graded.
 
 Reviewer shadow d54 (not live): R1 (skip 3+ days since last game) picks Hyland, same as the ladder. R2 (of the top 2, steadier minutes) picks Melton ast u4.5 (minutes sd 2.9 vs Hyland 5.0).
+
+Day 54 result: Hyland did not play in MIN-LAL (121 to 118 LAL, absent from the box score while 9 Timberwolves played), so the pick is a void: stake returned, nothing counts. He was not on the ESPN injury page we could read, but that page copy was days old because ESPN is blocked from this routine: this is the second void (with day 48) that live injury data would likely have caught. Restart #16 balance stays 1.91 (19.09 dollars at a 10 dollar start). Picks won / picks made = 28 / 44 after day 54 (day 6, day 22, day 36, day 38, day 40, day 48 and day 54 void, day 11, day 34 and day 47 pass). Under the Dec 7 rule (days 46 to 54): 4 / 6 graded, plus two voids. Best balance reached: 25.33.
+
+Reviewer shadow d54 graded: ladder and R1 (Hyland) void, R2 (Melton) also void, he did not play either. Shadow totals since Dec 14: ladder 1 / 2 with 1 void, R1 0 / 1 with 1 pass and 1 void, R2 1 / 2 with 1 void.
+
+Day 55 note (proxy): 3 game slate, all unstarted at the 3:15 PM ET check. ATL, DEN, IND, PHI and POR carry flux flags, so only DAL players reach the band. Kyrie Irving reb u4.5 (LADDER-d55): DAL vs PHI, spread 7.5, last-10 reb 6 6 6 1 5 2 5 4 4 2, model 70.1% (v2, 10:14 UTC fair_lines snapshot), the highest pick in the band. Risk: DAL played Dec 16, so this is the second night of a back-to-back (rest DNP risk), and he went over 4.5 in 6 of the last 10. Others: Caleb Martin ast u3.5 and 3pm u1.5 (69.3%). Run note: ESPN still blocked, no current injury report found. Picks won / picks made stays 28 / 44 until graded.
+
+Reviewer shadow d55 (not live): R1 picks Irving (rest 1 day), R2 picks Irving (minutes sd 5.1 vs Martin 7.5). All three agree.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
