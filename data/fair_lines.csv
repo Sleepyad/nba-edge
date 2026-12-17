@@ -13343,3 +13343,111 @@ captured,game_date,player_id,player,team,opp,stat,line,p_over,flux
 2026-12-16,2026-12-16,4592691,Jake LaRavia,LAL,MIN,reb,5.5,0.312,
 2026-12-16,2026-12-16,3907498,Matisse Thybulle,LAL,MIN,3pm,1.5,0.3704,
 2026-12-16,2026-12-16,4433137,Ziaire Williams,LAL,MIN,3pm,1.5,0.373,
+2026-12-17,2026-12-17,4395712,Andrew Nembhard,IND,POR,pts,9.5,0.707,Tyrese Haliburton
+2026-12-17,2026-12-17,4395712,Andrew Nembhard,IND,POR,ast,6.5,0.3893,Tyrese Haliburton
+2026-12-17,2026-12-17,4395712,Andrew Nembhard,IND,POR,3pm,1.5,0.4977,Tyrese Haliburton
+2026-12-17,2026-12-17,4396909,Aaron Nesmith,IND,POR,pts,12.5,0.5264,Tyrese Haliburton
+2026-12-17,2026-12-17,4396909,Aaron Nesmith,IND,POR,reb,4.5,0.1899,Tyrese Haliburton
+2026-12-17,2026-12-17,4396909,Aaron Nesmith,IND,POR,ast,2.5,0.3112,Tyrese Haliburton
+2026-12-17,2026-12-17,4396909,Aaron Nesmith,IND,POR,3pm,1.5,0.5636,Tyrese Haliburton
+2026-12-17,2026-12-17,3149673,Pascal Siakam,IND,POR,pts,20.5,0.5628,Tyrese Haliburton
+2026-12-17,2026-12-17,3149673,Pascal Siakam,IND,POR,reb,4.5,0.5543,Tyrese Haliburton
+2026-12-17,2026-12-17,3149673,Pascal Siakam,IND,POR,ast,2.5,0.574,Tyrese Haliburton
+2026-12-17,2026-12-17,3149673,Pascal Siakam,IND,POR,3pm,2.5,0.1909,Tyrese Haliburton
+2026-12-17,2026-12-17,3133603,Kelly Oubre Jr.,IND,POR,pts,16.5,0.314,Tyrese Haliburton
+2026-12-17,2026-12-17,3133603,Kelly Oubre Jr.,IND,POR,reb,4.5,0.3527,Tyrese Haliburton
+2026-12-17,2026-12-17,3133603,Kelly Oubre Jr.,IND,POR,3pm,2.5,0.2713,Tyrese Haliburton
+2026-12-17,2026-12-17,4017837,Ivica Zubac,IND,POR,pts,12.5,0.4027,Tyrese Haliburton
+2026-12-17,2026-12-17,4017837,Ivica Zubac,IND,POR,reb,12.5,0.2274,Tyrese Haliburton
+2026-12-17,2026-12-17,4017837,Ivica Zubac,IND,POR,ast,2.5,0.3499,Tyrese Haliburton
+2026-12-17,2026-12-17,4431752,Kobe Brown,IND,POR,reb,4.5,0.2352,Tyrese Haliburton
+2026-12-17,2026-12-17,4431752,Kobe Brown,IND,POR,ast,2.5,0.1802,Tyrese Haliburton
+2026-12-17,2026-12-17,4431752,Kobe Brown,IND,POR,3pm,1.5,0.2434,Tyrese Haliburton
+2026-12-17,2026-12-17,4278355,Obi Toppin,IND,POR,pts,10.5,0.6151,Tyrese Haliburton
+2026-12-17,2026-12-17,4278355,Obi Toppin,IND,POR,reb,4.5,0.4024,Tyrese Haliburton
+2026-12-17,2026-12-17,4278355,Obi Toppin,IND,POR,3pm,1.5,0.4606,Tyrese Haliburton
+2026-12-17,2026-12-17,4431736,Toumani Camara,POR,IND,pts,13.5,0.5321,Ja Morant
+2026-12-17,2026-12-17,4431736,Toumani Camara,POR,IND,reb,5.5,0.369,Ja Morant
+2026-12-17,2026-12-17,4431736,Toumani Camara,POR,IND,3pm,2.5,0.5506,Ja Morant
+2026-12-17,2026-12-17,4683021,Deni Avdija,POR,IND,pts,24.5,0.4884,Ja Morant
+2026-12-17,2026-12-17,4683021,Deni Avdija,POR,IND,reb,8.5,0.3906,Ja Morant
+2026-12-17,2026-12-17,4683021,Deni Avdija,POR,IND,ast,6.5,0.4655,Ja Morant
+2026-12-17,2026-12-17,4683021,Deni Avdija,POR,IND,3pm,2.5,0.3886,Ja Morant
+2026-12-17,2026-12-17,5105565,Donovan Clingan,POR,IND,pts,11.5,0.4896,Ja Morant
+2026-12-17,2026-12-17,5105565,Donovan Clingan,POR,IND,reb,11.5,0.4382,Ja Morant
+2026-12-17,2026-12-17,5105565,Donovan Clingan,POR,IND,ast,2.5,0.4602,Ja Morant
+2026-12-17,2026-12-17,4683678,Scoot Henderson,POR,IND,pts,15.5,0.3631,Ja Morant
+2026-12-17,2026-12-17,4683678,Scoot Henderson,POR,IND,reb,3.5,0.3428,Ja Morant
+2026-12-17,2026-12-17,4683678,Scoot Henderson,POR,IND,ast,2.5,0.3995,Ja Morant
+2026-12-17,2026-12-17,4683678,Scoot Henderson,POR,IND,3pm,2.5,0.3266,Ja Morant
+2026-12-17,2026-12-17,5081727,Sidy Cissoko,POR,IND,reb,4.5,0.3755,Ja Morant
+2026-12-17,2026-12-17,5081727,Sidy Cissoko,POR,IND,3pm,1.5,0.3371,Ja Morant
+2026-12-17,2026-12-17,5124612,VJ Edgecombe,PHI,DAL,pts,12.5,0.481,Rayan Rupert
+2026-12-17,2026-12-17,5124612,VJ Edgecombe,PHI,DAL,reb,4.5,0.5333,Rayan Rupert
+2026-12-17,2026-12-17,5124612,VJ Edgecombe,PHI,DAL,ast,5.5,0.395,Rayan Rupert
+2026-12-17,2026-12-17,5124612,VJ Edgecombe,PHI,DAL,3pm,1.5,0.4162,Rayan Rupert
+2026-12-17,2026-12-17,4431678,Tyrese Maxey,PHI,DAL,pts,21.5,0.5134,Rayan Rupert
+2026-12-17,2026-12-17,4431678,Tyrese Maxey,PHI,DAL,reb,3.5,0.3865,Rayan Rupert
+2026-12-17,2026-12-17,4431678,Tyrese Maxey,PHI,DAL,ast,4.5,0.5044,Rayan Rupert
+2026-12-17,2026-12-17,4431678,Tyrese Maxey,PHI,DAL,3pm,1.5,0.4917,Rayan Rupert
+2026-12-17,2026-12-17,1966,LeBron James,PHI,DAL,pts,20.5,0.4314,Rayan Rupert
+2026-12-17,2026-12-17,1966,LeBron James,PHI,DAL,reb,5.5,0.5094,Rayan Rupert
+2026-12-17,2026-12-17,1966,LeBron James,PHI,DAL,ast,5.5,0.568,Rayan Rupert
+2026-12-17,2026-12-17,1966,LeBron James,PHI,DAL,3pm,2.5,0.3133,Rayan Rupert
+2026-12-17,2026-12-17,3059318,Joel Embiid,PHI,DAL,pts,21.5,0.4858,Rayan Rupert
+2026-12-17,2026-12-17,3059318,Joel Embiid,PHI,DAL,reb,8.5,0.4962,Rayan Rupert
+2026-12-17,2026-12-17,3059318,Joel Embiid,PHI,DAL,ast,5.5,0.3672,Rayan Rupert
+2026-12-17,2026-12-17,2581018,Kentavious Caldwell-Pope,PHI,DAL,3pm,1.5,0.3639,Rayan Rupert
+2026-12-17,2026-12-17,4351851,Anfernee Simons,PHI,DAL,3pm,1.5,0.5594,Rayan Rupert
+2026-12-17,2026-12-17,5041939,Cooper Flagg,DAL,PHI,pts,28.5,0.5008,
+2026-12-17,2026-12-17,5041939,Cooper Flagg,DAL,PHI,reb,6.5,0.5436,
+2026-12-17,2026-12-17,5041939,Cooper Flagg,DAL,PHI,ast,8.5,0.3578,
+2026-12-17,2026-12-17,5041939,Cooper Flagg,DAL,PHI,3pm,1.5,0.4572,
+2026-12-17,2026-12-17,6442,Kyrie Irving,DAL,PHI,pts,17.5,0.4947,
+2026-12-17,2026-12-17,6442,Kyrie Irving,DAL,PHI,reb,4.5,0.2994,
+2026-12-17,2026-12-17,6442,Kyrie Irving,DAL,PHI,ast,5.5,0.3995,
+2026-12-17,2026-12-17,6442,Kyrie Irving,DAL,PHI,3pm,2.5,0.3783,
+2026-12-17,2026-12-17,4278049,Daniel Gafford,DAL,PHI,pts,12.5,0.4382,
+2026-12-17,2026-12-17,4278049,Daniel Gafford,DAL,PHI,reb,7.5,0.4195,
+2026-12-17,2026-12-17,4278049,Daniel Gafford,DAL,PHI,ast,2.5,0.3735,
+2026-12-17,2026-12-17,3138160,Caleb Martin,DAL,PHI,reb,4.5,0.366,
+2026-12-17,2026-12-17,3138160,Caleb Martin,DAL,PHI,ast,3.5,0.3067,
+2026-12-17,2026-12-17,3138160,Caleb Martin,DAL,PHI,3pm,1.5,0.3073,
+2026-12-17,2026-12-17,5211175,Zaccharie Risacher,DAL,PHI,pts,9.5,0.4204,
+2026-12-17,2026-12-17,5211175,Zaccharie Risacher,DAL,PHI,reb,4.5,0.4159,
+2026-12-17,2026-12-17,4873153,Morez Johnson Jr.,DAL,PHI,reb,5.5,0.3826,
+2026-12-17,2026-12-17,3112335,Nikola Jokic,DEN,ATL,pts,23.5,0.5427,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,3112335,Nikola Jokic,DEN,ATL,reb,10.5,0.5252,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,3112335,Nikola Jokic,DEN,ATL,ast,8.5,0.5905,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,3112335,Nikola Jokic,DEN,ATL,3pm,1.5,0.374,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,3936299,Jamal Murray,DEN,ATL,pts,25.5,0.4725,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,3936299,Jamal Murray,DEN,ATL,reb,3.5,0.599,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,3936299,Jamal Murray,DEN,ATL,ast,4.5,0.629,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,3936299,Jamal Murray,DEN,ATL,3pm,2.5,0.5384,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,4431767,Christian Braun,DEN,ATL,pts,13.5,0.4552,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,4431767,Christian Braun,DEN,ATL,reb,4.5,0.4793,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,4431767,Christian Braun,DEN,ATL,ast,2.5,0.4899,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,4431767,Christian Braun,DEN,ATL,3pm,1.5,0.4066,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,3138196,Cameron Johnson,DEN,ATL,pts,12.5,0.4432,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,3138196,Cameron Johnson,DEN,ATL,ast,2.5,0.4593,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,3138196,Cameron Johnson,DEN,ATL,3pm,2.5,0.3112,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,3978,DeMar DeRozan,DEN,ATL,pts,10.5,0.5757,"Kris Dunn,Rui Hachimura,Bryce Hopkins,Derrick Jones Jr."
+2026-12-17,2026-12-17,4869342,Dyson Daniels,ATL,DEN,pts,9.5,0.4627,Jalen Wilson
+2026-12-17,2026-12-17,4869342,Dyson Daniels,ATL,DEN,reb,9.5,0.3788,Jalen Wilson
+2026-12-17,2026-12-17,4869342,Dyson Daniels,ATL,DEN,ast,6.5,0.4137,Jalen Wilson
+2026-12-17,2026-12-17,4278039,Nickeil Alexander-Walker,ATL,DEN,pts,18.5,0.5463,Jalen Wilson
+2026-12-17,2026-12-17,4278039,Nickeil Alexander-Walker,ATL,DEN,ast,2.5,0.5289,Jalen Wilson
+2026-12-17,2026-12-17,4278039,Nickeil Alexander-Walker,ATL,DEN,3pm,2.5,0.5719,Jalen Wilson
+2026-12-17,2026-12-17,4431680,Onyeka Okongwu,ATL,DEN,pts,13.5,0.4962,Jalen Wilson
+2026-12-17,2026-12-17,4431680,Onyeka Okongwu,ATL,DEN,reb,7.5,0.4556,Jalen Wilson
+2026-12-17,2026-12-17,4431680,Onyeka Okongwu,ATL,DEN,ast,2.5,0.4441,Jalen Wilson
+2026-12-17,2026-12-17,4431680,Onyeka Okongwu,ATL,DEN,3pm,1.5,0.5393,Jalen Wilson
+2026-12-17,2026-12-17,5149077,Kingston Flemings,ATL,DEN,reb,3.5,0.3648,Jalen Wilson
+2026-12-17,2026-12-17,5149077,Kingston Flemings,ATL,DEN,ast,5.5,0.4465,Jalen Wilson
+2026-12-17,2026-12-17,4397183,Aaron Wiggins,ATL,DEN,pts,14.5,0.3901,Jalen Wilson
+2026-12-17,2026-12-17,4397183,Aaron Wiggins,ATL,DEN,reb,3.5,0.3354,Jalen Wilson
+2026-12-17,2026-12-17,4397183,Aaron Wiggins,ATL,DEN,ast,2.5,0.3516,Jalen Wilson
+2026-12-17,2026-12-17,4397183,Aaron Wiggins,ATL,DEN,3pm,2.5,0.4544,Jalen Wilson
+2026-12-17,2026-12-17,4397020,Luguentz Dort,ATL,DEN,pts,10.5,0.3752,Jalen Wilson
+2026-12-17,2026-12-17,4397020,Luguentz Dort,ATL,DEN,reb,3.5,0.3482,Jalen Wilson
+2026-12-17,2026-12-17,4397020,Luguentz Dort,ATL,DEN,3pm,1.5,0.473,Jalen Wilson
