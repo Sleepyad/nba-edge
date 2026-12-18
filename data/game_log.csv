@@ -37174,3 +37174,63 @@ player_id,player,pnorm,team,game_id,game_date,season,season_type,matchup,home,op
 4592691,Jake LaRavia,jake laravia,LAL,401910129,2026-12-16,2026-27,Regular Season,LAL @ MIN,0,MIN,W,28,6,4,4,0,2,3,6,0,0,1,0,1,3,11,1
 4592979,Zyon Pullin,zyon pullin,MIN,401910129,2026-12-16,2026-27,Regular Season,MIN vs. LAL,1,LAL,L,18,2,2,2,0,0,1,3,0,0,1,1,0,1,8,0
 5060631,Adou Thiero,adou thiero,LAL,401910129,2026-12-16,2026-27,Regular Season,LAL @ MIN,0,MIN,W,8,4,1,0,0,0,1,1,2,2,0,1,0,0,-2,0
+2530530,T.J. McConnell,tj mcconnell,IND,401910130,2026-12-17,2026-27,Regular Season,IND vs. POR,1,POR,L,16,6,1,3,0,0,3,6,0,1,2,0,1,0,-8,0
+3133603,Kelly Oubre Jr.,kelly oubre jr,IND,401910130,2026-12-17,2026-27,Regular Season,IND vs. POR,1,POR,L,24,9,3,0,0,6,4,11,1,4,2,0,1,4,-2,0
+3149673,Pascal Siakam,pascal siakam,IND,401910130,2026-12-17,2026-27,Regular Season,IND vs. POR,1,POR,L,36,18,1,3,1,6,7,16,3,4,0,1,2,3,-2,1
+4017837,Ivica Zubac,ivica zubac,IND,401910130,2026-12-17,2026-27,Regular Season,IND vs. POR,1,POR,L,28,16,10,2,0,0,7,12,2,2,1,0,1,2,-5,1
+4065731,Jay Huff,jay huff,IND,401910130,2026-12-17,2026-27,Regular Season,IND vs. POR,1,POR,L,10,0,1,1,0,3,0,3,0,0,0,1,0,0,0,0
+4066211,Robert Williams III,robert williams iii,POR,401910130,2026-12-17,2026-27,Regular Season,POR @ IND,0,IND,W,15,10,7,1,0,0,5,6,0,0,1,1,2,2,2,0
+4278355,Obi Toppin,obi toppin,IND,401910130,2026-12-17,2026-27,Regular Season,IND vs. POR,1,POR,L,21,9,1,2,3,8,3,9,0,0,0,0,2,2,-12,0
+4279888,Ja Morant,ja morant,POR,401910130,2026-12-17,2026-27,Regular Season,POR @ IND,0,IND,W,36,21,5,13,1,4,10,17,0,0,2,0,5,4,6,1
+4395712,Andrew Nembhard,andrew nembhard,IND,401910130,2026-12-17,2026-27,Regular Season,IND vs. POR,1,POR,L,37,10,5,9,2,6,2,8,4,4,1,0,2,0,-3,1
+4396909,Aaron Nesmith,aaron nesmith,IND,401910130,2026-12-17,2026-27,Regular Season,IND vs. POR,1,POR,L,33,22,2,1,3,4,7,11,5,6,1,0,1,3,-15,1
+4398207,Jalen Slawson,jalen slawson,IND,401910130,2026-12-17,2026-27,Regular Season,IND vs. POR,1,POR,L,27,8,9,4,1,2,3,6,1,2,2,1,0,2,5,0
+4431736,Toumani Camara,toumani camara,POR,401910130,2026-12-17,2026-27,Regular Season,POR @ IND,0,IND,W,37,18,6,0,6,10,6,10,0,0,0,0,2,2,7,1
+4431752,Kobe Brown,kobe brown,IND,401910130,2026-12-17,2026-27,Regular Season,IND vs. POR,1,POR,L,1,2,1,0,0,0,1,2,0,0,0,0,0,0,3,0
+4683021,Deni Avdija,deni avdija,POR,401910130,2026-12-17,2026-27,Regular Season,POR @ IND,0,IND,W,36,22,10,7,1,8,8,20,5,9,0,0,3,3,9,1
+4683678,Scoot Henderson,scoot henderson,POR,401910130,2026-12-17,2026-27,Regular Season,POR @ IND,0,IND,W,22,6,1,4,2,8,2,10,0,0,2,0,2,4,-3,0
+4703889,Jayson Kent,jayson kent,POR,401910130,2026-12-17,2026-27,Regular Season,POR @ IND,0,IND,W,34,14,4,1,4,10,4,10,2,2,0,0,2,3,-1,1
+4706557,Chris Youngblood,chris youngblood,POR,401910130,2026-12-17,2026-27,Regular Season,POR @ IND,0,IND,W,2,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0
+5081727,Sidy Cissoko,sidy cissoko,POR,401910130,2026-12-17,2026-27,Regular Season,POR @ IND,0,IND,W,27,8,4,0,2,4,2,4,2,2,0,0,0,2,4,0
+5105565,Donovan Clingan,donovan clingan,POR,401910130,2026-12-17,2026-27,Regular Season,POR @ IND,0,IND,W,30,9,9,3,0,1,3,7,3,4,1,5,2,3,13,1
+5105854,Braden Smith,braden smith,IND,401910130,2026-12-17,2026-27,Regular Season,IND vs. POR,1,POR,L,6,0,1,1,0,0,0,0,0,0,0,0,2,0,-4,1
+5106060,Jarace Walker,jarace walker,IND,401910130,2026-12-17,2026-27,Regular Season,IND vs. POR,1,POR,L,1,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0
+1966,LeBron James,lebron james,PHI,401910131,2026-12-17,2026-27,Regular Season,PHI vs. DAL,1,DAL,W,38,21,7,6,3,4,7,11,4,5,1,1,2,1,18,1
+2581018,Kentavious Caldwell-Pope,kentavious caldwell pope,PHI,401910131,2026-12-17,2026-27,Regular Season,PHI vs. DAL,1,DAL,W,16,0,1,2,0,2,0,3,0,0,1,0,0,0,-14,0
+3059318,Joel Embiid,joel embiid,PHI,401910131,2026-12-17,2026-27,Regular Season,PHI vs. DAL,1,DAL,W,31,30,3,1,1,5,11,19,7,8,3,0,3,5,19,1
+3138160,Caleb Martin,caleb martin,DAL,401910131,2026-12-17,2026-27,Regular Season,DAL @ PHI,0,PHI,L,24,2,3,3,0,2,1,5,0,0,1,0,1,3,-3,1
+3912848,Dean Wade,dean wade,PHI,401910131,2026-12-17,2026-27,Regular Season,PHI vs. DAL,1,DAL,W,23,3,5,4,1,1,1,1,0,0,1,0,1,1,16,0
+3917376,Jaylen Brown,jaylen brown,PHI,401910131,2026-12-17,2026-27,Regular Season,PHI vs. DAL,1,DAL,W,25,6,3,2,0,4,3,11,0,0,0,0,1,2,-23,1
+4278049,Daniel Gafford,daniel gafford,DAL,401910131,2026-12-17,2026-27,Regular Season,DAL @ PHI,0,PHI,L,27,18,8,0,0,0,8,9,2,2,0,0,1,3,-10,1
+4278594,Naji Marshall,naji marshall,DAL,401910131,2026-12-17,2026-27,Regular Season,DAL @ PHI,0,PHI,L,25,15,4,1,1,5,5,12,4,4,1,0,2,0,-7,0
+4351851,Anfernee Simons,anfernee simons,PHI,401910131,2026-12-17,2026-27,Regular Season,PHI vs. DAL,1,DAL,W,12,2,1,0,0,3,1,4,0,0,0,0,1,1,-12,0
+4431678,Tyrese Maxey,tyrese maxey,PHI,401910131,2026-12-17,2026-27,Regular Season,PHI vs. DAL,1,DAL,W,33,31,2,4,5,8,9,16,8,8,0,0,0,3,15,1
+4432107,Marcus Sasser,marcus sasser,DAL,401910131,2026-12-17,2026-27,Regular Season,DAL @ PHI,0,PHI,L,9,0,0,0,0,2,0,3,0,0,1,0,0,1,10,0
+4432582,Max Christie,max christie,DAL,401910131,2026-12-17,2026-27,Regular Season,DAL @ PHI,0,PHI,L,12,3,1,0,1,2,1,3,0,0,0,0,0,1,1,0
+4593125,Santi Aldama,santi aldama,DAL,401910131,2026-12-17,2026-27,Regular Season,DAL @ PHI,0,PHI,L,39,23,9,5,3,6,10,15,0,0,0,0,2,3,10,0
+4701208,Moussa Cisse,moussa cisse,DAL,401910131,2026-12-17,2026-27,Regular Season,DAL @ PHI,0,PHI,L,19,2,9,0,0,0,1,2,0,0,1,1,0,3,10,0
+4870562,Dominick Barlow,dominick barlow,PHI,401910131,2026-12-17,2026-27,Regular Season,PHI vs. DAL,1,DAL,W,18,2,4,0,0,1,1,3,0,0,0,2,0,1,-17,0
+4873153,Morez Johnson Jr.,morez johnson jr,DAL,401910131,2026-12-17,2026-27,Regular Season,DAL @ PHI,0,PHI,L,8,3,2,1,0,0,1,6,1,2,0,0,0,1,-9,1
+4896372,Walter Clayton Jr.,walter clayton jr,DAL,401910131,2026-12-17,2026-27,Regular Season,DAL @ PHI,0,PHI,L,15,11,1,4,3,7,4,8,0,0,0,0,2,2,12,0
+5041939,Cooper Flagg,cooper flagg,DAL,401910131,2026-12-17,2026-27,Regular Season,DAL @ PHI,0,PHI,L,39,19,13,13,1,4,7,20,4,4,1,2,10,3,-13,1
+5105637,Adem Bona,adem bona,PHI,401910131,2026-12-17,2026-27,Regular Season,PHI vs. DAL,1,DAL,W,4,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0
+5124612,VJ Edgecombe,vj edgecombe,PHI,401910131,2026-12-17,2026-27,Regular Season,PHI vs. DAL,1,DAL,W,40,16,5,4,3,6,6,13,1,2,4,0,0,2,9,1
+5211175,Zaccharie Risacher,zaccharie risacher,DAL,401910131,2026-12-17,2026-27,Regular Season,DAL @ PHI,0,PHI,L,22,12,3,1,2,4,4,8,2,2,0,1,0,1,-16,1
+3978,DeMar DeRozan,demar derozan,DEN,401910132,2026-12-17,2026-27,Regular Season,DEN vs. ATL,1,ATL,L,21,12,4,4,0,0,2,6,8,9,0,1,1,2,-6,0
+3112335,Nikola Jokic,nikola jokic,DEN,401910132,2026-12-17,2026-27,Regular Season,DEN vs. ATL,1,ATL,L,39,29,11,9,2,5,12,20,3,5,2,1,10,4,-3,1
+3138196,Cameron Johnson,cameron johnson,DEN,401910132,2026-12-17,2026-27,Regular Season,DEN vs. ATL,1,ATL,L,27,8,3,1,2,7,3,10,0,0,3,0,0,2,-1,1
+3146557,Jock Landale,jock landale,ATL,401910132,2026-12-17,2026-27,Regular Season,ATL @ DEN,0,DEN,W,19,4,5,1,0,3,2,5,0,2,2,0,0,0,0,0
+3936299,Jamal Murray,jamal murray,DEN,401910132,2026-12-17,2026-27,Regular Season,DEN vs. ATL,1,ATL,L,39,33,5,10,4,12,11,27,7,7,2,1,3,2,-7,1
+4277848,Marvin Bagley III,marvin bagley iii,DEN,401910132,2026-12-17,2026-27,Regular Season,DEN vs. ATL,1,ATL,L,20,6,5,0,0,1,3,4,0,0,0,0,0,3,2,0
+4278039,Nickeil Alexander-Walker,nickeil alexander walker,ATL,401910132,2026-12-17,2026-27,Regular Season,ATL @ DEN,0,DEN,W,33,32,4,4,5,12,10,23,7,7,0,1,3,2,0,1
+4280151,Corey Kispert,corey kispert,ATL,401910132,2026-12-17,2026-27,Regular Season,ATL @ DEN,0,DEN,W,25,16,4,2,2,7,5,12,4,4,0,0,0,1,4,0
+4397020,Luguentz Dort,luguentz dort,ATL,401910132,2026-12-17,2026-27,Regular Season,ATL @ DEN,0,DEN,W,33,11,5,4,0,6,3,10,5,6,2,0,2,2,19,1
+4397183,Aaron Wiggins,aaron wiggins,ATL,401910132,2026-12-17,2026-27,Regular Season,ATL @ DEN,0,DEN,W,11,2,0,1,0,1,0,3,2,2,1,0,2,2,-12,0
+4431680,Onyeka Okongwu,onyeka okongwu,ATL,401910132,2026-12-17,2026-27,Regular Season,ATL @ DEN,0,DEN,W,29,17,8,2,3,8,7,17,0,0,2,3,1,4,7,1
+4431767,Christian Braun,christian braun,DEN,401910132,2026-12-17,2026-27,Regular Season,DEN vs. ATL,1,ATL,L,33,6,3,3,0,1,3,6,0,0,1,0,2,0,-4,1
+4432181,Julian Strawther,julian strawther,DEN,401910132,2026-12-17,2026-27,Regular Season,DEN vs. ATL,1,ATL,L,22,10,1,2,2,5,4,8,0,0,1,0,2,5,-4,0
+4433629,Ryan Nembhard,ryan nembhard,DEN,401910132,2026-12-17,2026-27,Regular Season,DEN vs. ATL,1,ATL,L,9,0,2,2,0,2,0,2,0,0,0,0,0,4,0,0
+4698719,Trevon Brazile,trevon brazile,DEN,401910132,2026-12-17,2026-27,Regular Season,DEN vs. ATL,1,ATL,L,30,11,9,0,1,3,5,7,0,0,0,2,0,3,-12,1
+4869342,Dyson Daniels,dyson daniels,ATL,401910132,2026-12-17,2026-27,Regular Season,ATL @ DEN,0,DEN,W,35,12,11,8,0,2,5,9,2,2,5,0,0,3,15,1
+5106262,Zuby Ejiofor,zuby ejiofor,ATL,401910132,2026-12-17,2026-27,Regular Season,ATL @ DEN,0,DEN,W,20,9,8,1,2,3,3,6,1,4,0,3,0,1,4,0
+5149077,Kingston Flemings,kingston flemings,ATL,401910132,2026-12-17,2026-27,Regular Season,ATL @ DEN,0,DEN,W,35,19,6,3,2,5,8,13,1,1,2,0,6,5,-2,1
