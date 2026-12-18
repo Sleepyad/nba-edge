@@ -68,7 +68,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 52 | 2026-12-14 | Landry Shamet reb UNDER (proxy) | 3.5 | -110 | 79% | loss (5 reb) | 1.00 (ladder dead from 1.91, restart #16 at day 53) |
 | 53 | 2026-12-15 | Jarrett Allen ast UNDER (proxy) | 2.5 | -110 | 76% | win (2 ast) | 1.91 (1.00 x 1.909) |
 | 54 | 2026-12-16 | Bones Hyland 3pm UNDER (proxy) | 4.5 | -110 | 79% | void (did not play) | 1.91 (stake returned, restart #16 holds) |
-| 55 | 2026-12-17 | Kyrie Irving reb UNDER (proxy) | 4.5 | -110 | 70% | pending | 1.91 (restart #16) |
+| 55 | 2026-12-17 | Kyrie Irving reb UNDER (proxy) | 4.5 | -110 | 70% | void (did not play) | 1.91 (stake returned, restart #16 holds) |
+| 56 | 2026-12-18 | Bennett Stirtz ast UNDER (proxy) | 2.5 | -110 | 79% | pending | 1.91 (restart #16) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -269,6 +270,14 @@ Reviewer shadow d54 graded: ladder and R1 (Hyland) void, R2 (Melton) also void, 
 Day 55 note (proxy): 3 game slate, all unstarted at the 3:15 PM ET check. ATL, DEN, IND, PHI and POR carry flux flags, so only DAL players reach the band. Kyrie Irving reb u4.5 (LADDER-d55): DAL vs PHI, spread 7.5, last-10 reb 6 6 6 1 5 2 5 4 4 2, model 70.1% (v2, 10:14 UTC fair_lines snapshot), the highest pick in the band. Risk: DAL played Dec 16, so this is the second night of a back-to-back (rest DNP risk), and he went over 4.5 in 6 of the last 10. Others: Caleb Martin ast u3.5 and 3pm u1.5 (69.3%). Run note: ESPN still blocked, no current injury report found. Picks won / picks made stays 28 / 44 until graded.
 
 Reviewer shadow d55 (not live): R1 picks Irving (rest 1 day), R2 picks Irving (minutes sd 5.1 vs Martin 7.5). All three agree.
+
+Day 55 result: Irving did not play in DAL at PHI (111 to 108 PHI, absent from the box score while 10 Mavericks played; second night of a back-to-back), so the pick is a void: stake returned, nothing counts. Third void in the last six picks (days 48, 54 and 55) while ESPN's live injury report is blocked from this routine. Restart #16 balance stays 1.91 (19.09 dollars at a 10 dollar start). Picks won / picks made = 28 / 44 after day 55 (day 6, day 22, day 36, day 38, day 40, day 48, day 54 and day 55 void, day 11, day 34 and day 47 pass). Under the Dec 7 rule (days 46 to 55): 4 / 6 graded, plus three voids. Best balance reached: 25.33.
+
+Reviewer shadow d55 graded: all three had Irving, all void. Shadow totals since Dec 14: ladder 1 / 2 with 2 voids, R1 0 / 1 with 1 pass and 2 voids, R2 1 / 2 with 2 voids.
+
+Day 56 note (proxy): 14 flux flagged teams on the slate. Bennett Stirtz ast u2.5 (LADDER-d56): OKC vs CHA, spread 4.5, no OKC flux flag (CHA is flagged), Jalen Williams, Sorber, Wallace, Holmgren out, Stirtz played Dec 16 (2 days rest, not a back-to-back) and is not on the ESPN injury page we can read, last-10 ast 5 3 2 0 3 1 0 1 1 4, model 79.0% (v2, 11:46 UTC fair_lines snapshot), the highest pick in the band. Risk: 3 or more in 4 of the last 10. Next in line: Coulibaly 3pm u1.5 (77.3%), Kyshawn George ast u4.5 (77.0%), Lyles 3pm u2.5 (76.3%). Run note: ESPN still blocked from this routine. Picks won / picks made stays 28 / 44 until graded.
+
+Reviewer shadow d56 (not live): R1 picks Stirtz (rest 2), same as the ladder. R2 picks Coulibaly 3pm u1.5 (minutes sd 4.1 vs Stirtz 5.7).
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
