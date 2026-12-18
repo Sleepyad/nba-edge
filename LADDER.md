@@ -277,6 +277,8 @@ Reviewer shadow d55 graded: all three had Irving, all void. Shadow totals since 
 
 Day 56 note (proxy): 14 flux flagged teams on the slate. Bennett Stirtz ast u2.5 (LADDER-d56): OKC vs CHA, spread 4.5, no OKC flux flag (CHA is flagged), Jalen Williams, Sorber, Wallace, Holmgren out, Stirtz played Dec 16 (2 days rest, not a back-to-back) and is not on the ESPN injury page we can read, last-10 ast 5 3 2 0 3 1 0 1 1 4, model 79.0% (v2, 11:46 UTC fair_lines snapshot), the highest pick in the band. Risk: 3 or more in 4 of the last 10. Next in line: Coulibaly 3pm u1.5 (77.3%), Kyshawn George ast u4.5 (77.0%), Lyles 3pm u2.5 (76.3%). Run note: ESPN still blocked from this routine. Picks won / picks made stays 28 / 44 until graded.
 
+Day 56 injury check (live ESPN report via the project chat, 20:15 UTC): Stirtz not listed. New: Caruso ruled out tonight (he played only 8 min on Dec 16), on top of Jalen Williams, Wallace, Holmgren and Sorber; CHA without Coby White and Knueppel. Repriced with Caruso out: still 79.1% (no measurable Caruso split for Stirtz), so the pick stands, but extra guard minutes are a real risk for the under (his last game, the one Caruso left early, was 5 assists).
+
 Reviewer shadow d56 (not live): R1 picks Stirtz (rest 2), same as the ladder. R2 picks Coulibaly 3pm u1.5 (minutes sd 4.1 vs Stirtz 5.7).
 
 ## Extension (instruction from AD, 2026-11-02)
