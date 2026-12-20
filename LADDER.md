@@ -70,7 +70,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 54 | 2026-12-16 | Bones Hyland 3pm UNDER (proxy) | 4.5 | -110 | 79% | void (did not play) | 1.91 (stake returned, restart #16 holds) |
 | 55 | 2026-12-17 | Kyrie Irving reb UNDER (proxy) | 4.5 | -110 | 70% | void (did not play) | 1.91 (stake returned, restart #16 holds) |
 | 56 | 2026-12-18 | Bennett Stirtz ast UNDER (proxy) | 2.5 | -110 | 79% | win (0 ast) | 3.64 (1.91 x 1.909) |
-| 57 | 2026-12-19 | Jake LaRavia 3pm UNDER (proxy) | 1.5 | -110 | 71% | pending | 3.64 (restart #16) |
+| 57 | 2026-12-19 | Jake LaRavia 3pm UNDER (proxy) | 1.5 | -110 | 71% | loss (2 3pm) | 1.00 (ladder dead from 3.64, restart #17 at day 58) |
+| 58 | 2026-12-20 | Kyshawn George reb UNDER (proxy) | 5.5 | -110 | 79% | pending | 1.00 (restart #17) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -289,6 +290,14 @@ Reviewer shadow d56 graded: ladder and R1 (Stirtz) win, R2 (Coulibaly 3pm u1.5, 
 Day 57 note (proxy): 4 game slate (CHA-POR, ATL-ORL, DAL-CHI, DEN-LAL), all unstarted at the 3:15 PM ET check. ATL, CHI, DEN, ORL and POR carry flux flags, and no candidate tops 72% today. Jake LaRavia 3pm u1.5 (LADDER-d57): LAL at DEN, total 231.5, no LAL flux flag, LaRavia played 34 min on Dec 18, last-10 3pm 1 2 1 1 0 2 0 2 0 2, model 71.1% (v2, latest fair_lines snapshot). Risk: second night of a back-to-back, and 2 threes in 4 of the last 10. Skipped: Coby White 3pm u3.5 (71.5%, highest, but ruled out on Dec 18 per the live ESPN report and no game since Dec 16, void risk). Next in line: Diabate ast u2.5 (70.7%, also a back-to-back), Caleb Martin 3pm u1.5 (70.5%). Run note: ESPN still blocked from this thread. Picks won / picks made stays 29 / 45 until graded.
 
 Reviewer shadow d57 (not live): R1 (skip 3+ days since last game) also drops White (rest 3) and picks LaRavia, same as the ladder. R2 (top 2, steadier minutes) would compare White and LaRavia; with White out it takes LaRavia (the next pair, LaRavia 5.6 vs Diabate 6.0, gives LaRavia too).
+
+Day 57 result: LaRavia made 2 threes vs an under 1.5 line, loss (LAL beat DEN 114 to 106). Restart #16 dies at 3.64 after two wins. Balance back to 1.00 (10 dollars), restart #17 begins with day 58. Picks won / picks made = 29 / 46 after day 57 (day 6, day 22, day 36, day 38, day 40, day 48, day 54 and day 55 void, day 11, day 34 and day 47 pass). Under the Dec 7 rule (days 46 to 57): 5 / 8 graded, plus three voids. Best balance reached: 25.33.
+
+Reviewer shadow d57 graded: all three had LaRavia, all loss. Shadow totals since Dec 14: ladder 2 / 4 with 2 voids, R1 1 / 3 with 1 pass and 2 voids, R2 2 / 4 with 2 voids.
+
+Day 58 note (proxy): 10 game slate, all unstarted at the 3:15 PM ET check. Kyshawn George reb u5.5 (LADDER-d58): WSH at BKN, spread 3.5, total 223.5, no WSH flux flag (BKN is flagged), George played Dec 18 (2 days rest), last-10 reb 9 5 4 6 3 8 7 9 2 6, model 79.0% (v2, 07:24 UTC fair_lines snapshot), the highest pick in the band. Risk: over 5.5 in 5 of the last 10, and the same line lost on day 50 (7 reb). Skipped: Melton ast u4.5 (77.5%, no game since Dec 14, void risk), Kobe Brown (no game since Nov 23), MIA-SAC (13.5) and NO-SA (10.5) spreads, 11 flux flagged teams. Next in line: Oubre 3pm u2.5 (77.0%), Zubac reb u12.5 (75.9%), Coward reb u7.5 (75.5%). Run note: ESPN still blocked from this thread. Picks won / picks made stays 29 / 46 until graded.
+
+Reviewer shadow d58 (not live): R1 (skip 3+ days since last game) picks George, same as the ladder (it also drops Melton, Oubre and Zubac). R2 (top 2, steadier minutes) picks Melton ast u4.5 (minutes sd 2.9 vs George 3.1), the void-risk pick the ladder skipped; graded as is.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
