@@ -72,7 +72,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 56 | 2026-12-18 | Bennett Stirtz ast UNDER (proxy) | 2.5 | -110 | 79% | win (0 ast) | 3.64 (1.91 x 1.909) |
 | 57 | 2026-12-19 | Jake LaRavia 3pm UNDER (proxy) | 1.5 | -110 | 71% | loss (2 3pm) | 1.00 (ladder dead from 3.64, restart #17 at day 58) |
 | 58 | 2026-12-20 | Kyshawn George reb UNDER (proxy) | 5.5 | -110 | 79% | win (3 reb) | 1.91 (1.00 x 1.909) |
-| 59 | 2026-12-21 | Bones Hyland reb UNDER (proxy) | 3.5 | -110 | 76% | pending | 1.91 (restart #17) |
+| 59 | 2026-12-21 | Bones Hyland reb UNDER (proxy) | 3.5 | -110 | 76% | void (did not play) | 1.91 (stake returned, restart #17 holds) |
+| 60 | 2026-12-22 | Kyshawn George reb UNDER (proxy) | 5.5 | -110 | 78% | pending | 1.91 (restart #17) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -307,6 +308,14 @@ Reviewer shadow d58 graded: ladder and R1 (George) win, R2 (Melton) void, he did
 Day 59 note (proxy): 10 game slate, all unstarted at the 3:15 PM ET check. Bones Hyland reb u3.5 (LADDER-d59): MIN vs PHX, spread 8.5 to 9.5 (under the 10 point line), total 223.5, no MIN flux flag (PHX is flagged), Hyland played Dec 18 (19 min) after missing Dec 16 (the day 54 void), last-10 reb 1 4 4 5 2 5 3 5 8 0, model 76.1% (v2, 10:58 UTC fair_lines snapshot), the highest pick in the band. Risk: he missed a game last week (void risk) and went over 3.5 in 5 of the last 10. Skipped: ORL-SAC (11.5), SA-MIL (14.5), LAL-IND (10.5) spreads, 11 flux flagged teams. Next in line: Kuminga 3pm u2.5 (74.5%), Bridges ast u4.5 (73.9%), Miller 3pm o1.5 (70.7%). Run note: ESPN still blocked from this thread. Picks won / picks made stays 30 / 47 until graded.
 
 Reviewer shadow d59 (not live): R1 (skip 3+ days since last game) drops Hyland, Kuminga and Bridges (MIN and NY last played Dec 18) and picks Brandon Miller 3pm o1.5 (70.7%). R2 (of the top 2 players, steadier minutes) picks Kuminga 3pm u2.5 (minutes sd 3.6 vs Hyland 4.6).
+
+Day 59 result: Hyland did not play in MIN vs PHX (119 to 113 PHX, absent from the box score while 20 players logged minutes), so the pick is a void: stake returned, nothing counts. Fourth void since Dec 10 (days 48, 54, 55, 59), all players with no current injury status visible to this thread. Restart #17 balance stays 1.91 (19.09 dollars at a 10 dollar start). Picks won / picks made = 30 / 47 after day 59 (day 6, day 22, day 36, day 38, day 40, day 48, day 54, day 55 and day 59 void, day 11, day 34 and day 47 pass). Under the Dec 7 rule (days 46 to 59): 6 / 9 graded, plus four voids. Best balance reached: 25.33.
+
+Reviewer shadow d59 graded: ladder (Hyland) void; R1 (Brandon Miller 3pm o1.5, 2 threes) win; R2 (Kuminga 3pm u2.5, 0 threes) win. Shadow totals since Dec 14: ladder 3 / 5 with 3 voids, R1 3 / 5 with 1 pass and 2 voids, R2 3 / 5 with 3 voids. R1 is the only one that has dodged a void so far (it dropped Hyland for his layoff).
+
+Day 60 note (proxy): 3 game slate (WSH-TOR, OKC-DET, GS-DAL), all unstarted at the 3:15 PM ET check. Only DET carries a flux flag. Kyshawn George reb u5.5 (LADDER-d60): WSH vs TOR, spread 1.5, total 221.5, George played Dec 20 (2 days rest, won this line on day 58 with 3 reb), last-10 reb 5 4 6 3 8 7 9 2 6 3, model 78.1% (v2, 11:10 UTC fair_lines snapshot), the highest pick in the band. Risk: over 5.5 in 4 of the last 10. Next in line: George ast u4.5 (77.7%), Mara reb u10.5 (74.0%). Skipped: Anthony Gill (no game since Nov 15). Run note: ESPN still blocked from this thread. Picks won / picks made stays 30 / 47 until graded.
+
+Reviewer shadow d60 (not live): R1 and R2 both pick George reb u5.5. All three agree.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
