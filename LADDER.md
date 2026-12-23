@@ -73,7 +73,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 57 | 2026-12-19 | Jake LaRavia 3pm UNDER (proxy) | 1.5 | -110 | 71% | loss (2 3pm) | 1.00 (ladder dead from 3.64, restart #17 at day 58) |
 | 58 | 2026-12-20 | Kyshawn George reb UNDER (proxy) | 5.5 | -110 | 79% | win (3 reb) | 1.91 (1.00 x 1.909) |
 | 59 | 2026-12-21 | Bones Hyland reb UNDER (proxy) | 3.5 | -110 | 76% | void (did not play) | 1.91 (stake returned, restart #17 holds) |
-| 60 | 2026-12-22 | Kyshawn George reb UNDER (proxy) | 5.5 | -110 | 78% | pending | 1.91 (restart #17) |
+| 60 | 2026-12-22 | Kyshawn George reb UNDER (proxy) | 5.5 | -110 | 78% | win (5 reb) | 3.64 (1.91 x 1.909) |
+| 61 | 2026-12-23 | Kris Murray reb UNDER (proxy) | 5.5 | -110 | 79% | pending | 3.64 (restart #17) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -316,6 +317,14 @@ Reviewer shadow d59 graded: ladder (Hyland) void; R1 (Brandon Miller 3pm o1.5, 2
 Day 60 note (proxy): 3 game slate (WSH-TOR, OKC-DET, GS-DAL), all unstarted at the 3:15 PM ET check. Only DET carries a flux flag. Kyshawn George reb u5.5 (LADDER-d60): WSH vs TOR, spread 1.5, total 221.5, George played Dec 20 (2 days rest, won this line on day 58 with 3 reb), last-10 reb 5 4 6 3 8 7 9 2 6 3, model 78.1% (v2, 11:10 UTC fair_lines snapshot), the highest pick in the band. Risk: over 5.5 in 4 of the last 10. Next in line: George ast u4.5 (77.7%), Mara reb u10.5 (74.0%). Skipped: Anthony Gill (no game since Nov 15). Run note: ESPN still blocked from this thread. Picks won / picks made stays 30 / 47 until graded.
 
 Reviewer shadow d60 (not live): R1 and R2 both pick George reb u5.5. All three agree.
+
+Day 60 result: Kyshawn George had 5 reb vs an under 5.5 line, win (WSH beat TOR 109 to 102). Restart #17 is 2 for 2 (days 58 and 60, with day 59 void), balance 3.64 (36.4 dollars at a 10 dollar start). Picks won / picks made = 31 / 48 after day 60 (day 6, day 22, day 36, day 38, day 40, day 48, day 54, day 55 and day 59 void, day 11, day 34 and day 47 pass). Under the Dec 7 rule (days 46 to 60): 7 / 10 graded, plus four voids. Best balance reached: 25.33.
+
+Reviewer shadow d60 graded: all three had George, all win. Shadow totals since Dec 14: ladder 4 / 6 with 3 voids, R1 4 / 6 with 1 pass and 2 voids, R2 4 / 6 with 3 voids.
+
+Day 61 note (proxy): 15 game slate, all unstarted at the 3:15 PM ET check. 15 teams carry flux flags. Kris Murray reb u5.5 (LADDER-d61): MEM vs TOR, spread 7.5, total 217.5, no flux flag on either side, Murray played Dec 21 (2 days rest), last-10 reb 7 7 7 1 9 5 6 2 6 7, model 78.6% (v2, 08:04 UTC fair_lines snapshot), the highest pick in the band. Risk: over 5.5 in 7 of the last 10; the model leans on the longer sample and the calibration. Skipped: Kobe Brown (no game since Nov 23), BKN-SA (11.5) and MIL-MIN (10.5) spreads. Next in line: Wells reb u3.5 (78.1%), Coward reb u7.5 (77.2%), Siakam 3pm u2.5 (77.1%). Run note: ESPN still blocked from this thread. Picks won / picks made stays 31 / 48 until graded.
+
+Reviewer shadow d61 (not live): R1 and R2 both pick Murray (R2: minutes sd 2.8 vs Wells 4.3). All three agree.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
