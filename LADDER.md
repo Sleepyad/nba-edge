@@ -74,7 +74,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 58 | 2026-12-20 | Kyshawn George reb UNDER (proxy) | 5.5 | -110 | 79% | win (3 reb) | 1.91 (1.00 x 1.909) |
 | 59 | 2026-12-21 | Bones Hyland reb UNDER (proxy) | 3.5 | -110 | 76% | void (did not play) | 1.91 (stake returned, restart #17 holds) |
 | 60 | 2026-12-22 | Kyshawn George reb UNDER (proxy) | 5.5 | -110 | 78% | win (5 reb) | 3.64 (1.91 x 1.909) |
-| 61 | 2026-12-23 | Kris Murray reb UNDER (proxy) | 5.5 | -110 | 79% | pending | 3.64 (restart #17) |
+| 61 | 2026-12-23 | Kris Murray reb UNDER (proxy) | 5.5 | -110 | 79% | win (1 reb) | 6.95 (3.64 x 1.909) |
+| 62 | 2026-12-24 | no pick (no NBA games today) | - | - | - | pass | 6.95 |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -325,6 +326,12 @@ Reviewer shadow d60 graded: all three had George, all win. Shadow totals since D
 Day 61 note (proxy): 15 game slate, all unstarted at the 3:15 PM ET check. 15 teams carry flux flags. Kris Murray reb u5.5 (LADDER-d61): MEM vs TOR, spread 7.5, total 217.5, no flux flag on either side, Murray played Dec 21 (2 days rest), last-10 reb 7 7 7 1 9 5 6 2 6 7, model 78.6% (v2, 08:04 UTC fair_lines snapshot), the highest pick in the band. Risk: over 5.5 in 7 of the last 10; the model leans on the longer sample and the calibration. Skipped: Kobe Brown (no game since Nov 23), BKN-SA (11.5) and MIL-MIN (10.5) spreads. Next in line: Wells reb u3.5 (78.1%), Coward reb u7.5 (77.2%), Siakam 3pm u2.5 (77.1%). Run note: ESPN still blocked from this thread. Picks won / picks made stays 31 / 48 until graded.
 
 Reviewer shadow d61 (not live): R1 and R2 both pick Murray (R2: minutes sd 2.8 vs Wells 4.3). All three agree.
+
+Day 61 result: Kris Murray had 1 reb vs an under 5.5 line, win (MEM beat TOR 141 to 104). Restart #17 is 3 for 3 (days 58, 60 and 61, with day 59 void), balance 6.95 (69.5 dollars at a 10 dollar start). Picks won / picks made = 32 / 49 after day 61 (day 6, day 22, day 36, day 38, day 40, day 48, day 54, day 55 and day 59 void, day 11, day 34 and day 47 pass). Under the Dec 7 rule (days 46 to 61): 8 / 11 graded, plus four voids. Best balance reached: 25.33.
+
+Reviewer shadow d61 graded: all three had Murray, all win. Shadow totals since Dec 14: ladder 5 / 7 with 3 voids, R1 5 / 7 with 1 pass and 2 voids, R2 5 / 7 with 3 voids.
+
+Day 62 note: no NBA games on 2026-12-24 (Christmas Eve; no game lines or model snapshot for the date). Pass day, ladder holds at 6.95. Day 61 had a pick, so the two-in-a-row stop rule is not triggered; Christmas Day has games. Picks won / picks made stays 32 / 49.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
