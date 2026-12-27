@@ -77,7 +77,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 61 | 2026-12-23 | Kris Murray reb UNDER (proxy) | 5.5 | -110 | 79% | win (1 reb) | 6.95 (3.64 x 1.909) |
 | 62 | 2026-12-24 | no pick (no NBA games today) | - | - | - | pass | 6.95 |
 | 63 | 2026-12-25 | Jake LaRavia 3pm UNDER (proxy) | 1.5 | -110 | 74% | win (1 3pm) | 13.27 (6.95 x 1.909) |
-| 64 | 2026-12-26 | Kyshawn George reb UNDER (proxy) | 5.5 | -110 | 79% | pending | 13.27 (restart #17) |
+| 64 | 2026-12-26 | Kyshawn George reb UNDER (proxy) | 5.5 | -110 | 79% | void (did not play) | 13.27 (stake returned, restart #17 holds) |
+| 65 | 2026-12-27 | Cedric Coward 3pm UNDER (proxy) | 3.5 | -110 | 79% | pending | 13.27 (restart #17) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -346,6 +347,14 @@ Reviewer shadow d63 graded: all three had LaRavia, all win. Shadow totals since 
 Day 64 note (proxy): 8 game slate, all unstarted at the 3:15 PM ET check. Kyshawn George reb u5.5 (LADDER-d64): WSH vs POR, spread 5.5, total 223.5, no WSH flux flag (POR is flagged), George last played Dec 23 (Christmas break), last-10 reb 6 3 8 7 9 2 6 3 5 2, model 79.1% (v2, 07:59 UTC fair_lines snapshot), the highest pick in the band. Risk: over 5.5 in 4 of the last 10; this line lost on day 50 and won on days 58 and 60. Skipped: Kobe Brown (no game since Nov 23), 7 flux flagged teams. Next in line: Oubre 3pm u2.5 (78.8%), Kris Murray reb u5.5 (78.7%), Coward reb u7.5 (78.4%). Run note: ESPN still blocked from this thread. Picks won / picks made stays 33 / 50 until graded.
 
 Reviewer shadow d64 (not live): R1 (skip 3+ days since last game) has NO pick: no team playing today played on Christmas, so every candidate has 3+ days of rest after the break. This is a weakness of R1 around holidays and the All-Star break. R2 (of the top 2 players, steadier minutes) picks George (minutes sd 2.8 vs Oubre 3.2), same as the ladder.
+
+Day 64 result: Kyshawn George did not play in WSH vs POR (123 to 113 WSH, absent from the box score while 21 players logged minutes), so the pick is a void: stake returned, nothing counts. Fifth void since Dec 10 (days 48, 54, 55, 59, 64). Restart #17 balance stays 13.27 (132.7 dollars at a 10 dollar start). Picks won / picks made = 33 / 50 after day 64 (day 6, day 22, day 36, day 38, day 40, day 48, day 54, day 55, day 59 and day 64 void, day 11, day 34, day 47 and day 62 pass). Under the Dec 7 rule (days 46 to 64): 9 / 12 graded, plus five voids. Best balance reached: 25.33.
+
+Reviewer shadow d64 graded: ladder and R2 (George) void, R1 had passed. Shadow totals since Dec 14: ladder 6 / 8 with 4 voids, R1 6 / 8 with 2 passes and 2 voids, R2 6 / 8 with 4 voids.
+
+Day 65 note (proxy): 12 game slate, all unstarted at the 3:15 PM ET check. Cedric Coward 3pm u3.5 (LADDER-d65): MEM at LAL, spread 2.5, total 221.5, no flux flag on either side, Coward played Dec 26, last-10 3pm 1 3 6 4 2 1 7 4 5 2, model 78.9% (v2, 13:45 UTC fair_lines snapshot). Risk: 4 or more in 5 of the last 10, and second night of a back-to-back. Skipped: Nesmith 3pm u3.5 (79.5%, highest, but IND-DEN spread 9.5 at the blowout edge, the same call as days 48 and 50), Siakam 3pm u2.5 (78.4%, same game), Kobe Brown (no game since Nov 23), HOU-OKC (13.5), CLE-WSH and NY-BKN (11.5) spreads, 8 flux flagged teams. Run note: ESPN still blocked from this thread. Picks won / picks made stays 33 / 50 until graded.
+
+Reviewer shadow d65 (not live): R1 and R2 follow the backtest's fixed spread rule (skip only 10+), so both pick Nesmith 3pm u3.5 (R1: rest 1; R2: minutes sd 3.5 vs Coward 4.1). The ladder differs today.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
