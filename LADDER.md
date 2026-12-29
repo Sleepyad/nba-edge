@@ -79,7 +79,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 63 | 2026-12-25 | Jake LaRavia 3pm UNDER (proxy) | 1.5 | -110 | 74% | win (1 3pm) | 13.27 (6.95 x 1.909) |
 | 64 | 2026-12-26 | Kyshawn George reb UNDER (proxy) | 5.5 | -110 | 79% | void (did not play) | 13.27 (stake returned, restart #17 holds) |
 | 65 | 2026-12-27 | Cedric Coward 3pm UNDER (proxy) | 3.5 | -110 | 79% | win (2 3pm) | 25.33 (13.27 x 1.909) |
-| 66 | 2026-12-28 | Trey Lyles reb UNDER (proxy) | 6.5 | -110 | 70% | pending | 25.33 (restart #17) |
+| 66 | 2026-12-28 | Trey Lyles reb UNDER (proxy) | 6.5 | -110 | 70% | win (4 reb) | 48.36 (25.33 x 1.909) |
+| 67 | 2026-12-29 | Cedric Coward pts UNDER (proxy) | 22.5 | -110 | 79% | pending | 48.36 (restart #17) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -364,6 +365,14 @@ Reviewer shadow d65 graded: ladder (Coward) win; R1 and R2 (Nesmith) void, he di
 Day 66 note (proxy): 4 game slate (TOR-NO, BOS-CLE, PHX-GS, DEN-MIN), all unstarted at the 3:15 PM ET check. BOS-CLE (10.5) out on spread, BOS, DEN, NO and PHX flux flagged. Nothing above 71% today. Trey Lyles reb u6.5 (LADDER-d66): MIN at DEN, spread 4.5, total 229.5, no MIN flux flag, Lyles played Dec 27, last-10 reb 10 7 6 4 7 4 5 3 6 11, model 70.4% (v2, 08:30 UTC fair_lines snapshot), the highest pick in the band. Risk: second night of a back-to-back, over 6.5 in 4 of the last 10. Skipped: Battle reb u4.5 (70.4%, tied, but no game since Dec 22, void risk). Next in line: Barrett pts o17.5 (68.1%). Run note: ESPN still blocked from this thread. Picks won / picks made stays 34 / 51 until graded.
 
 Reviewer shadow d66 (not live): R1 picks Lyles (rest 1). R2 (of the top 2 players, steadier minutes) picks Battle reb u4.5 (minutes sd 3.9 vs Lyles 5.4), the layoff pick the ladder skipped.
+
+Day 66 result: Lyles had 4 reb vs an under 6.5 line, win (MIN beat DEN 113 to 101). Restart #17 is 6 for 6 (days 58, 60, 61, 63, 65 and 66, with days 59 and 64 void and day 62 pass), balance 48.36 (483.6 dollars at a 10 dollar start), a NEW BEST BALANCE (old best 25.33). Picks won / picks made = 35 / 52 after day 66 (day 6, day 22, day 36, day 38, day 40, day 48, day 54, day 55, day 59 and day 64 void, day 11, day 34, day 47 and day 62 pass). Under the Dec 7 rule (days 46 to 66): 11 / 14 graded, plus five voids. Best balance reached: 48.36.
+
+Reviewer shadow d66 graded: ladder and R1 (Lyles) win; R2 (Battle reb u4.5, 5 reb) loss. Shadow totals since Dec 14: ladder 8 / 10 with 4 voids, R1 7 / 9 with 2 passes and 3 voids, R2 6 / 9 with 5 voids.
+
+Day 67 note (proxy): 9 game slate, all unstarted at the 3:15 PM ET check. Cedric Coward pts u22.5 (LADDER-d67): MEM vs SA, spread 4.5, total 217.5, no MEM flux flag (SA is flagged), Coward played Dec 27 (33 min), last-10 pts 17 25 44 27 11 31 18 24 15 16, model 78.8% (v2, 07:50 UTC fair_lines snapshot). Risk: over 22.5 in 5 of the last 10 (a 44 in there). Skipped: Siakam 3pm u2.5 (80.0%, highest, but he missed IND's Dec 27 game, void risk), OKC-MIL (12.5) spread, 7 flux flagged teams. Next in line: LaVine reb u4.5 (77.2%), Wells reb u3.5 (76.0%). Run note: ESPN still blocked from this thread. Picks won / picks made stays 35 / 52 until graded.
+
+Reviewer shadow d67 (not live): R1 drops Siakam (rest 3) and picks Coward. R2 (of the top 2 players, steadier minutes) picks Coward (minutes sd 4.0 vs Siakam 4.8). All three agree.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
