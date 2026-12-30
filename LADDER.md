@@ -384,3 +384,13 @@ AD asked for the highest hit rate and left the call to Claude. Based on lab expe
 - Dropped: "normal and hit-rate outputs must agree" (it lowered the hit rate in the backtest).
 - Kept: no flux teams, no 10+ point spreads, check injuries, and skip players listed day-to-day when a similar pick exists (four of the five voids, days 22, 36, 38 and 40, were players listed day-to-day).
 - Honest caveat: a real book would price an 80% prop far shorter than -110, so the paper balance now grows faster than real betting could. The hit rate (picks won / picks made) stays the number that matters.
+
+## Rule change (Dec 30, 2026, from day 68): real book lines and odds
+AD asked for the ladder to use real books. From day 68 on:
+- Every pick is a real DraftKings line at its real odds, read from ESPN's odds feed with `python3 paper.py --db PATH book`. No more proxy lines and no more flat -110. If AD sends a bet365 line for the pick, that one takes priority.
+- The balance moves by the real odds logged with the pick. Days 1 to 67 stay as they were logged (proxy lines, -110).
+- If no props are posted yet at the run, check again before the first tip. If there is still nothing, pass. Never fall back to a proxy line.
+- The pick is the highest blended chance (25% model, 75% the book's own chance with its margin removed), 80% at most. The 65% minimum no longer applies, because real prices rarely give a blended 65%.
+- Kept: no flux teams, no 10+ point spreads, check injuries, and skip day-to-day players when a similar pick exists.
+- Reviewer shadow test: R1 and R2 now review the real-line candidates. Count them separately from day 68 on.
+- Why (LAB.md experiment 9): at real lines the model's 65-80% picks hit 44% to 58%, not 77%. The proxy lines were too easy. Of 47 past proxy picks that had a real line, 33 won at the proxy line and 23 would have won at the real one. Expect a small loss per bet over time under any rule tested.
