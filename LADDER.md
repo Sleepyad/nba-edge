@@ -80,7 +80,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 64 | 2026-12-26 | Kyshawn George reb UNDER (proxy) | 5.5 | -110 | 79% | void (did not play) | 13.27 (stake returned, restart #17 holds) |
 | 65 | 2026-12-27 | Cedric Coward 3pm UNDER (proxy) | 3.5 | -110 | 79% | win (2 3pm) | 25.33 (13.27 x 1.909) |
 | 66 | 2026-12-28 | Trey Lyles reb UNDER (proxy) | 6.5 | -110 | 70% | win (4 reb) | 48.36 (25.33 x 1.909) |
-| 67 | 2026-12-29 | Cedric Coward pts UNDER (proxy) | 22.5 | -110 | 79% | pending | 48.36 (restart #17) |
+| 67 | 2026-12-29 | Cedric Coward pts UNDER (proxy) | 22.5 | -110 | 79% | win (19 pts) | 92.32 (48.36 x 1.909) |
+| 68 | 2026-12-30 | Isaiah Joe reb UNDER (DraftKings) | 3.5 | -172 | 63% | pending | 92.32 (restart #17) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -373,6 +374,14 @@ Reviewer shadow d66 graded: ladder and R1 (Lyles) win; R2 (Battle reb u4.5, 5 re
 Day 67 note (proxy): 9 game slate, all unstarted at the 3:15 PM ET check. Cedric Coward pts u22.5 (LADDER-d67): MEM vs SA, spread 4.5, total 217.5, no MEM flux flag (SA is flagged), Coward played Dec 27 (33 min), last-10 pts 17 25 44 27 11 31 18 24 15 16, model 78.8% (v2, 07:50 UTC fair_lines snapshot). Risk: over 22.5 in 5 of the last 10 (a 44 in there). Skipped: Siakam 3pm u2.5 (80.0%, highest, but he missed IND's Dec 27 game, void risk), OKC-MIL (12.5) spread, 7 flux flagged teams. Next in line: LaVine reb u4.5 (77.2%), Wells reb u3.5 (76.0%). Run note: ESPN still blocked from this thread. Picks won / picks made stays 35 / 52 until graded.
 
 Reviewer shadow d67 (not live): R1 drops Siakam (rest 3) and picks Coward. R2 (of the top 2 players, steadier minutes) picks Coward (minutes sd 4.0 vs Siakam 4.8). All three agree.
+
+Day 67 result: Coward had 19 pts vs an under 22.5 line, win. Restart #17 is 7 for 7 (days 58, 60, 61, 63, 65, 66 and 67), balance 92.32 (923.2 dollars at a 10 dollar start), a NEW BEST BALANCE and past the 50 milestone. Picks won / picks made = 36 / 53 after day 67. Under the Dec 7 rule (days 46 to 67): 12 / 15 graded, plus five voids. This is the last proxy-line pick.
+
+Reviewer shadow d67 graded: ladder, R1 and R2 (all Coward) win. Final proxy-line totals since Dec 14: ladder 9 / 11 with 4 voids, R1 8 / 10 with 2 passes and 3 voids, R2 7 / 10 with 5 voids.
+
+Day 68 note (first pick on real DraftKings odds; Model % column is now the blended chance): 6 game slate, all unstarted at the 3:12 PM ET check, BOS-CHI (12.5) out on spread. Isaiah Joe reb u3.5 at -172 (LADDER-d68): DET vs NO, spread 9.5, total 217.5, blended 62.7% (book 59.3%, model 73.2%), the highest of 222 eligible prices. Last-10 reb 5 0 1 0 4 0 4 3 5 1, starter, 24 to 35 min. Risk: 4 or more in 4 of the last 10, and DET is short on size (Collins and Prince out, Duren questionable). Next in line: Coulibaly reb u4.5 -149 (62.4%), Dybantsa 3pm u1.5 -166 (62.3%). A win pays x1.581 and takes the balance to 145.99. Picks won / picks made stays 36 / 53 until graded.
+
+Reviewer shadow d68 (not live, real lines, new count): R1 drops everyone with 3+ days off and picks Gui Santos 3pm u1.5 -188. R2 picks Joe.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
