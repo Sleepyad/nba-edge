@@ -9,12 +9,15 @@ Two sources of bets:
   claude  picked by Claude with a written reason (so we can test whether judgment adds anything)
   book    a real sportsbook line AD gave us, priced by the model
 
-Until real prop lines are available, "rule" bets use a PROXY LINE: the player's last-10-game average rounded
-to the nearest x.5, which is roughly where books anchor. That tests whether the model's extra inputs
-(40-game weighting, opponent, teammates out, spread, total) beat plain recent form. It does NOT test the book.
+Real lines: `book` lists today's DraftKings props (from ESPN's odds feed) with the real odds, the model's chance and
+the book's own chance. The ladder uses these since Dec 30, 2026.
+
+The automatic "rule" bets still use a PROXY LINE: the player's last-10-game average rounded to the nearest x.5.
+That tests whether the model's extra inputs (40-game weighting, opponent, teammates out, spread, total) beat plain
+recent form. It does NOT test the book: real lines are usually tighter (LAB.md experiment 9).
 
 Data (committed, append-friendly): data/paper_bets.csv, data/fair_lines.csv
-Commands: snapshot, auto, bet, settle, report, moves
+Commands: snapshot, auto, book, bet, settle, report, moves
 """
 import argparse
 import csv
@@ -39,6 +42,12 @@ MIN_LINE = {"pts": 9.5, "reb": 3.5, "ast": 2.5, "3pm": 1.5}  # smaller lines are
 MAX_SINGLES = 6
 STAKE = 1.0         # units
 ODDS = -110
+PROPS = ("https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/%s/competitions/%s"
+         "/odds/100/propBets?limit=1000&page=%d")  # 100 = DraftKings
+KINDS = {"Total Points": "pts", "Total Rebounds": "reb", "Total Assists": "ast", "Total 3-Point Field Goals": "3pm"}
+W_MODEL = 0.25      # weight of the model in the blended chance; the book predicts better (LAB.md experiment 9)
+BOOK_CAP = 0.80
+MAX_SPREAD = 10
 
 
 # ----------------------------------------------------------------------------- csv helpers
@@ -72,7 +81,7 @@ def slate(day):
         c = e["competitions"][0]
         t = {x["homeAway"]: x["team"] for x in c["competitors"]}
         odds = (c.get("odds") or [None])[0]
-        out.append(dict(home=t["home"]["abbreviation"], away=t["away"]["abbreviation"],
+        out.append(dict(id=e["id"], home=t["home"]["abbreviation"], away=t["away"]["abbreviation"],
                         ids={t["home"]["abbreviation"]: t["home"]["id"], t["away"]["abbreviation"]: t["away"]["id"]},
                         spread=N.home_spread(odds) if odds else None, total=odds.get("overUnder") if odds else None,
                         state=e["status"]["type"]["state"]))
@@ -155,6 +164,126 @@ def build_rows(con, day, only_pre=True):
                                      player=nm, team=abbr, opp=opp, stat=stat, line=line,
                                      p_over=round(r["p_win"], 4), flux=flux))
     return rows
+
+
+# ----------------------------------------------------------------------------- real book lines
+def parse_props(items):
+    """{(player_id, stat): (line, over odds, under odds)} from ESPN prop entries, which come in pairs, over first.
+    Anything that is not one clean pair on the same x.5 line is dropped."""
+    pairs = {}
+    for i in items:
+        if i["type"]["name"] in KINDS and "athlete" in i:
+            pid = int(i["athlete"]["$ref"].split("/athletes/")[1].split("?")[0])
+            pairs.setdefault((pid, KINDS[i["type"]["name"]]), []).append(i["odds"])
+    out = {}
+    for k, pair in pairs.items():
+        try:
+            lines = [float(o["total"]["value"]) for o in pair]
+            odds = [int(str(o["american"]["value"]).replace("EVEN", "100")) for o in pair]
+        except (KeyError, TypeError, ValueError):
+            continue
+        if len(pair) == 2 and lines[0] == lines[1] and lines[0] % 1:
+            out[k] = (lines[0], odds[0], odds[1])
+    return out
+
+
+def book_props(event_id):
+    items, page = [], 1
+    while True:
+        try:
+            j = N.http_json(PROPS % (event_id, event_id, page), tries=2)
+        except (Exception, SystemExit):
+            if page == 1:
+                return {}  # props not posted yet
+            raise
+        items += j.get("items", [])
+        if page >= j.get("pageCount", 1):
+            return parse_props(items)
+        page += 1
+
+
+def fair(over, under):
+    """The book's own chance of the over once its margin is removed."""
+    a, b = 1 / dec(over), 1 / dec(under)
+    return a / (a + b)
+
+
+def reviewers(rows):
+    """Shadow test (LAB.md experiment 8). R1: skip players with 3+ days since their last game.
+    R2: of the top 2 players, the one with steadier last-10 minutes. rows are sorted best first."""
+    r1 = next((r for r in rows if r["rest"] < 3), None)
+    top = []
+    for r in rows:
+        if r["player_id"] not in [t["player_id"] for t in top]:
+            top.append(r)
+        if len(top) == 2:
+            break
+    return r1, min(top, key=lambda r: r["min_sd"]) if top else None
+
+
+def book_rows(con, day):
+    """Every ladder candidate at the real line, both sides, best blended chance first. Also the games with no props."""
+    ctx, boost, inj = N.compute_ctx(con), N.compute_boost(con), injury_map()
+    rows, missing = [], []
+    for g in slate(day):
+        if g["state"] != "pre":
+            continue
+        game = "%s@%s" % (g["away"], g["home"])
+        props = book_props(g["id"])
+        if not props:
+            missing.append(game)
+            continue
+        for abbr, opp in ((g["home"], g["away"]), (g["away"], g["home"])):
+            regs, news, out_ids = team_pool(con, abbr, g["ids"][abbr], inj)
+            for m10, pid, nm, wt, status in regs:
+                h = N.history(con, pid, "pts", None, 10)
+                ms = [r["mins"] for r in h]
+                avg = sum(ms) / len(ms)
+                for stat in STATS:
+                    if (int(pid), stat) not in props:
+                        continue
+                    line, over, under = props[int(pid), stat]
+                    r = N.predict(con, pid, stat, line, "over", opp=opp, spread=g["spread"], total=g["total"],
+                                  outs=[o for o in out_ids if o != pid], ctx=ctx, boost=boost, on_date=day.isoformat())
+                    if not r:
+                        continue
+                    q = fair(over, under)
+                    for side, odds, m, b in (("over", over, r["p_win"], q), ("under", under, 1 - r["p_win"], 1 - q)):
+                        c = W_MODEL * m + (1 - W_MODEL) * b
+                        rows.append(dict(player_id=pid, player=nm, team=abbr, opp=opp, stat=stat, side=side, line=line,
+                                         odds=odds, model=m, book=b, chance=c, ev=c * dec(odds) - 1, status=status or "",
+                                         flux=",".join(n[2] for n in news), spread=g["spread"], total=g["total"], game=game,
+                                         rest=(day - date.fromisoformat(h[0]["game_date"])).days,
+                                         min_sd=math.sqrt(sum((x - avg) ** 2 for x in ms) / len(ms)), last=r["last"]))
+    rows.sort(key=lambda r: -r["chance"])
+    return rows, missing
+
+
+def eligible(r):
+    return not r["flux"] and abs(r["spread"] or 0) < MAX_SPREAD and r["chance"] <= BOOK_CAP
+
+
+def cmd_book(args):
+    con = N.conn(args.db)
+    day = date.fromisoformat(args.date) if args.date else N.et_today()
+    rows, missing = book_rows(con, day)
+    ok = [r for r in rows if eligible(r)]
+    print("%d real DraftKings prices for %s, %d pass the flux and spread filters" % (len(rows), day, len(ok)))
+    if missing:
+        print("no props posted yet: %s" % ", ".join(missing))
+
+    def show(r):
+        return "%-22s %-3s %-5s %4s %5s  chance %.1f%% (book %.1f%%, model %.1f%%)  value %+.1f%%  %s rest %d  min sd %.1f  %s last10 %s" % (
+            r["player"], r["stat"], r["side"], r["line"], "%+d" % r["odds"], 100 * r["chance"], 100 * r["book"],
+            100 * r["model"], 100 * r["ev"], r["game"], r["rest"], r["min_sd"], r["status"], " ".join("%g" % x for x in r["last"]))
+
+    for r in ok[:args.top]:
+        print("  " + show(r))
+    old = sorted((r for r in ok if 0.65 <= r["model"] <= 0.80), key=lambda r: -r["model"])
+    if old:
+        print("model-only rule (highest model 65-80%%):\n  %s" % show(old[0]))
+    r1, r2 = reviewers(ok)
+    print("shadow R1: %s\nshadow R2: %s" % (show(r1) if r1 else "no pick", show(r2) if r2 else "no pick"))
 
 
 # ----------------------------------------------------------------------------- commands
@@ -347,6 +476,9 @@ def main():
     for name in ("snapshot", "auto"):
         s = sub.add_parser(name)
         s.add_argument("--date", help="ET game date YYYY-MM-DD (default today)")
+    s = sub.add_parser("book", help="today's real DraftKings lines and odds, best chance first")
+    s.add_argument("--date")
+    s.add_argument("--top", type=int, default=12)
     s = sub.add_parser("bet")
     s.add_argument("name")
     s.add_argument("stat")
@@ -362,7 +494,7 @@ def main():
     sub.add_parser("report")
     sub.add_parser("moves")
     args = ap.parse_args()
-    {"snapshot": cmd_snapshot, "auto": cmd_auto, "bet": cmd_bet, "settle": cmd_settle,
+    {"snapshot": cmd_snapshot, "auto": cmd_auto, "book": cmd_book, "bet": cmd_bet, "settle": cmd_settle,
      "report": cmd_report, "moves": cmd_moves}[args.cmd](args)
 
 

@@ -81,3 +81,33 @@ The ladder's choice (each day, the single highest pick in the band), 347 test da
 - The 70% cap costs about 8 to 10 points of hit rate. Above 70% the model is NOT fooled in this test: 70-75% picks hit 72-75%, 75-80% hit 77-80%. But on a real book a 78% prop is priced near -350, so at the ladder's flat -110 a higher cap flatters the paper balance. AD decides.
 - The "normal and hit-rate agree" filter did not help (65-75% band: 76.7% without it, 74.6% with it). Skipping 10+ point spreads: +0.8 (noise).
 - The ladder's real 62% sits inside the noise of the backtest's 70.6% for the same rule (37 picks, +/- 8 points).
+
+## 9. The ladder at real DraftKings lines and odds (Dec 30, 2026)
+Asked by AD. Script: `python lab/book_backtest.py --db PATH --start 2026-10-27 --end 2026-12-28 [--which close|open]`. ESPN's odds feed keeps the DraftKings props of finished games, so past days can be priced and paid at real numbers. This corrects the older note that no free prop lines exist. The stored closing line is a pregame one: its miss against the result (2.54) is about the same as the opening line's (2.57), so results have not leaked into it.
+16,270 lines, 59 days, same player filters as experiment 7. v2's calibration was fitted on games through Dec 6, so the model is slightly flattered here.
+
+Who predicts better at the real line (log loss, lower is better, 0.6931 is a coin flip):
+
+| | Closing | Opening |
+|---|---|---|
+| Book alone | 0.6851 | 0.6852 |
+| 25% model, 75% book | 0.6856 | 0.6845 |
+| 50 / 50 | 0.6879 | 0.6856 |
+| Model alone | 0.6989 | 0.6940 |
+
+One pick a day, 59 days, spreads of 10+ skipped, paid at the real odds:
+
+| Rule | Hit rate (close / open) | Average payout | Return per bet (close / open) |
+|---|---|---|---|
+| Highest model 65-80% (the old rule) | 57.6% / 44.1% | x1.65 | -3.1% / -26.5% |
+| Best model edge, model 60%+ | 33.9% / 39.0% | x2.00 | -32.5% / -20.0% |
+| Highest book chance | 62.7% / 67.8% | x1.37 | -13.9% / -6.3% |
+| Highest 25% model + 75% book | 64.4% / 69.5% | x1.39 | -11.7% / -3.8% |
+
+- The proxy line equals the real line only 45% of the time. A proxy pick with high model confidence is mostly a day where the proxy is off, and the book is not. The proxy backtest's 80% and the real-line 44% to 58% are the same rule.
+- Every line where the model said 65-80%: it hit about 56% to 58%, and the book had them at about 56%. The model shows no usable edge over DraftKings.
+- The ladder's own proxy picks: 47 had a real line that day. 33 won at the proxy line, 23 at the real line (-3.9 units at closing odds).
+- With 59 picks, each hit rate can be off by about 12 points and each return by 15 to 25 points. No rule here is shown to make money.
+- The blend weight comes from the 16,270-line log loss, not from the 59 daily picks.
+
+Decision: the ladder uses real lines and odds from day 68. Pick rule: highest blended chance, unless AD chooses to keep the model's top pick.
