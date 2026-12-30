@@ -110,4 +110,23 @@ One pick a day, 59 days, spreads of 10+ skipped, paid at the real odds:
 - With 59 picks, each hit rate can be off by about 12 points and each return by 15 to 25 points. No rule here is shown to make money.
 - The blend weight comes from the 16,270-line log loss, not from the 59 daily picks.
 
-Decision: the ladder uses real lines and odds from day 68. Pick rule: highest blended chance, unless AD chooses to keep the model's top pick.
+Decision: the ladder uses real lines and odds from day 68. Pick rule: highest blended chance. AD left the choice to Claude on Dec 29.
+
+## 10. Where could the book be wrong? (Dec 29, 2026)
+Script: `python lab/edge_search.py --db PATH --cache FILE --end 2026-12-28`. Fifteen or so simple ideas on 8,133 player props, each priced at the opening and the closing DraftKings odds, split at Nov 28. An idea counts only if it holds in both halves.
+
+| Idea | Return, first half / second half (opening odds) | Verdict |
+|---|---|---|
+| Every over | -8.7% / -7.3% | worst side in both halves |
+| Every under | -4.0% / -4.6% | loses less than overs in both halves, still loses |
+| Follow hot or cold last 5 games (points) | -6.4% / -6.3% | no |
+| Overs with 3+ teammates out | -9.3% / -5.0% | no, the book prices it |
+| Starters' unders in 10+ spreads | -4.8% / -3.7% | no |
+| Follow a line move of 1+ (closing odds) | -5.0% / -6.6% | no |
+| Model beats the price by 5%+ | -3.1% / +1.8% | close to break-even |
+| Unders where the model beats the price by 5%+ | -1.3% / +0.6% | best broad group, 4,941 bets, range -3.4% to +2.8% |
+
+- Nothing is shown to make money. The best broad group is about break-even at opening odds and -2.2% at closing odds, so taking a price early matters.
+- The ladder stays on the highest blended chance, overs and unders. Limiting it to unders did not raise its hit rate (67.8% against 69.5% at opening odds).
+
+Forward test, fixed now so it can't be tuned later: unders where model chance x decimal odds is above 1.05, at opening odds, games from Dec 30, 2026 to Jan 31, 2027. ESPN keeps the prices, so nothing needs logging. It counts as a real edge only if the 95% range is above 0%. Otherwise the idea is dropped or run longer, and no money rides on it.
