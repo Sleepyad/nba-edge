@@ -1806,3 +1806,5 @@ game_id,game_date,season,season_type,home,away,home_score,away_score,spread,tota
 401910217,2026-12-29,2026-27,Regular Season,POR,BKN,132,118,-10.5,223.5,-6.5,222.5
 401910218,2026-12-29,2026-27,Regular Season,SAC,PHI,85,128,10.5,227.5,8.5,226.5
 401910219,2026-12-29,2026-27,Regular Season,LAL,HOU,131,113,1.5,225.5,1.5,225.5
+401910220,2026-12-30,2026-27,Regular Season,DET,NO,115,97,-10.5,217.5,-9.5,220.5
+401910221,2026-12-30,2026-27,Regular Season,TOR,WSH,113,100,-7.5,218.5,-8.5,220.5
