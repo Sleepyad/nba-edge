@@ -1816,3 +1816,5 @@ game_id,game_date,season,season_type,home,away,home_score,away_score,spread,tota
 401910227,2026-12-31,2026-27,Regular Season,ATL,MIL,128,111,-11.5,228.5,-9.5,228.5
 401910228,2026-12-31,2026-27,Regular Season,CLE,LAC,135,123,-10.5,230.5,-11.5,229.5
 401910229,2026-12-31,2026-27,Regular Season,IND,ORL,110,135,-1.5,216.5,-2.5,219.5
+401910230,2026-12-31,2026-27,Regular Season,MIN,DEN,114,123,2.5,229.5,1.5,228.5
+401910231,2026-12-31,2026-27,Regular Season,SAC,BKN,105,129,5.5,224.5,4.5,225.5
