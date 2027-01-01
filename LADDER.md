@@ -82,7 +82,8 @@ Goal: measure the real hit rate of ONE best pick per day on a real bet365 line, 
 | 66 | 2026-12-28 | Trey Lyles reb UNDER (proxy) | 6.5 | -110 | 70% | win (4 reb) | 48.36 (25.33 x 1.909) |
 | 67 | 2026-12-29 | Cedric Coward pts UNDER (proxy) | 22.5 | -110 | 79% | win (19 pts) | 92.32 (48.36 x 1.909) |
 | 68 | 2026-12-30 | Isaiah Joe reb UNDER (DraftKings) | 3.5 | -172 | 63% | loss (4 reb) | 1.00 (ladder dead from 92.32, restart #18 at day 69) |
-| 69 | 2026-12-31 | Pelle Larsson 3pm OVER (DraftKings) | 0.5 | -221 | 66% | pending | 1.00 (restart #18) |
+| 69 | 2026-12-31 | Pelle Larsson 3pm OVER (DraftKings) | 0.5 | -221 | 66% | win (1 3pm) | 1.45 (1.00 x 1.452) |
+| 70 | 2027-01-01 | Svi Mykhailiuk ast UNDER (DraftKings) | 2.5 | -170 | 63% | pending | 1.45 (restart #18) |
 
 Running: picks won / picks made = 6 / 9 after day 10 (day 6 void, day 11 pass, neither counts). Restart #2 (day 4) climbed to 25.33 (253 dollars at a 10 dollar start) then died on day 10 (Barnes grabbed 15 reb vs a 7.5 line). Balance is back to 1.00 (10 dollars), restart #3 begins at the next pick. Best balance reached: 25.33.
 
@@ -391,6 +392,16 @@ Reviewer shadow d68 graded: ladder and R2 (Joe) loss, R1 (Santos 3pm u1.5, 2 thr
 Day 69 note: 5 games unstarted at the 3:12 PM ET check (4 already in progress), LAL-NO (10.5) out on spread. Pelle Larsson 3pm o0.5 at -221 (LADDER-d69): MIA at OKC, spread 2.5, total 226.5, blended 65.7% (book 64.6%, model 69.0%), last-10 threes 1 1 0 2 2 1 1 2 0 0. Hartenstein 3pm u0.5 (-219, 65.9%) was 0.2 points higher, a tie in practice, and skipped by hand: he has made a three in 5 of his last 6 after none in the 8 games before, a role change the 40-game history misses. Risk: Larsson made none in 3 of the last 10. A win pays x1.452 and takes the balance to 1.45. Picks won / picks made stays 36 / 54 until graded.
 
 Reviewer shadow d69 (not live): R1 and R2 both pick Hartenstein 3pm u0.5 -219.
+
+Day 69 result: Larsson made 1 three vs an over 0.5 line, win. Restart #18 is 1 for 1, balance 1.45 (14.5 dollars at a 10 dollar start). Picks won / picks made = 37 / 55 after day 69. On real lines: 1 / 2. Best balance reached: 92.32.
+
+Reviewer shadow d69 graded: ladder (Larsson) win, R1 and R2 (Hartenstein, 0 threes) win. Real-line totals from day 68: ladder 1 / 2, R1 1 / 2, R2 1 / 2.
+
+Day 70 note: 6 game slate, all unstarted at the 3:12 PM ET check, SA-WSH (11.5), PHI-MIL (12.5) and DAL-HOU (13.5) out on spread. Svi Mykhailiuk ast u2.5 at -170 (LADDER-d70): UTAH vs BOS, spread 7.5, total 224.5, blended 62.6% (book 58.9%, model 73.6%), last-10 ast 3 1 0 3 3 0 2 2 1 0, minutes steady at 18 to 28. Skipped two picks rated slightly higher: Vucevic 3pm u1.5 (63.7%, role change, last-5 minutes up 48% on the ten games before) and Pritchard 3pm u3.5 (62.8%, Tatum rests tonight and he took 12 threes in each of the last 2). Risk: 3 assists in 3 of the last 5, and he started the last 2. A win pays x1.588 and takes the balance to 2.31. Picks won / picks made stays 37 / 55 until graded.
+
+Role check, used from day 70 on among picks within 2 points of the top: skip a player whose last-5 minutes moved 25% or more from the ten games before, or whose star teammate is newly out tonight. To see whether it helps, the raw top pick is graded too. Raw top pick so far: d68 Joe loss, d69 Hartenstein win (1 / 2), d70 Vucevic pending.
+
+Reviewer shadow d70 (not live): R1 picks Vucevic 3pm u1.5 -196. R2 picks Pritchard 3pm u3.5 -177.
 
 ## Extension (instruction from AD, 2026-11-02)
 The ladder keeps going past day 10 under these rules: Claude decides when to cash out (stop once enough is made) or runs it up to a 10k dollar paper balance (balance 1000.00 on a 1.00 unit scale at a 10 dollar start, i.e. 1000x). Stop only for one day if a day has no good pick, and stop for good only if the following day also has none. Everything else in the rules above still applies. Tickets continue as LADDER-d11, d12 and so on.
